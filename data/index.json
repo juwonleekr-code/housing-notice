@@ -849,6 +849,42 @@
         "showroom": "서울특별시 동작구 상도동 356번지 3층"
       },
       "avgPyeongPrice": 6466
+    },
+    {
+      "id": "geoje-prugio-marinepiece",
+      "name": "거제 푸르지오 마린피스",
+      "sido": "경상남도",
+      "sigungu": "거제시",
+      "district": "장평동",
+      "units": 423,
+      "moveIn": "2029-11",
+      "avgPyeong": 1433,
+      "kookmin84Ratio": 63.4,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": "C",
+      "developer": "㈜동아디앤씨 · ㈜제이씨산업개발 (시행위탁자)",
+      "trust": "한국투자부동산신탁㈜ (관리형토지신탁)",
+      "constructor": "㈜대우건설 (푸르지오)",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 2216.7,
+      "balconyType": "유상",
+      "balconyPrice84": 2200,
+      "balconyByType": true,
+      "balconyNote": "유상",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약금 10% = 1차 계약시 정액 500만 + 2차 30일 이내 잔여. 중도금 60%(6회), 잔금 30%.",
+      "noticeDate": "2026-07-07",
+      "brand": "푸르지오",
+      "location": {
+        "sido": "경상남도",
+        "sigungu": "거제시",
+        "address": "경상남도 거제시 장평동 1번지 외 6필지",
+        "district": "장평동",
+        "showroom": "경상남도 거제시 고현동 1099-2"
+      },
+      "avgPyeongPrice": 1433
     }
   ]
 }
