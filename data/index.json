@@ -1066,6 +1066,43 @@
       "avgPyeongPrice": 1594.0,
       "registrationVersion": 1,
       "remainderRatio": 30
+    },
+    {
+      "id": "changwon-hanshin-thehu-megacentum",
+      "name": "창원 한신더휴 메가센텀",
+      "sido": "경상남도",
+      "sigungu": "창원시",
+      "district": "마산회원구 회원동",
+      "units": 2016,
+      "moveIn": "2029-08",
+      "avgPyeong": 1750.0,
+      "kookmin84Ratio": 86.6,
+      "loanType": null,
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "회원2구역주택재개발정비사업조합",
+      "trust": null,
+      "constructor": "한신공영(주)",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 6624.996,
+      "balconyType": "유상",
+      "balconyPrice84": 2000,
+      "balconyByType": true,
+      "balconyNote": "공고 확장비 표 기준. 38A·38A-1 금액은 표에 없어 미확정. 계약 시 10%, 입주지정일 90%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약일로부터 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-07-16",
+      "brand": "한신더휴",
+      "location": {
+        "sido": "경상남도",
+        "sigungu": "창원시",
+        "district": "마산회원구 회원동",
+        "address": "경상남도 창원시 마산회원구 회원동 480-31번지 일대"
+      },
+      "avgPyeongPrice": 1750.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
