@@ -1551,6 +1551,43 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "forena-hillstate-jinju",
+      "name": "포레나힐스테이트 진주",
+      "sido": "경상남도",
+      "sigungu": "진주시",
+      "district": "이현동",
+      "units": 1032,
+      "moveIn": "2029-09",
+      "avgPyeong": 1560.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "이현 1-5구역 재건축정비사업조합",
+      "trust": null,
+      "constructor": "현대건설 주식회사·주식회사 한화",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 1855.32,
+      "balconyType": "유상",
+      "balconyPrice84": 1850,
+      "balconyByType": true,
+      "balconyNote": "별도 선택 계약. 부가세 포함, 계약 시 10%·입주지정일 90%. 미확장 시 무상선택형과 유상옵션 선택 불가.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-08-14",
+      "brand": "포레나·힐스테이트",
+      "location": {
+        "sido": "경상남도",
+        "sigungu": "진주시",
+        "district": "이현동",
+        "address": "경상남도 진주시 이현동 10-1번지 외 13필지"
+      },
+      "avgPyeongPrice": 1560.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
