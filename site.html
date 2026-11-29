@@ -108,6 +108,20 @@ tbody tr:hover{background:rgba(0,0,0,.016)}
 .opt-price-unit{font-size:12px;font-weight:400;color:var(--sub);margin-left:3px}
 .opt-note{font-size:12px;color:var(--sub);margin-top:6px}
 
+.opt-panel{display:block}
+.opt-filter{display:flex;align-items:center;gap:10px;margin-bottom:14px;font-size:14px;font-weight:600}
+.opt-filter select{min-height:40px;padding:4px 12px;font:inherit;color:var(--ink);background:var(--bg);border:1px solid var(--divider);border-radius:10px}
+.opt-group{border:1px solid var(--divider);border-radius:var(--ri);background:var(--bg)}
+.opt-group+.opt-group{margin-top:8px}
+.opt-group summary{padding:12px 16px;cursor:pointer;font-size:15px;font-weight:600}
+.opt-count{float:right;color:var(--sub);font-size:13px;font-weight:500}
+.opt-list{list-style:none;border-top:1px solid var(--divider);padding:0 16px}
+.opt-row{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:2px 12px;padding:9px 0;font-size:14px}
+.opt-row[hidden]{display:none}
+.opt-row+.opt-row{border-top:1px solid var(--divider)}
+.opt-row small{grid-column:1 / -1;color:var(--sub);font-size:12px}
+.opt-row-price{color:var(--blue);white-space:nowrap;font-variant-numeric:tabular-nums}
+
 /* Entity */
 .entity-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}
 @media(max-width:500px){.entity-grid{grid-template-columns:1fr}}
@@ -449,12 +463,78 @@ function renderPL(d){
 function renderOptions(d){
   const g=document.getElementById('optGrid');
   if(!d._opts.length){g.innerHTML='<div style="color:var(--sub);font-size:14px">유상옵션 정보 없음</div>';return;}
+  if(d.registration?.schemaVersion===1){
+    renderOptionGroups(g,d._opts);
+    return;
+  }
   g.innerHTML=d._opts.map(o=>`<div class="opt-card">
     <div class="opt-type">${o.category||''}</div>
     <div class="opt-name">${o.name||''}</div>
     <div class="opt-price">${fmt(o.price)}<span class="opt-price-unit">만원</span></div>
     ${o.note?`<div class="opt-note">${o.note}</div>`:''}
   </div>`).join('');
+}
+
+function renderOptionGroups(panel, options){
+  panel.classList.add('opt-panel');
+  const make=(tag, className='', text='')=>{
+    const node=document.createElement(tag);
+    node.className=className;
+    node.textContent=text;
+    return node;
+  };
+
+  const types=[...new Set(options.flatMap(option=>option.applicableTypes||[]))];
+  const select=make('select');
+  for(const [value,label] of [['','전체'],...types.map(type=>[type,type])]){
+    const choice=make('option','',label);
+    choice.value=value;
+    select.append(choice);
+  }
+  if(types.length){
+    const filter=make('div','opt-filter');
+    const label=make('label','','주택형');
+    select.id='optUnitType';
+    label.htmlFor=select.id;
+    filter.append(label,select);
+    panel.append(filter);
+  }
+
+  const groups=new Map();
+  for(const option of options){
+    const category=option.category||'기타';
+    if(!groups.has(category)){
+      const details=make('details','opt-group');
+      const summary=make('summary','',category);
+      const count=make('span','opt-count');
+      const list=make('ul','opt-list');
+      summary.append(count);
+      details.append(summary,list);
+      panel.append(details);
+      groups.set(category,{details,count,list,rows:[]});
+    }
+    const group=groups.get(category);
+    const row=make('li','opt-row');
+    const price=option.price==null?'—':fmt(option.price,4)+'만원';
+    row.append(make('span','',option.name),make('span','opt-row-price',price));
+    if(option.note) row.append(make('small','',option.note));
+    group.list.append(row);
+    group.rows.push({row,types:option.applicableTypes});
+  }
+
+  const refresh=()=>{
+    for(const group of groups.values()){
+      let visible=0;
+      for(const entry of group.rows){
+        entry.row.hidden=Boolean(select.value && entry.types && !entry.types.includes(select.value));
+        if(!entry.row.hidden) visible++;
+      }
+      group.count.textContent=visible+'개';
+      group.details.hidden=visible===0;
+    }
+  };
+  select.addEventListener('change',refresh);
+  refresh();
 }
 
 function renderContract(d){
