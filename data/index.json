@@ -1289,6 +1289,44 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "summit-clavion",
+      "name": "써밋 클라비온",
+      "sido": "서울특별시",
+      "sigungu": "영등포구",
+      "district": "신길동",
+      "units": 812,
+      "moveIn": "2030-01",
+      "avgPyeong": 7263.0,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "㈜한국토지신탁",
+      "trust": "㈜한국토지신탁",
+      "constructor": "㈜대우건설",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3055.747,
+      "balconyType": "유상",
+      "balconyPrice84": null,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%, 입주 시 90%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 공급금액의 10% 일시 납부",
+      "noticeDate": "2026-08-07",
+      "brand": "써밋",
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "영등포구",
+        "district": "신길동",
+        "address": "서울특별시 영등포구 신길동 3590번지 일원"
+      },
+      "avgPyeongPrice": 7263.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
