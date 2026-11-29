@@ -462,7 +462,14 @@ function renderPL(d){
 
 function renderOptions(d){
   const g=document.getElementById('optGrid');
-  if(!d._opts.length){g.innerHTML='<div style="color:var(--sub);font-size:14px">유상옵션 정보 없음</div>';return;}
+  if(!d._opts.length){
+    const empty=document.createElement('div');
+    empty.className='opt-note';
+    empty.textContent=d.registration?.schemaVersion===1 && Array.isArray(d.options)
+      ? '별도 유상옵션 없음' : '유상옵션 정보 없음';
+    g.replaceChildren(empty);
+    return;
+  }
   if(d.registration?.schemaVersion===1){
     renderOptionGroups(g,d._opts);
     return;
@@ -592,7 +599,7 @@ function renderBalcony(d){
   const allVal = bal.all;
   const registered = d.registration?.schemaVersion===1;
   if(registered && !allVal && !bal.byType){
-    el.textContent='발코니 확장비 정보 없음';
+    el.textContent=bal.note||'발코니 확장비 정보 없음';
     return;
   }
   const isFree = typeof allVal==='string' && allVal.includes('무상');
