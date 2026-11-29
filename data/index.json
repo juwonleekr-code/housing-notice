@@ -1177,6 +1177,43 @@
       "avgPyeongPrice": 2450.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "centerville-asterium-geoje",
+      "name": "센트레빌 아스테리움 거제",
+      "sido": "경상남도",
+      "sigungu": "거제시",
+      "district": "상동동",
+      "units": 1307,
+      "moveIn": "2029-08",
+      "avgPyeong": 1581.0,
+      "kookmin84Ratio": 93.6,
+      "loanType": null,
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "거제상동2지구㈜",
+      "trust": "㈜한국토지신탁",
+      "constructor": "동부건설㈜",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 6992.959,
+      "balconyType": "무상",
+      "balconyPrice84": 0,
+      "balconyByType": true,
+      "balconyNote": "계약자가 발코니 확장 선택 시 전 타입 무상 제공.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-07-24",
+      "brand": "센트레빌",
+      "location": {
+        "sido": "경상남도",
+        "sigungu": "거제시",
+        "district": "상동동",
+        "address": "경상남도 거제시 상동동 681-2번지 일원"
+      },
+      "avgPyeongPrice": 1581.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
