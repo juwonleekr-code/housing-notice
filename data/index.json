@@ -1029,6 +1029,43 @@
         "showroom": "경기도 의왕시 삼동 277-6번지"
       },
       "avgPyeongPrice": 3200
+    },
+    {
+      "id": "chuncheon-riverview-ipark",
+      "name": "춘천 리버뷰 아이파크",
+      "sido": "강원특별자치도",
+      "sigungu": "춘천시",
+      "district": "동면 장학리",
+      "units": 262,
+      "moveIn": "2029-03",
+      "avgPyeong": 1594.0,
+      "kookmin84Ratio": 100,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "아이파크 현대산업개발(주)",
+      "trust": null,
+      "constructor": "아이파크 현대산업개발(주)",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 1305.02,
+      "balconyType": "유상",
+      "balconyPrice84": 2000,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%, 입주지정일 90%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약일로부터 30일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-07-10",
+      "brand": "아이파크",
+      "location": {
+        "sido": "강원특별자치도",
+        "sigungu": "춘천시",
+        "district": "동면 장학리",
+        "address": "강원특별자치도 춘천시 동면 장학리 883번지 일원"
+      },
+      "avgPyeongPrice": 1594.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30
     }
   ]
 }
