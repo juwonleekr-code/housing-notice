@@ -1,0 +1,2015 @@
+{
+  "id": "doosan-weve-the-zenith-bucheon",
+  "name": "두산위브더제니스 부천",
+  "brand": "두산위브더제니스",
+  "approvalNo": "부천시청 주거정비과-9602호(2026.08.12.)",
+  "noticeDate": "2026-08-12",
+  "location": {
+    "sido": "경기도",
+    "sigungu": "부천시",
+    "district": "소사구 소사본동",
+    "address": "경기도 부천시 소사구 소사본동 88-39번지 일대"
+  },
+  "building": {
+    "totalUnits": 1728,
+    "scale": "지하 8층·지상 49층, 7개동",
+    "buildings": 7,
+    "specialUnits": 633,
+    "generalUnits": 525,
+    "moveIn": "2032-02"
+  },
+  "unitMix": [
+    {
+      "type": "59A",
+      "exclusive": 59.94,
+      "supply": 87.4908,
+      "units": 321,
+      "special": 176,
+      "general": 145,
+      "avgPrice": 83539.875389,
+      "pyeongPrice": 3157.0,
+      "revenueEok": 2681.63
+    },
+    {
+      "type": "59B",
+      "exclusive": 59.98,
+      "supply": 86.2636,
+      "units": 170,
+      "special": 93,
+      "general": 77,
+      "avgPrice": 82631.764706,
+      "pyeongPrice": 3167.0,
+      "revenueEok": 1404.74
+    },
+    {
+      "type": "74A",
+      "exclusive": 74.95,
+      "supply": 109.7215,
+      "units": 156,
+      "special": 84,
+      "general": 72,
+      "avgPrice": 100635.897436,
+      "pyeongPrice": 3032.0,
+      "revenueEok": 1569.92
+    },
+    {
+      "type": "74B",
+      "exclusive": 74.99,
+      "supply": 108.6643,
+      "units": 160,
+      "special": 88,
+      "general": 72,
+      "avgPrice": 96933.75,
+      "pyeongPrice": 2949.0,
+      "revenueEok": 1550.94
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.95,
+      "supply": 123.7198,
+      "units": 105,
+      "special": 56,
+      "general": 49,
+      "avgPrice": 108403.809524,
+      "pyeongPrice": 2897.0,
+      "revenueEok": 1138.24
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.94,
+      "supply": 122.0067,
+      "units": 246,
+      "special": 136,
+      "general": 110,
+      "avgPrice": 105860.97561,
+      "pyeongPrice": 2868.0,
+      "revenueEok": 2604.18
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 10949.65,
+    "avgPyeongPrice": 3010.0,
+    "kookmin84Ratio": 100,
+    "note": "이번 분양 1,158세대의 공급금액 기준. 조합원 409세대, 임대 144세대, 보류지 17세대 및 발코니 확장비·유상옵션 제외."
+  },
+  "loan": {
+    "type": "이자후불제",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2026-11-20",
+      "2027-12-10",
+      "2029-03-12",
+      "2030-06-10",
+      "2030-10-10",
+      "2031-05-12"
+    ],
+    "detail": "계약금 5% 완납 후 지정 금융기관에서 공급가의 60% 범위로 이자후불제 대출 알선 예정. 한도와 실행 여부는 개별 심사에 따릅니다. 입주개시월 이자납입일 이후 이자는 계약자가 직접 납부합니다."
+  },
+  "downPayment": {
+    "ratio": 5,
+    "structure": "계약 시 1,000만원 정액, 2026-10-07에 5% 중 잔여액 납부",
+    "initialCashManwon": 1000,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 5% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "2026-10-07"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 35
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "59A": "22200000원",
+      "59B": "22900000원",
+      "74A": "26500000원",
+      "74B": "26200000원",
+      "84A": "28900000원",
+      "84B": "29300000원"
+    },
+    "note": "부가세 포함. 계약금 10%, 입주 시 잔금 90%."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 2대",
+      "price": 376.0,
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "note": "59A, 59B · 삼성전자 · 거실·침실1",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 4대",
+      "price": 678.0,
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "note": "59A, 59B · 삼성전자 · 거실·침실1·침실2·침실3",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 2대",
+      "price": 387.0,
+      "applicableTypes": [
+        "74A",
+        "74B"
+      ],
+      "note": "74A, 74B · 삼성전자 · 거실·침실1",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 4대",
+      "price": 705.0,
+      "applicableTypes": [
+        "74A",
+        "74B"
+      ],
+      "note": "74A, 74B · 삼성전자 · 거실·침실1·침실2·침실3",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 2대",
+      "price": 405.0,
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "note": "84A, 84B · 삼성전자 · 거실·침실1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "천장형 시스템에어컨 4대",
+      "price": 723.0,
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "note": "84A, 84B · 삼성전자 · 거실·침실1·침실2·침실3",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 냉장고 · 삼성",
+      "price": 890.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · RM90F64E2W + RK80F42C2W · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 냉장고 · LG",
+      "price": 790.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · M62BAAA332(G) + Z334AAA151(G) · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "인덕션 · 삼성",
+      "price": 145.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · CC80H63URHS · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "인덕션 · LG",
+      "price": 140.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · BEI3ASB4BIE · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 전기오븐 · 삼성",
+      "price": 100.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · NQ50T8539BW · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 전기오븐 · LG",
+      "price": 85.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · MZ941CLCAT · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 식기세척기 · 삼성",
+      "price": 130.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · DW80F71Y1SEW · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 식기세척기 · LG",
+      "price": 160.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · DIE6PT · 같은 품목 내 택1",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관 3연동 슬라이딩 중문",
+      "price": 270.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실2 붙박이장",
+      "price": 230.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실3 붙박이장",
+      "price": 230.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실3 붙박이장",
+      "price": 240.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실2 붙박이장",
+      "price": 240.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실3 붙박이장",
+      "price": 250.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "침실2 붙박이장",
+      "price": 250.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 측면 미니화장대형 · 의류 살균탈취기 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "욕실 복합환풍기 및 드레스룸 제습기",
+      "price": 290.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 580.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 580.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 550.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 880.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 280.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 580.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 580.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 510.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 780.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 270.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 850.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 850.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 590.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 790.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 340.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 680.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 680.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 580.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 780.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 560.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 840.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 840.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 610.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 890.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 430.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 아이보리",
+      "price": 680.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "거실 특화 · 그레이",
+      "price": 680.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 색상 두 가지 중 택1",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명 특화",
+      "price": 650.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 특화",
+      "price": 1340.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실 특화",
+      "price": 470.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸 특화",
+      "price": 570.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "알파룸 특화",
+      "price": 650.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "창호 단열필름",
+      "price": 190.0,
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "note": "59A, 59B · 세라믹50",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "창호 단열필름",
+      "price": 210.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A · 세라믹50 · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "창호 단열필름",
+      "price": 250.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B · 세라믹50 · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "창호 단열필름",
+      "price": 210.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 세라믹50 · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "창호 단열필름",
+      "price": 320.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 세라믹50 · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 190.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 205.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 235.0,
+      "applicableTypes": [
+        "74A"
+      ],
+      "note": "74A · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 250.0,
+      "applicableTypes": [
+        "74B"
+      ],
+      "note": "74B · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 215.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "안전 방충망",
+      "price": 320.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 일부 실 제외",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "발코니 탄성코트",
+      "price": 100.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "74A",
+        "74B",
+        "84A",
+        "84B"
+      ],
+      "note": "59A, 59B, 74A, 74B, 84A, 84B · 발코니·실외기실·하향식피난구",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "타입·설치 품목 및 부가세 포함 공급금액·납부금"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "소사본1의1구역 재개발정비사업조합",
+    "constructor": "두산건설㈜·쌍용건설㈜",
+    "trust": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01212026-101-0004100",
+    "amountEok": 7117.2725
+  },
+  "schedule": {
+    "special": "2026-08-19",
+    "general1": "2026-08-20",
+    "general2": "2026-08-21",
+    "winnerAnnounce": "2026-08-28",
+    "docSubmit": "2026-09-01 ~ 2026-09-04",
+    "contract": "2026-09-08 ~ 2026-09-10"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": true,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "2d2b5d419bf0e733cf4a4cddecb84d8c5f0cb424e41f6edbf94bc298082ad89a",
+    "pageCount": 74,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74
+    ],
+    "floorPrices": [
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "2층",
+        "units": 8,
+        "priceWon": 743000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "3층~5층",
+        "units": 24,
+        "priceWon": 768000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "6층~9층",
+        "units": 32,
+        "priceWon": 784000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "10층~19층",
+        "units": 80,
+        "priceWon": 826000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "20층~29층",
+        "units": 68,
+        "priceWon": 851000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "30층~39층",
+        "units": 78,
+        "priceWon": 867000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101~104동 2·5호",
+        "floor": "40층~49층",
+        "units": 31,
+        "priceWon": 875000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 733000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "3층~5층",
+        "units": 12,
+        "priceWon": 758000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "6층~9층",
+        "units": 16,
+        "priceWon": 774000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "10층~19층",
+        "units": 40,
+        "priceWon": 815000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "20층~29층",
+        "units": 34,
+        "priceWon": 839000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "30층~39층",
+        "units": 40,
+        "priceWon": 855000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "105·106동 2·5호",
+        "floor": "40층~49층",
+        "units": 24,
+        "priceWon": 864000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 896000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "3층~5층",
+        "units": 12,
+        "priceWon": 926000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "6층~9층",
+        "units": 16,
+        "priceWon": 946000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "10층~19층",
+        "units": 39,
+        "priceWon": 995000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "20층~29층",
+        "units": 31,
+        "priceWon": 1025000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "30층~39층",
+        "units": 39,
+        "priceWon": 1045000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74A",
+        "group": "105·106동 3·4호",
+        "floor": "40층~49층",
+        "units": 15,
+        "priceWon": 1055000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 862000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "3층~5층",
+        "units": 12,
+        "priceWon": 891000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "6층~9층",
+        "units": 16,
+        "priceWon": 910000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "10층~19층",
+        "units": 39,
+        "priceWon": 958000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "20층~29층",
+        "units": 34,
+        "priceWon": 987000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "30층~39층",
+        "units": 39,
+        "priceWon": 1006000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "74B",
+        "group": "105·106동 1·6호",
+        "floor": "40층~49층",
+        "units": 16,
+        "priceWon": 1015000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "2층",
+        "units": 8,
+        "priceWon": 1011000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "3층~5층",
+        "units": 24,
+        "priceWon": 1045000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "6층~9층",
+        "units": 32,
+        "priceWon": 1067000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "10층~19층",
+        "units": 33,
+        "priceWon": 1123000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "30층~39층",
+        "units": 1,
+        "priceWon": 1179000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101~104동 3·4호",
+        "floor": "40층~49층",
+        "units": 7,
+        "priceWon": 1182000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "2층",
+        "units": 8,
+        "priceWon": 954000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "3층~5층",
+        "units": 24,
+        "priceWon": 985000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "6층~9층",
+        "units": 32,
+        "priceWon": 1007000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "10층~19층",
+        "units": 80,
+        "priceWon": 1060000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "20층~29층",
+        "units": 67,
+        "priceWon": 1091000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "30층~39층",
+        "units": 28,
+        "priceWon": 1113000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101~104동 1·6호",
+        "floor": "40층~49층",
+        "units": 7,
+        "priceWon": 1123000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "동·라인·층별 해당 세대수와 공급금액 계 및 납부일정"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          7
+        ],
+        "note": "공고명·공고일·승인번호·주택관리번호 2026000382"
+      },
+      "location": {
+        "pages": [
+          7
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          7
+        ],
+        "note": "단지 전체 1,728세대 중 공급 1,158세대, 특별 633세대, 일반 525세대. 입주 2032년 2월 예정"
+      },
+      "unitMix": {
+        "pages": [
+          7
+        ],
+        "note": "약식표기별 전용·공급면적 소계 및 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          9,
+          10
+        ],
+        "note": "동·라인·층별 공급가와 세대수. 대지비·건축비 및 납부액 대조."
+      },
+      "loan": {
+        "pages": [
+          9,
+          46,
+          47
+        ],
+        "note": "중도금 60% 6회, 지정 금융기관 이자후불제, 계약금 완납과 대출이자 부담 조건"
+      },
+      "downPayment": {
+        "pages": [
+          9
+        ],
+        "note": "계약금 5% 중 계약 시 1,000만원, 2026-10-07 잔여액 납부"
+      },
+      "remainder": {
+        "pages": [
+          9
+        ],
+        "note": "입주지정일 35%"
+      },
+      "balcony": {
+        "pages": [
+          50,
+          51
+        ],
+        "note": "타입별 부가세 포함 확장비 및 계약금 10%·잔금 90%"
+      },
+      "options": {
+        "pages": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "note": "시스템에어컨·가전·중문·붙박이장·제습기·ZENITH UP&UP·단열필름·방충망·탄성코트. 발코니 확장 시 유상 선택. 표의 무상 선택은 별도."
+      },
+      "parties": {
+        "pages": [
+          74
+        ],
+        "note": "사업주체 소사본1의1구역 재개발정비사업조합, 시공 두산건설·쌍용건설"
+      },
+      "guarantee": {
+        "pages": [
+          71
+        ],
+        "note": "주택도시보증공사 분양보증 711,727,250,000원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제지역, 민간택지, 상한제 미적용, 전매제한 1년, 재당첨제한 및 거주의무 없음"
+      },
+      "schedule": {
+        "pages": [
+          1,
+          29,
+          42
+        ],
+        "note": "공고 요약, 청약·계약 일정"
+      }
+    }
+  }
+}
