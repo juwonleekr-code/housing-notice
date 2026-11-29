@@ -1214,6 +1214,43 @@
       "avgPyeongPrice": 1581.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "dalseo-xi-zenique",
+      "name": "달서자이 제니크",
+      "sido": "대구광역시",
+      "sigungu": "달서구",
+      "district": "본리동",
+      "units": 360,
+      "moveIn": "2027-02",
+      "avgPyeong": 1542.0,
+      "kookmin84Ratio": 100,
+      "loanType": null,
+      "loanRatio": null,
+      "downPaymentGrade": null,
+      "developer": "주식회사 제이비스",
+      "trust": "교보자산신탁(주)",
+      "constructor": "지에스건설(주)",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 1958.521,
+      "balconyType": null,
+      "balconyPrice84": null,
+      "balconyByType": false,
+      "balconyNote": "전 타입 발코니 확장 시공. 확장비(부가세 포함)는 공급가에 포함되며 별도 금액은 공고에 기재되지 않았습니다.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 100만원 정액, 계약 후 7일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-08-06",
+      "brand": "자이",
+      "location": {
+        "sido": "대구광역시",
+        "sigungu": "달서구",
+        "district": "본리동",
+        "address": "대구광역시 달서구 본리동 661-9번지 일원"
+      },
+      "avgPyeongPrice": 1542.0,
+      "registrationVersion": 1,
+      "remainderRatio": null
     }
   ]
 }
