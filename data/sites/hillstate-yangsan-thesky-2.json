@@ -1,0 +1,194 @@
+{
+  "id": "hillstate-yangsan-thesky-2",
+  "name": "힐스테이트 양산더스카이 2단지",
+  "approvalNo": "양산시 공동주택과-23974호(2026.06.11)",
+  "noticeDate": "2026-06-12",
+  "correctionDate": null,
+  "location": {
+    "sido": "경상남도",
+    "sigungu": "양산시",
+    "address": "경상남도 양산시 물금읍 범어리 940-2번지 일원",
+    "district": null,
+    "showroom": "경상남도 양산시 물금읍 범어리 2769-3"
+  },
+  "building": {
+    "scale": "지하 3층, 지상 1~20층, 4개동",
+    "totalUnits": 299,
+    "specialUnits": 166,
+    "generalUnits": 133,
+    "moveIn": "2029-04",
+    "heating": "개별난방",
+    "parking": 414,
+    "seismic": "Ⅶ등급, 0.239g",
+    "schoolElem": "서남초등학교 배치 가능",
+    "regulated": false,
+    "resaleRestriction": false,
+    "resaleRestrictionPeriod": null,
+    "reWinRestriction": false,
+    "reWinRestrictionPeriod": null,
+    "obligationResidence": false,
+    "priceCap": false,
+    "landType": "민간택지, 분양가상한제 미적용"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.9836,
+      "supply": 109.5797,
+      "pyeong": 25.71,
+      "units": 261,
+      "ratio": 87.29,
+      "special": 144,
+      "general": 117,
+      "avgPrice": 52145,
+      "pyeongPrice": 1573,
+      "revenueEok": 1360.974,
+      "balconyWon": 20000000,
+      "note": null
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.9478,
+      "supply": 109.5669,
+      "pyeong": 25.7,
+      "units": 18,
+      "ratio": 6.02,
+      "special": 11,
+      "general": 7,
+      "avgPrice": 49794,
+      "pyeongPrice": 1502,
+      "revenueEok": 89.63,
+      "balconyWon": 20000000,
+      "note": null
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.9729,
+      "supply": 107.847,
+      "pyeong": 25.7,
+      "units": 19,
+      "ratio": 6.35,
+      "special": 11,
+      "general": 8,
+      "avgPrice": 49452,
+      "pyeongPrice": 1516,
+      "revenueEok": 93.958,
+      "balconyWon": 20000000,
+      "note": null
+    },
+    {
+      "type": "159P",
+      "exclusive": 159.9969,
+      "supply": 208.3715,
+      "pyeong": 48.4,
+      "units": 1,
+      "ratio": 0.33,
+      "special": 0,
+      "general": 1,
+      "avgPrice": 109800,
+      "pyeongPrice": 1742,
+      "revenueEok": 10.98,
+      "balconyWon": 40000000,
+      "note": "20층 1세대, 부가가치세 포함"
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 1566,
+    "totalRevenueEok": 1555.542,
+    "method": "층별 공급금액 × 세대수 합계 ÷ 총 공급평수",
+    "note": "전용평수와 공급평수 구분. 발코니 및 옵션 제외",
+    "kookmin84Ratio": 99.67,
+    "verdict": "국민주택규모 99.67%의 단지. 평균 평당가 1,566만원, 총 분양매출 1,555.5420억원. 계약금 500만원 정액 및 중도금무이자 조건."
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "84A": "20,000,000원",
+      "84B": "20,000,000원",
+      "84C": "20,000,000원",
+      "159P": "40,000,000원"
+    },
+    "developerView": "전세대 확장 계약 시 매출 60억원"
+  },
+  "loan": {
+    "ratio": 60,
+    "type": "중도금무이자",
+    "detail": "중도금 60% 무이자 대출 알선",
+    "benefitManwon84A": null,
+    "benefitBasis": "금리 및 이자지원 금액 미기재",
+    "drawdownLimit": "계약금 5% 완납 후 협약 금융기관 신청, 개인별 대출 제한 가능",
+    "developerView": "시행위탁자 중도금 이자 부담"
+  },
+  "downPayment": {
+    "grade": "C",
+    "structure": "계약금 5% 중 계약시 500만원, 15일 이내 잔여 계약금, 중도금 60%, 잔금 35%",
+    "initialCashManwon": 500,
+    "initialCashRatio": 0.96,
+    "gradeNote": "1차 계약금 정액제, 초기 현금부담률은 84A 평균 분양가 기준"
+  },
+  "options": {
+    "essentialManwon": 1111,
+    "essentialRatio": 2.13,
+    "fullManwon": null,
+    "fullRatio": null,
+    "estDeveloperOptionRevenueEok": null,
+    "developerView": "발코니 확장 계약 전제. 풀옵션 조합 및 중복 여부 재검증 필요",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": "84A 일반형 전실 시스템에어컨 6대",
+        "manwon84A": 1111,
+        "ratio": 2.13
+      },
+      {
+        "tier": "풀옵션",
+        "desc": null,
+        "manwon84A": null,
+        "ratio": null
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-06-12",
+    "correctionDate": null,
+    "special": "2026-06-22",
+    "general1": "2026-06-23",
+    "general2": "2026-06-24",
+    "winnerAnnounce": "2026-07-01",
+    "docSubmit": "2026-07-02 ~ 2026-07-12",
+    "contract": "2026-07-13 ~ 2026-07-15",
+    "interim": {
+      "1회": "2026-12-21",
+      "2회": "2027-05-21",
+      "3회": "2027-10-21",
+      "4회": "2028-03-21",
+      "5회": "2028-07-21",
+      "6회": "2028-11-21"
+    }
+  },
+  "parties": {
+    "developer": "㈜코윈",
+    "trust": "㈜무궁화신탁",
+    "constructor": "현대건설㈜",
+    "trustNote": "관리형토지신탁",
+    "note": "시행위탁자 ㈜코윈, 시행수탁자 ㈜무궁화신탁"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 1011.1023,
+    "certNo": "제01292026-101-0003200호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": "Ⅶ등급, 0.239g"
+  },
+  "specialSupply": {
+    "institution": 30,
+    "multiChild": 30,
+    "newlywed": 68,
+    "elderParent": 10,
+    "firstHome": 28,
+    "total": 166
+  }
+}
