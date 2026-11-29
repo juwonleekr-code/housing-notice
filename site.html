@@ -278,6 +278,9 @@ function normalize(d){
   d._resale   = d.resaleRestriction!=null ? d.resaleRestriction : bld.resaleRestriction;
   d._loanType = d.loanType || dp.loanType || loan.type;
   d._loanRatio= d.loanRatio!= null ? d.loanRatio : (dp.loanRatio != null ? dp.loanRatio : loan.ratio);
+  d._loanLabel = loan.financedRatio==null
+    ? (d._loanType||'—')+(d._loanRatio!=null?' '+d._loanRatio+'%':'')
+    : `${d._loanRatio}% · ${d._loanType||''} 대출 ${loan.financedRatio}% 한도 · 자납 ${fmt(d._loanRatio-loan.financedRatio,4)}%`;
   d._loanDetail= loan.detail || '';
   d._loanBenefit= loan.benefitManwon84A ? `84A 기준 중도금 이자절감 약 ${fmt(loan.benefitManwon84A)}만원 추정` : '';
   d._dpGrade  = d.downPaymentGrade || dp.grade;
@@ -375,7 +378,7 @@ function renderHero(d){
   if(d._regulated!=null)m.push(d._regulated?badge('b-danger','규제지역'):badge('b-n','비규제'));
   if(d._resale)m.push(badge('b-warn','전매제한 '+(typeof d._resale==='string'?d._resale:'')));
   if(d._loanType)m.push(badge(d._loanType==='무이자'?'b-green':'b-warn',
-    '중도금 '+d._loanType+(d._loanRatio!=null?' '+d._loanRatio+'%':'')));
+    '중도금 '+d._loanLabel));
   if(d._dpGrade){const cl={A:'b-green',B:'b-green',C:'b-warn',D:'b-danger'}[d._dpGrade]||'b-n';
     m.push(badge(cl,'계약금 '+d._dpGrade+'등급'));}
   if(d._moveIn)m.push(badge('b-n','입주 '+d._moveIn));
@@ -450,7 +453,7 @@ function renderPL(d){
     {label:'가중 평당분양가', val:d._avgPP!=null?fmt(d._avgPP):'—', unit:'만/평',cls:'blue'},
     {label:'HUG 보증한도',   val:d._hug !=null?fmt(d._hug) :'—', unit:'억'},
     {label:'국민평형 비중',   val:pct(d._k84r), unit:''},
-    {label:'중도금 방식',     val:(d._loanType||'—')+(d._loanRatio!=null?' '+d._loanRatio+'%':''), unit:''},
+    {label:'중도금 방식',     val:d._loanLabel, unit:''},
     {label:'풀옵션 비중',     val:d._fullOpt!=null?pct(d._fullOpt):'—', unit:''},
   ];
   document.getElementById('plGrid').innerHTML=items.map(i=>

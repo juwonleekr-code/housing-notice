@@ -310,6 +310,8 @@ def derive_entry(site):
             'balconyByType': len(by_type) > 1,
             'balconyNote': bal.get('note'),
         })
+        if 'financedRatio' in loan:
+            e['financedRatio'] = loan['financedRatio']
     else:
         e.update(balcony_fields(site))
     return e

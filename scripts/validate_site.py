@@ -171,6 +171,9 @@ def verify_terms(site, types, errors):
     known = sum(value for value in ratios if value is not None)
     if known > 100 or (None not in ratios and known != 100):
         errors.append("계약금·중도금·잔금 비율 합계 오류")
+    financed = loan.get("financedRatio")
+    if financed is not None and (loan["ratio"] is None or financed > loan["ratio"]):
+        errors.append("중도금 대출 한도는 중도금 납부 비율 이하여야 함")
     if dp["ratio"] is not None and not dp["structure"]:
         errors.append("계약금 비율의 납부구조 필요")
     steps = dp["steps"] or []

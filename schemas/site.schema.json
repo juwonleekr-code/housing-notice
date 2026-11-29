@@ -224,6 +224,11 @@
           "minimum": 0,
           "maximum": 100
         },
+        "financedRatio": {
+          "type": "number",
+          "minimum": 0,
+          "maximum": 100
+        },
         "count": {
           "type": [
             "integer",

@@ -242,9 +242,12 @@ function paymentBlock(s){
     : rawType;
   const loanCls = loanLabel==='무이자' ? 'pf-free' : loanLabel ? 'pf-paid' : '';
 
+  const loanNote = s.financedRatio==null ? loanLabel
+    : `${loanLabel} 대출 ${s.financedRatio}% 한도 · 자납 ${fmt(s.loanRatio-s.financedRatio)}%`;
+
   return `<div class="pf-block">
     <span class="pf-lbl">계약금</span><span class="pf-pct">${dp}%</span><span class="pf-desc">${dpNote}</span>
-    <span class="pf-lbl">중도금</span><span class="pf-pct">${loan}%</span><span class="pf-desc ${loanCls}">${loanLabel}</span>
+    <span class="pf-lbl">중도금</span><span class="pf-pct">${loan}%</span><span class="pf-desc ${loanCls}">${loanNote}</span>
     <span class="pf-lbl">잔금</span><span class="pf-pct">${rem}%</span><span class="pf-desc"></span>
   </div>`;
 }
