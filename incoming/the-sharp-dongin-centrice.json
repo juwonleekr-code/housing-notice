@@ -1,0 +1,1397 @@
+{
+  "id": "the-sharp-dongin-centrice",
+  "name": "더샵 동인센트리체",
+  "brand": "더샵",
+  "approvalNo": "대구광역시 중구 건축주택과-43366호(2026.10.01.)",
+  "noticeDate": "2026-10-02",
+  "location": {
+    "sido": "대구광역시",
+    "sigungu": "중구",
+    "district": "동인동1가",
+    "address": "대구광역시 중구 동인동1가 9 일원"
+  },
+  "building": {
+    "totalUnits": 314,
+    "scale": "지하 4층·지상 49층, 2개동",
+    "buildings": 2,
+    "specialUnits": 185,
+    "generalUnits": 129,
+    "moveIn": "2028-06"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.2551,
+      "supply": 115.3736,
+      "units": 84,
+      "special": 49,
+      "general": 35,
+      "avgPrice": 82784.261905,
+      "pyeongPrice": 2372.0,
+      "revenueEok": 695.3878
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.8158,
+      "supply": 116.3866,
+      "units": 92,
+      "special": 54,
+      "general": 38,
+      "avgPrice": 84837.326087,
+      "pyeongPrice": 2410.0,
+      "revenueEok": 780.5034
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.6092,
+      "supply": 116.2937,
+      "units": 46,
+      "special": 28,
+      "general": 18,
+      "avgPrice": 81112.108696,
+      "pyeongPrice": 2306.0,
+      "revenueEok": 373.1157
+    },
+    {
+      "type": "84D",
+      "exclusive": 84.3643,
+      "supply": 115.8208,
+      "units": 92,
+      "special": 54,
+      "general": 38,
+      "avgPrice": 84425.369565,
+      "pyeongPrice": 2410.0,
+      "revenueEok": 776.7134
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 2625.7203,
+    "avgPyeongPrice": 2384.0,
+    "kookmin84Ratio": 100.0,
+    "note": "공고 공급 314세대 기준. 공급금액에 기본 발코니 확장 포함, 별도 유상옵션 제외."
+  },
+  "loan": {
+    "type": "무이자",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-05-31",
+      "2027-07-30",
+      "2027-09-30",
+      "2027-11-30",
+      "2028-01-31",
+      "2028-03-31"
+    ],
+    "detail": "지정 금융기관에서 분양가격의 60% 범위 내 무이자 대출 알선 예정. 계약금 5% 완납 후 신청 가능. 입주지정기간 최초일 전일까지 사업주체가 이자를 부담하며, 최초일부터 계약자가 이자를 직접 납부. 계약자 귀책 등으로 계약 해제 시 대납이자 반환."
+  },
+  "downPayment": {
+    "ratio": 5,
+    "structure": "계약 시 1,000만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+    "initialCashManwon": 1000,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 5% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약 후 30일 이내"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 35
+  },
+  "balcony": {
+    "all": "무상",
+    "byType": {
+      "84A": "0원",
+      "84B": "0원",
+      "84C": "0원",
+      "84D": "0원"
+    },
+    "note": "기본 일괄 적용, 분양가 포함. 별도 비용 없음 및 비확장형 선택 불가."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 3대",
+      "price": 580.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·안방",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 3대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 6대",
+      "price": 960.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·안방·침실 1·2·알파룸",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 6대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 3대",
+      "price": 580.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·안방",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 3대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 5대",
+      "price": 836.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·안방·침실 1·2",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 5대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 3대",
+      "price": 580.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·안방",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 3대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 6대",
+      "price": 960.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·안방·침실 1·2·알파룸",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 6대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 5대",
+      "price": 836.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·안방·침실 1·2",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 5대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 3대",
+      "price": 580.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · 거실·주방·안방",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 3대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "시스템에어컨 5대",
+      "price": 836.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · 거실·주방·안방·침실 1·2",
+      "source": {
+        "pages": [
+          42
+        ],
+        "note": "시스템에어컨 5대 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 860.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 897.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 874.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · LG 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 900.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · LG 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 814.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 삼성 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 852.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 삼성 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 828.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 삼성 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "프리미엄키친",
+      "price": 854.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · 삼성 인덕션 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄키친 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "프리미엄바스",
+      "price": 791.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 공용·부부욕실 특화 및 복합환풍기 포함",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "프리미엄바스 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인월",
+      "price": 285.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·복도·다이닝",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "디자인월 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인월",
+      "price": 234.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·복도·다이닝",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "디자인월 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인월",
+      "price": 257.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·복도·다이닝 · 기본형",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "디자인월 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인월",
+      "price": 219.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·복도·다이닝 · 수납팬트리 선택 시",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "디자인월 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인월",
+      "price": 234.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · 거실·복도·다이닝",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "디자인월 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 203.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 3연동",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "현관 중문 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "수납 팬트리",
+      "price": 217.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 알파룸 시스템가구",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "수납 팬트리 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "수납 팬트리",
+      "price": 292.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 복도·주방 팬트리 시스템가구",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "수납 팬트리 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "와이드 강마루",
+      "price": 142.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 전실",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "와이드 강마루 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "와이드 강마루",
+      "price": 135.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 전실",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "와이드 강마루 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "와이드 강마루",
+      "price": 139.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 전실",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "와이드 강마루 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "와이드 강마루",
+      "price": 135.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D · 전실",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "와이드 강마루 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "안방 파우더장·붙박이장",
+      "price": 349.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "안방 파우더장·붙박이장 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "안방 파우더장·붙박이장",
+      "price": 229.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "안방 파우더장·붙박이장 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "안방 파우더장·대형 드레스룸",
+      "price": 368.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "안방 파우더장·대형 드레스룸 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "안방 파우더장·대형 드레스룸",
+      "price": 358.0,
+      "applicableTypes": [
+        "84D"
+      ],
+      "note": "84D",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "안방 파우더장·대형 드레스룸 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "자녀방 붙박이장",
+      "price": 117.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 침실 1",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "자녀방 붙박이장 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "스마트 감성조명 더샵 루미나 2.0",
+      "price": 426.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 거실 우물천장 직간접조명",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "스마트 감성조명 더샵 루미나 2.0 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스마트홈",
+      "name": "스마트홈 업그레이드",
+      "price": 82.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 13인치 월패드·안면인식 도어폰·스마트 지문인식",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "스마트홈 업그레이드 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 복합환풍기",
+      "price": 146.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 프리미엄바스 미선택 시 선택 가능",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "욕실 복합환풍기 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG FIT & MAX 빌트인 냉장고",
+      "price": 812.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 냉동·냉장·김치냉장고",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG FIT & MAX 빌트인 냉장고 공급가액과 납부액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "삼성 비스포크 빌트인 냉장고",
+      "price": 798.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "84D"
+      ],
+      "note": "84A, 84B, 84C, 84D · 냉동·냉장·김치냉장고",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "삼성 비스포크 빌트인 냉장고 공급가액과 납부액, 부가세 포함"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "주식회사 다온아이앤피",
+    "constructor": "주식회사 포스코이앤씨",
+    "trust": "주식회사 하나자산신탁"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01292026-101-0005500",
+    "amountEok": 1706.718195
+  },
+  "schedule": {
+    "special": "2026-10-12",
+    "general1": "2026-10-13",
+    "general2": "2026-10-14",
+    "winnerAnnounce": "2026-10-20",
+    "docSubmit": "2026-10-26 ~ 2026-10-28",
+    "contract": "2026-11-02 ~ 2026-11-04"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": true,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "21bacace8ce7d1ce942a42c22e4c34547becb286c3bfa1ac5862b9be7f861acb",
+    "pageCount": 66,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66
+    ],
+    "floorPrices": [
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 811060000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 819380000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 831850000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 836010000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "40~45층",
+        "units": 6,
+        "priceWon": 844330000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 40~45층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 4호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 806900000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 102동 4호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 4호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 819380000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 102동 4호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 4호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 831850000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 102동 4호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 4호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 836010000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 102동 4호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 4호",
+        "floor": "40~45층",
+        "units": 6,
+        "priceWon": 844330000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 102동 4호 40~45층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 3호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 834540000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 101동 3호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 3호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 843100000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 101동 3호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 3호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 855940000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 101동 3호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 3호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 860220000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 101동 3호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 3호",
+        "floor": "40~49층",
+        "units": 10,
+        "priceWon": 868780000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 101동 3호 40~49층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 2호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 813420000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 102동 2호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 2호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 821930000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 102동 2호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 2호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 851740000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 102동 2호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 2호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 856000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 102동 2호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 2호",
+        "floor": "40~49층",
+        "units": 10,
+        "priceWon": 864520000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84B 102동 2호 40~49층 분양가 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "102동 1호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 793000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84C 102동 1호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "102동 1호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 801130000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84C 102동 1호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "102동 1호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 813330000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84C 102동 1호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "102동 1호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 817400000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84C 102동 1호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "102동 1호",
+        "floor": "40~49층",
+        "units": 10,
+        "priceWon": 825530000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84C 102동 1호 40~49층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "101동 2호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 830490000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84D 101동 2호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "101동 2호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 839000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84D 101동 2호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "101동 2호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 851780000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84D 101동 2호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "101동 2호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 856040000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84D 101동 2호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "101동 2호",
+        "floor": "40~49층",
+        "units": 10,
+        "priceWon": 864560000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 101동 2호 40~49층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "102동 3호",
+        "floor": "3~9층",
+        "units": 7,
+        "priceWon": 809330000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 102동 3호 3~9층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "102동 3호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 818090000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 102동 3호 10~19층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "102동 3호",
+        "floor": "20~29층",
+        "units": 9,
+        "priceWon": 847520000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 102동 3호 20~29층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "102동 3호",
+        "floor": "30~39층",
+        "units": 10,
+        "priceWon": 851720000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 102동 3호 30~39층 분양가 표"
+        }
+      },
+      {
+        "type": "84D",
+        "group": "102동 3호",
+        "floor": "40~49층",
+        "units": 10,
+        "priceWon": 860480000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84D 102동 3호 40~49층 분양가 표"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          6
+        ],
+        "note": "공고명·최초 공고일·승인번호·주택관리번호 2026000494"
+      },
+      "location": {
+        "pages": [
+          6
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          6
+        ],
+        "note": "314세대, 특별 185세대·일반 129세대, 2028년 6월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          6
+        ],
+        "note": "약식표기별 공급·전용면적 및 분양 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          7,
+          8
+        ],
+        "note": "동·호·층별 공급가·세대수 및 대지비·건축비·납부액 대조"
+      },
+      "loan": {
+        "pages": [
+          7,
+          39,
+          40
+        ],
+        "note": "중도금 60%, 지정 금융기관 이용 시 무이자"
+      },
+      "downPayment": {
+        "pages": [
+          7
+        ],
+        "note": "계약금 5%, 1,000만원 정액과 계약 후 30일 이내 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          7
+        ],
+        "note": "입주지정일 35%"
+      },
+      "balcony": {
+        "pages": [
+          8,
+          41,
+          55
+        ],
+        "note": "전 세대 기본 일괄 적용, 분양가 포함, 확장 여부 선택 불가"
+      },
+      "options": {
+        "pages": [
+          42,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "note": "타입별 유상옵션 VAT 포함, 계약 시 10%·입주지정일 90%."
+      },
+      "parties": {
+        "pages": [
+          65
+        ],
+        "note": "시행수탁자, 시행위탁자 및 시공사 상호"
+      },
+      "guarantee": {
+        "pages": [
+          62
+        ],
+        "note": "주택도시보증공사 170,671,819,500원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제, 민간택지, 분양가상한제 미적용, 전매 6개월, 재당첨제한·거주의무 없음"
+      },
+      "schedule": {
+        "pages": [
+          1
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
