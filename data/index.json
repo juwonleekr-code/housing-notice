@@ -1737,6 +1737,43 @@
       "avgPyeongPrice": 2353.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "samcheon-haneulchae-laviel",
+      "name": "삼천 하늘채 라비엘",
+      "sido": "전북특별자치도",
+      "sigungu": "전주시",
+      "district": "완산구 삼천동1가",
+      "units": 602,
+      "moveIn": "2029-11",
+      "avgPyeong": 1595.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "삼천주공3 재건축정비사업조합",
+      "trust": null,
+      "constructor": "코오롱글로벌 주식회사",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 491.4251,
+      "balconyType": "유상",
+      "balconyPrice84": null,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%·계약 후 30일 10%·입주 시 80%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약 후 30일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-09-18",
+      "brand": "하늘채",
+      "location": {
+        "sido": "전북특별자치도",
+        "sigungu": "전주시",
+        "district": "완산구 삼천동1가",
+        "address": "전북특별자치도 전주시 완산구 삼천동1가 585-4번지 일원"
+      },
+      "avgPyeongPrice": 1595.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30
     }
   ]
 }
