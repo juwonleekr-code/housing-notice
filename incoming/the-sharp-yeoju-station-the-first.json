@@ -1,0 +1,1364 @@
+{
+  "id": "the-sharp-yeoju-station-the-first",
+  "name": "더샵 여주역더퍼스트",
+  "brand": "더샵",
+  "approvalNo": "여주시 건축과-47338호(2026.09.02.)",
+  "noticeDate": "2026-09-03",
+  "location": {
+    "sido": "경기도",
+    "sigungu": "여주시",
+    "district": "홍문동",
+    "address": "경기도 여주시 홍문동 332-2번지 일원"
+  },
+  "building": {
+    "totalUnits": 696,
+    "scale": "지하 2층·지상 29층, 7개동",
+    "buildings": 7,
+    "specialUnits": 383,
+    "generalUnits": 313,
+    "moveIn": "2029-08"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.6536,
+      "supply": 112.4076,
+      "units": 546,
+      "special": 299,
+      "general": 247,
+      "avgPrice": 51422.959707,
+      "pyeongPrice": 1512.0,
+      "revenueEok": 2807.6936
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.0452,
+      "supply": 113.0481,
+      "units": 124,
+      "special": 68,
+      "general": 56,
+      "avgPrice": 51318.314516,
+      "pyeongPrice": 1501.0,
+      "revenueEok": 636.3471
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.8414,
+      "supply": 112.3926,
+      "units": 26,
+      "special": 16,
+      "general": 10,
+      "avgPrice": 50165.307692,
+      "pyeongPrice": 1476.0,
+      "revenueEok": 130.4298
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 3574.4705,
+    "avgPyeongPrice": 1509.0,
+    "kookmin84Ratio": 100.0,
+    "note": "공고 공급분 696세대의 공급금액 기준. 발코니 확장비·유상옵션 제외."
+  },
+  "loan": {
+    "type": "이자후불제",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-01-20",
+      "2027-06-21",
+      "2027-11-19",
+      "2028-04-20",
+      "2028-09-20",
+      "2029-02-20"
+    ],
+    "detail": "사업주체 지정 금융기관에서 분양대금의 60% 범위 내 대출 알선 예정. 지정 금융기관 이용 시 이자후불제 적용. 입주지정기간 최초일 전일까지 사업주체가 이자를 대납하고 계약자는 입주 시 지정 기일까지 대납이자를 일시 납부."
+  },
+  "downPayment": {
+    "ratio": 10,
+    "structure": "계약 시 1,000만원 정액, 계약 후 2개월 이내 10% 중 잔여액 납부",
+    "initialCashManwon": 1000,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 10% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약 후 2개월 이내"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 30
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "84A": "16368000원",
+      "84B": "16929000원",
+      "84C": "17226000원"
+    },
+    "note": "부가세 포함, 일괄 확장 선택 계약. 계약 시 10%·입주지정일 90%. 유상옵션은 확장 시 선택 가능."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 3대",
+      "price": 644.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 5대",
+      "price": 873.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3 · 프리미엄키친 선택 시 가능",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 6대",
+      "price": 1018.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3·알파룸",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 6대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 3대",
+      "price": 667.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 5대",
+      "price": 887.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1·2·3",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 3대",
+      "price": 648.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 일반 5대",
+      "price": 874.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1·2·3",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 일반 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 3대",
+      "price": 702.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 5대",
+      "price": 965.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3 · 프리미엄키친 선택 시 가능",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 6대",
+      "price": 1126.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3·알파룸",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 6대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 3대",
+      "price": 725.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 5대",
+      "price": 979.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1·2·3",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 3대",
+      "price": 706.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 3대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 프리미엄 5대",
+      "price": 966.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1·2·3",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션 표 LG전자 프리미엄 5대, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "프리미엄키친",
+      "price": 1810.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 타입별 주방 레이아웃 변경, 유럽산 세라믹 벽·상판 및 3구 인덕션 포함",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 프리미엄키친, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "프리미엄키친",
+      "price": 1399.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 타입별 주방 레이아웃 변경, 유럽산 세라믹 벽·상판 및 3구 인덕션 포함",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 프리미엄키친, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "프리미엄키친",
+      "price": 1321.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 타입별 주방 레이아웃 변경, 유럽산 세라믹 벽·상판 및 3구 인덕션 포함",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 프리미엄키친, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "스타일링바스",
+      "price": 590.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 공용욕실 건식세면공간 및 부부욕실 마감 고급화",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 스타일링바스, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "스타일링바스",
+      "price": 599.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 공용욕실 건식세면공간 및 부부욕실 마감 고급화",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 스타일링바스, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "스타일링바스",
+      "price": 619.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 공용욕실 건식세면공간 및 부부욕실 마감 고급화",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 스타일링바스, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "올인원 드레스룸",
+      "price": 223.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · AL 슬라이딩도어, 파우더장 통합, 제습기·전신경",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 올인원 드레스룸, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "올인원 드레스룸",
+      "price": 228.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · AL 슬라이딩도어, 파우더장 통합, 제습기·전신경",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "유상옵션 표 올인원 드레스룸, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "올인원 드레스룸",
+      "price": 226.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · AL 슬라이딩도어, 파우더장 통합, 제습기. 전신경 미포함",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션 표 올인원 드레스룸, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "평면 및 가구",
+      "name": "자녀방 드레스룸",
+      "price": 150.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 침실 3 드레스룸 도어와 시스템가구",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션 표 자녀방 드레스룸, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "키친핏 냉장고 및 수납장",
+      "price": 813.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · LG FIT&MAX 냉장·냉동·김치와 톨장",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 키친핏 냉장고 및 수납장, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "LG전자 식기세척기",
+      "price": 144.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · DIE5PT",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 LG전자 식기세척기, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "LG전자 3구 인덕션",
+      "price": 132.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · BEI3ASB4BI. 프리미엄키친에 인덕션 포함",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 LG전자 3구 인덕션, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "LG전자 전기오븐",
+      "price": 53.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · MZ385EBT1",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 LG전자 전기오븐, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "스마트 감성조명 더샵 루미나",
+      "price": 254.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·침실 밝기와 색온도 조절",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 스마트 감성조명 더샵 루미나, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "스마트 감성조명 더샵 루미나",
+      "price": 254.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·침실 밝기와 색온도 조절",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 스마트 감성조명 더샵 루미나, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "스마트 감성조명 더샵 루미나",
+      "price": 285.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·침실 밝기와 색온도 조절",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션 표 스마트 감성조명 더샵 루미나, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "와이드강마루",
+      "price": 148.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 와이드강마루, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "와이드강마루",
+      "price": 152.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 와이드강마루, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "와이드강마루",
+      "price": 145.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 와이드강마루, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 379.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 프리미엄키친 미선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 385.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 프리미엄키친 선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 399.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 프리미엄키친 미선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 461.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 프리미엄키친 선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 620.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 프리미엄키친 미선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "거실·복도 디자인월",
+      "price": 543.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 프리미엄키친 선택 시",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 거실·복도 디자인월, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "주방상판·벽 세라믹타일",
+      "price": 656.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 프리미엄키친 미선택 시 선택 가능",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 주방상판·벽 세라믹타일, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "주방상판·벽 세라믹타일",
+      "price": 668.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 프리미엄키친 미선택 시 선택 가능",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 주방상판·벽 세라믹타일, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "주방상판·벽 세라믹타일",
+      "price": 665.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 프리미엄키친 미선택 시 선택 가능",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 주방상판·벽 세라믹타일, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "3연동 현관 수동중문",
+      "price": 173.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 신발장 하부 조명 포함",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 3연동 현관 수동중문, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "3연동 현관 수동중문",
+      "price": 172.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 신발장 하부 조명 포함",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 3연동 현관 수동중문, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "3연동 현관 수동중문",
+      "price": 172.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 신발장 하부 조명 포함",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 3연동 현관 수동중문, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "안방 붙박이장",
+      "price": 242.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 침실 1 여닫이 붙박이장",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 안방 붙박이장, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "자녀방 붙박이장",
+      "price": 111.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 84A·B 침실 3 / 84C 침실 2 여닫이 붙박이장",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 자녀방 붙박이장, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "가구 및 마감재",
+      "name": "다용도실 포스맥 선반",
+      "price": 70.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 수납선반, 건조대, 분리수거 프레임",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션 표 다용도실 포스맥 선반, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "각실 청정환기시스템",
+      "price": 498.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "유상옵션 표 각실 청정환기시스템, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "각실 청정환기시스템",
+      "price": 501.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "유상옵션 표 각실 청정환기시스템, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "각실 청정환기시스템",
+      "price": 456.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "유상옵션 표 각실 청정환기시스템, 부가세 포함 및 계약금·잔금 대조"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "욕실 복합 환풍기",
+      "price": 146.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 공용·부부욕실 2곳",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "유상옵션 표 욕실 복합 환풍기, 부가세 포함 및 계약금·잔금 대조"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "(주)지엔티디벨롭먼트",
+    "constructor": "(주)포스코이앤씨",
+    "trust": "한국투자부동산신탁(주)"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01282026-101-0007600",
+    "amountEok": 2502.12935
+  },
+  "schedule": {
+    "special": "2026-09-14",
+    "general1": "2026-09-15",
+    "general2": "2026-09-16",
+    "winnerAnnounce": "2026-09-22",
+    "docSubmit": "2026-09-28 ~ 2026-10-02",
+    "contract": "2026-10-06 ~ 2026-10-08"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": true,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "047dd88a0d3316df38e758266ba6decc623cf42d7b82f870f4691f03193477d3",
+    "pageCount": 77,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76,
+      77
+    ],
+    "floorPrices": [
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "1층",
+        "units": 10,
+        "priceWon": 487980000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 1층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "2층",
+        "units": 19,
+        "priceWon": 493690000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 2층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "3~4층",
+        "units": 40,
+        "priceWon": 499920000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 3~4층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "5~9층",
+        "units": 100,
+        "priceWon": 509790000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 5~9층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "10~15층",
+        "units": 120,
+        "priceWon": 516530000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 10~15층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "16층 이상",
+        "units": 257,
+        "priceWon": 519650000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84A 16층 이상, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 487000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 1층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 492690000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 2층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "3~4층",
+        "units": 10,
+        "priceWon": 498910000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 3~4층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "5~9층",
+        "units": 25,
+        "priceWon": 508750000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 5~9층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "10~15층",
+        "units": 30,
+        "priceWon": 515490000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 10~15층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "16층 이상",
+        "units": 54,
+        "priceWon": 518600000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84B 16층 이상, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 476910000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84C 1층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 482490000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84C 2층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "3~4층",
+        "units": 2,
+        "priceWon": 488580000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 84C 3~4층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "5~9층",
+        "units": 5,
+        "priceWon": 498220000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 표 84C 5~9층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "10~15층",
+        "units": 6,
+        "priceWon": 504810000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 표 84C 10~15층, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      },
+      {
+        "type": "84C",
+        "group": null,
+        "floor": "16층 이상",
+        "units": 11,
+        "priceWon": 507860000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 표 84C 16층 이상, 부가세 없음 및 2차 계약금 뒤 차수별 중도금 대조"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          6
+        ],
+        "note": "최초 공고일, 승인번호 및 주택관리번호 2026000394"
+      },
+      "location": {
+        "pages": [
+          6
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          6
+        ],
+        "note": "696세대, 특별공급 383세대, 일반공급 313세대, 2029년 8월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          6
+        ],
+        "note": "공급대상 및 면적 표의 주택형별 공급·전용면적과 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          7,
+          8
+        ],
+        "note": "층별 공급금액·세대수, 대지비·건축비·계약금·중도금 및 잔금 대조"
+      },
+      "loan": {
+        "pages": [
+          7,
+          45,
+          46
+        ],
+        "note": "중도금 60% 6회, 알선 60% 범위 이자후불제, 대납 및 상환 방법"
+      },
+      "downPayment": {
+        "pages": [
+          7
+        ],
+        "note": "계약금 10%, 계약 시 1,000만원 및 계약 후 2개월 이내 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          7
+        ],
+        "note": "입주지정일 30%"
+      },
+      "balcony": {
+        "pages": [
+          47,
+          48,
+          49
+        ],
+        "note": "타입별 확장비 VAT 포함과 납부비율, 일괄 확장 및 유상옵션 조건"
+      },
+      "options": {
+        "pages": [
+          49,
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "note": "타입별 유상옵션 공급금액 VAT 포함, 계약 시 10%·입주지정일 90%, 확장 시 선택 가능"
+      },
+      "parties": {
+        "pages": [
+          75
+        ],
+        "note": "사업주체·시행위탁자·시공사 표의 상호"
+      },
+      "guarantee": {
+        "pages": [
+          73
+        ],
+        "note": "주택도시보증공사 250,212,935,000원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제, 분양가상한제 미적용, 민간택지, 전매 6개월, 거주의무·재당첨제한 없음"
+      },
+      "schedule": {
+        "pages": [
+          1
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
