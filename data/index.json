@@ -993,6 +993,42 @@
         "showroom": "충청남도 천안시 서북구 성성동 45-17"
       },
       "avgPyeongPrice": 1637
+    },
+    {
+      "id": "uiwang-station-skview",
+      "name": "의왕역 SK VIEW",
+      "sido": "경기도",
+      "sigungu": "의왕시",
+      "district": "부곡가구역 주택재개발정비사업",
+      "units": 820,
+      "moveIn": "2029-12",
+      "avgPyeong": 3200,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 40,
+      "downPaymentGrade": "C",
+      "developer": "부곡가구역주택재개발정비사업조합",
+      "trust": null,
+      "constructor": "에스케이에코플랜트㈜ (SK VIEW)",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 7612.3,
+      "balconyType": "유상",
+      "balconyPrice84": 2100,
+      "balconyByType": true,
+      "balconyNote": "유상",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약금 10% = 1차 계약시 정액 1,000만 + 2차 계약후 30일 이내 잔여. 중도금 60%(6회, 대출 알선 40%), 잔금 30%.",
+      "noticeDate": "2026-07-10",
+      "brand": "SK VIEW",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "의왕시",
+        "address": "경기도 의왕시 삼동 192-244번지 일원",
+        "district": "부곡가구역 주택재개발정비사업",
+        "showroom": "경기도 의왕시 삼동 277-6번지"
+      },
+      "avgPyeongPrice": 3200
     }
   ]
 }
