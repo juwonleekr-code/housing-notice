@@ -1,0 +1,3235 @@
+{
+  "id": "cheonan-ipark-city-3",
+  "name": "천안 아이파크 시티 3단지",
+  "brand": "아이파크",
+  "approvalNo": "천안시청 공동주택과-37448호(2026.09.03.)",
+  "noticeDate": "2026-09-04",
+  "location": {
+    "sido": "충청남도",
+    "sigungu": "천안시",
+    "district": "서북구 부대동",
+    "address": "충청남도 천안시 서북구 부대동 394-2번지 일원"
+  },
+  "building": {
+    "totalUnits": 896,
+    "scale": "지하 3층·지상 20~35층, 7개동",
+    "buildings": 7,
+    "specialUnits": 314,
+    "generalUnits": 537,
+    "moveIn": "2029-06"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.8786,
+      "supply": 112.8886,
+      "units": 329,
+      "special": 178,
+      "general": 151,
+      "avgPrice": 58371.550152,
+      "pyeongPrice": 1709.0,
+      "revenueEok": 1920.424
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.9323,
+      "supply": 113.9684,
+      "units": 172,
+      "special": 93,
+      "general": 79,
+      "avgPrice": 56929.244186,
+      "pyeongPrice": 1651.0,
+      "revenueEok": 979.183
+    },
+    {
+      "type": "102A",
+      "exclusive": 102.888,
+      "supply": 136.2494,
+      "units": 230,
+      "special": 29,
+      "general": 201,
+      "avgPrice": 69597.043478,
+      "pyeongPrice": 1689.0,
+      "revenueEok": 1600.732
+    },
+    {
+      "type": "102B",
+      "exclusive": 102.7602,
+      "supply": 138.7526,
+      "units": 19,
+      "special": 1,
+      "general": 18,
+      "avgPrice": 67881.578947,
+      "pyeongPrice": 1617.0,
+      "revenueEok": 128.975
+    },
+    {
+      "type": "116",
+      "exclusive": 116.8234,
+      "supply": 155.6499,
+      "units": 101,
+      "special": 13,
+      "general": 88,
+      "avgPrice": 79727.128713,
+      "pyeongPrice": 1693.0,
+      "revenueEok": 805.244
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 5434.558,
+    "avgPyeongPrice": 1688.0,
+    "kookmin84Ratio": 58.9,
+    "note": "임대 45세대를 제외한 공고 공급분 851세대의 공급금액 기준. 전용 85㎡ 초과 주택형 부가세 포함. 발코니 확장비·유상옵션 제외."
+  },
+  "loan": {
+    "type": "이자후불제",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-02-10",
+      "2027-08-09",
+      "2028-01-10",
+      "2028-06-08",
+      "2028-11-08",
+      "2029-03-08"
+    ],
+    "detail": "사업주체 지정 금융기관에서 분양대금의 60% 범위 내 대출 알선 예정. 지정 금융기관 이용 시 이자후불제 적용. 계약금 10% 완납 후 대출 가능. 사업주체의 대납이자 전액은 잔금 납부 시 일괄 납부."
+  },
+  "downPayment": {
+    "ratio": 10,
+    "structure": "계약 시 1,000만원 정액, 계약 후 1개월 이내 10% 중 잔여액 납부",
+    "initialCashManwon": 1000,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 10% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약 후 1개월 이내"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 30
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "84A": "14000000원",
+      "84B": "14000000원",
+      "102A": "17000000원",
+      "102B": "17000000원",
+      "116": "20000000원"
+    },
+    "note": "부가세 포함, 일괄 확장 선택 계약. 계약 시 10%·입주지정일 90%. 유상옵션은 확장 시 선택 가능."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 6대",
+      "price": 1065.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 5대",
+      "price": 922.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 3대",
+      "price": 582.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 6대",
+      "price": 1307.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 5대",
+      "price": 1123.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 3대",
+      "price": 703.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 5대",
+      "price": 922.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 3대",
+      "price": 582.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 5대",
+      "price": 1123.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 3대",
+      "price": 703.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 6대",
+      "price": 1074.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 5대",
+      "price": 931.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 3대",
+      "price": 592.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 6대",
+      "price": 1316.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 5대",
+      "price": 1133.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 3대",
+      "price": 713.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 5대",
+      "price": 931.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 3대",
+      "price": 592.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 5대",
+      "price": 1133.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 3대",
+      "price": 713.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 5대",
+      "price": 970.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "유상옵션 표 일반형 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 그릴 3대",
+      "price": 647.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 일반형 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 5대",
+      "price": 1171.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 공기청정 그릴 3대",
+      "price": 772.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 일반형 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 6대",
+      "price": 1283.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 5대",
+      "price": 1106.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 3대",
+      "price": 699.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 6대",
+      "price": 1544.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 5대",
+      "price": 1323.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 3대",
+      "price": 829.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 5대",
+      "price": 1106.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 3대",
+      "price": 699.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 5대",
+      "price": 1323.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 3대",
+      "price": 829.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 6대",
+      "price": 1291.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 5대",
+      "price": 1115.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 3대",
+      "price": 708.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 6대",
+      "price": 1551.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2+알파룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 6대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 5대",
+      "price": 1332.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 3대",
+      "price": 838.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 5대",
+      "price": 1115.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 3대",
+      "price": 708.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 5대",
+      "price": 1332.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 3대",
+      "price": 838.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 5대",
+      "price": 1163.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 그릴 3대",
+      "price": 772.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 5대",
+      "price": 1380.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방+침실1+침실2",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 5대, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "프리미엄·인피니트 공기청정 그릴 3대",
+      "price": 903.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · LG전자·삼성전자, 거실+주방+안방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "유상옵션 표 프리미엄·인피니트 공기청정 그릴 3대, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 720.0,
+      "applicableTypes": [
+        "84A",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 102A, 102B, 116 · LG전자 M62BAAA332+Z334AAA151",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 640.0,
+      "applicableTypes": [
+        "84A",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 102A, 102B, 116 · LG전자 BC1L4AA+BC1F4AA+BC1K4AA",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 650.0,
+      "applicableTypes": [
+        "84A",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 102A, 102B, 116 · 삼성전자 RM70F64R1G+RQ33DB74E1AP",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 650.0,
+      "applicableTypes": [
+        "84A",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 102A, 102B, 116 · 삼성전자 RR40C78(9)95AP+RZ34C78(9)65AP+RQ34C78(9)45AP",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 820.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자 M62BAAA332+Z334AAA151",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 650.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · LG전자 BC1L4AA+BC1F4AA+BC1K4AA",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 750.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 삼성전자 RM70F64R1G+RQ33DB74E1AP",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "빌트인 냉장고",
+      "price": 660.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 삼성전자 RR40C78(9)95AP+RZ34C78(9)65AP+RQ34C78(9)45AP",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 빌트인 냉장고, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "식기세척기",
+      "price": 145.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · LG DIE6PT 14인용",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 식기세척기, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "식기세척기",
+      "price": 89.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 삼성 DW80F71Y1SEW 12인용",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 식기세척기, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "전기쿡탑",
+      "price": 105.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · LG BEI3ASB4BIE 블랙",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 전기쿡탑, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "전기쿡탑",
+      "price": 120.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · LG BEI3ANHLBIE 화이트",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 전기쿡탑, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "전기쿡탑",
+      "price": 95.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 삼성 NZ63B5056AK 플렉스존",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 전기쿡탑, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "전기쿡탑",
+      "price": 68.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 삼성 NZ63DG403EFK",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 전기쿡탑, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "오븐",
+      "price": 25.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · LG MZ385EBTA",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "유상옵션 표 오븐, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방가전",
+      "name": "오븐 업그레이드",
+      "price": 55.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 삼성 NQ50T8539BK",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 오븐 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 156.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 원슬라이딩 도어",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 중문, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 156.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 원슬라이딩 도어",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 중문, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 156.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 원슬라이딩 도어",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 중문, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 156.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 원슬라이딩 도어",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 중문, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 206.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 3연동 슬라이딩 도어",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 중문, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 특화",
+      "price": 96.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 현관 방화문 측벽 판넬",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 특화",
+      "price": 96.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 현관 방화문 측벽 판넬",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 특화",
+      "price": 96.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 현관 방화문 측벽 판넬",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 특화",
+      "price": 96.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 현관 방화문 측벽 판넬",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 특화",
+      "price": 96.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 현관 방화문 측벽 판넬",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 현관 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방특화",
+      "price": 854.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 더블팬트리·장식장·플랩 상부장·하부장",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방특화",
+      "price": 468.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 조명형 플랩 상부장·LPM 하부장",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방특화",
+      "price": 1089.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 팬트리·홈바 장식장·플랩 상부장·복도 키큰장",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방특화",
+      "price": 534.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 조명형 플랩 상부장",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방특화",
+      "price": 874.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 빅아일랜드·플랩 상부장·장식장",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 212.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 186.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 무상선택형(알파룸)",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 201.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방특화형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 193.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 204.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 244.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 주방특화형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 221.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 엔지니어드스톤 벽",
+      "price": 201.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 엔지니어드스톤 벽, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 953.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 827.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 무상선택형(알파룸)",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 949.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방특화형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 948.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 881.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 988.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 주방특화형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 893.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 851.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 확장기본형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "주방 세라믹 타일",
+      "price": 998.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 주방특화형",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 주방 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "아트월 뒷벽 세라믹 타일",
+      "price": 464.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 아트월 뒷벽 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "아트월 뒷벽 세라믹 타일",
+      "price": 466.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "유상옵션 표 아트월 뒷벽 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "아트월 뒷벽 세라믹 타일",
+      "price": 475.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 아트월 뒷벽 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "아트월 뒷벽 세라믹 타일",
+      "price": 475.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 아트월 뒷벽 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "아트월 뒷벽 세라믹 타일",
+      "price": 475.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 아트월 뒷벽 세라믹 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 특화",
+      "price": 257.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 복도 판넬",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 복도 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 특화",
+      "price": 740.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 복도 판넬·세라믹 타일",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 복도 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 특화",
+      "price": 299.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 복도 판넬",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 복도 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 특화",
+      "price": 338.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 복도 판넬",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 복도 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 특화",
+      "price": 569.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 복도 판넬",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 복도 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 989.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 벽 판넬·시스템가구·슬라이딩 도어·조명",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 드레스룸 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 735.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 벽 판넬·시스템가구·슬라이딩 도어·조명",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 드레스룸 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 987.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 벽 판넬·시스템가구·슬라이딩 도어·조명",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 드레스룸 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 1200.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 벽 판넬·시스템가구·슬라이딩 도어·조명",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 드레스룸 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 1323.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 벽 판넬·시스템가구·슬라이딩 도어·조명",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 드레스룸 특화, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "광폭 강마루",
+      "price": 167.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 광폭 강마루, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "광폭 강마루",
+      "price": 159.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 광폭 강마루, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "광폭 강마루",
+      "price": 196.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 광폭 강마루, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "광폭 강마루",
+      "price": 195.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 광폭 강마루, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "광폭 강마루",
+      "price": 234.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 광폭 강마루, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방 특화",
+      "name": "고급 사각 싱크볼 및 수전",
+      "price": 111.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 리젠스 싱크볼·Nobili 수전",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 고급 사각 싱크볼 및 수전, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 811.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 798.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방특화형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 986.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 948.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방특화형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 739.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 875.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 1053.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 1042.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 주방특화형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 1306.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 1268.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 주방특화형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 800.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 980.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 1",
+      "price": 1138.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 1, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 패키지 2",
+      "price": 1334.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 조명 패키지 2, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "환기케어시스템",
+      "price": 225.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 환기케어시스템, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "환기케어시스템",
+      "price": 213.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 환기케어시스템, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "환기케어시스템",
+      "price": 245.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 확장기본형",
+      "source": {
+        "pages": [
+          48
+        ],
+        "note": "유상옵션 표 환기케어시스템, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "환기케어시스템",
+      "price": 225.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 환기케어시스템, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "환기케어시스템",
+      "price": 257.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 환기케어시스템, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 265.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 전실·확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 331.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 전실·주방특화형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 328.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 전실·확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 331.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 전실·확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 265.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 전실·주방특화형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 328.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 전실·확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동커튼",
+      "price": 276.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 전실·확장기본형",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 전동커튼, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 도어 오토클로저",
+      "price": 131.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 현관 도어 오토클로저, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 샤워부스",
+      "price": 114.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 욕조를 샤워부스로 변경",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 공용욕실 샤워부스, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 샤워부스",
+      "price": 114.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 욕조를 샤워부스로 변경",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 공용욕실 샤워부스, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 샤워부스",
+      "price": 114.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 욕조를 샤워부스로 변경",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 공용욕실 샤워부스, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 샤워부스",
+      "price": 114.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 욕조를 샤워부스로 변경",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 공용욕실 샤워부스, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 샤워부스",
+      "price": 114.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 욕조를 샤워부스로 변경",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 공용욕실 샤워부스, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 수전·금구 업그레이드",
+      "price": 63.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 사틴 마감·샤워부스 무광 프레임",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 수전·금구 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 유럽산 고급 타일",
+      "price": 628.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 욕실 스타일링업",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 유럽산 고급 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 수전·금구 업그레이드",
+      "price": 63.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 사틴 마감",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 수전·금구 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 유럽산 고급 타일",
+      "price": 628.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 욕실 스타일링업",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 유럽산 고급 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 수전·금구 업그레이드",
+      "price": 63.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 사틴 마감",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 수전·금구 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 유럽산 고급 타일",
+      "price": 607.0,
+      "applicableTypes": [
+        "102A"
+      ],
+      "note": "102A · 욕실 스타일링업",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 유럽산 고급 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 수전·금구 업그레이드",
+      "price": 63.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 사틴 마감",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 수전·금구 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 유럽산 고급 타일",
+      "price": 607.0,
+      "applicableTypes": [
+        "102B"
+      ],
+      "note": "102B · 욕실 스타일링업",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 유럽산 고급 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 수전·금구 업그레이드",
+      "price": 80.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 사틴 마감",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 수전·금구 업그레이드, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 유럽산 고급 타일",
+      "price": 838.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · 욕실 스타일링업",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 욕실 유럽산 고급 타일, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "아메리칸스탠다드 비데 일체형 양변기",
+      "price": 198.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · 플랫내추럴, 공용·부부욕실 2개소",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 아메리칸스탠다드 비데 일체형 양변기, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "Vovo 비데 일체형 양변기",
+      "price": 55.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B",
+        "116"
+      ],
+      "note": "84A, 84B, 102A, 102B, 116 · TCB-7000, 공용욕실 1개소",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 Vovo 비데 일체형 양변기, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "힘펠 욕실팬",
+      "price": 108.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "102A",
+        "102B"
+      ],
+      "note": "84A, 84B, 102A, 102B · FHD3-C150P 2개소",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 힘펠 욕실팬, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "힘펠 욕실팬",
+      "price": 54.0,
+      "applicableTypes": [
+        "116"
+      ],
+      "note": "116 · FHD3-C150P, 공용욕실 1개소",
+      "source": {
+        "pages": [
+          49
+        ],
+        "note": "유상옵션 표 힘펠 욕실팬, 부가세 포함"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "아이파크현대산업개발 주식회사",
+    "constructor": "아이파크현대산업개발 주식회사",
+    "trust": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01282026-101-0007800",
+    "amountEok": 3804.1906
+  },
+  "schedule": {
+    "special": "2026-09-14",
+    "general1": "2026-09-15",
+    "general2": "2026-09-16",
+    "winnerAnnounce": "2026-09-22",
+    "docSubmit": "2026-09-30 ~ 2026-10-05",
+    "contract": "2026-10-07 ~ 2026-10-09"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": false,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "6c04a822da54700d56eaa5c5f32f23978c1e3672215431ada37c6c553faa06d0",
+    "pageCount": 72,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "floorPrices": [
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "2층",
+        "units": 12,
+        "priceWon": 540900000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 2층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "3층",
+        "units": 12,
+        "priceWon": 558400000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 3층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "4층",
+        "units": 12,
+        "priceWon": 575800000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 4층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "5~9층",
+        "units": 49,
+        "priceWon": 581600000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 5~9층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "10~19층",
+        "units": 106,
+        "priceWon": 584600000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 10~19층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "301동 1호·303동 4호·304동 1,3호·306,307동 1,2,3,5호",
+        "floor": "20층 이상",
+        "units": 138,
+        "priceWon": 590400000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84A 20층 이상, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "2층",
+        "units": 6,
+        "priceWon": 527300000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 2층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "3층",
+        "units": 6,
+        "priceWon": 544300000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 3층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "4층",
+        "units": 6,
+        "priceWon": 561300000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 4층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "5~9층",
+        "units": 24,
+        "priceWon": 567000000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 5~9층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "10~19층",
+        "units": 53,
+        "priceWon": 569800000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 10~19층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "301동 2호·302동 3호·303동 3호·304동 2호·306,307동 4호",
+        "floor": "20층 이상",
+        "units": 77,
+        "priceWon": 575500000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 84B 20층 이상, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "2층",
+        "units": 8,
+        "priceWon": 645200000,
+        "source": {
+          "pages": [
+            6
+          ],
+          "note": "공급금액 표 102A 2층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "3층",
+        "units": 8,
+        "priceWon": 666000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102A 3층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "4층",
+        "units": 8,
+        "priceWon": 686800000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102A 4층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "5~9층",
+        "units": 40,
+        "priceWon": 693800000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102A 5~9층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "10~19층",
+        "units": 80,
+        "priceWon": 697200000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102A 10~19층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102A",
+        "group": "301동 3,4호·302,303,305동 1,2호",
+        "floor": "20층 이상",
+        "units": 86,
+        "priceWon": 704200000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102A 20층 이상, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 633100000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 2층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 653500000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 3층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 673900000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 4층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "5~9층",
+        "units": 5,
+        "priceWon": 680800000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 5~9층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "10~19층",
+        "units": 10,
+        "priceWon": 684200000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 10~19층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "102B",
+        "group": "305동 3호",
+        "floor": "20층 이상",
+        "units": 1,
+        "priceWon": 691000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 102B 20층 이상, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 740300000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 2층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "3층",
+        "units": 4,
+        "priceWon": 764200000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 3층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "4층",
+        "units": 4,
+        "priceWon": 788100000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 4층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "5~9층",
+        "units": 20,
+        "priceWon": 796100000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 5~9층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "10~19층",
+        "units": 40,
+        "priceWon": 800000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 10~19층, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      },
+      {
+        "type": "116",
+        "group": "302동 4호·304동 4,5호·305동 4호",
+        "floor": "20층 이상",
+        "units": 29,
+        "priceWon": 808000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "공급금액 표 116 20층 이상, 대지비·건축비·부가세 및 납부액 대조"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          6
+        ],
+        "note": "최초 공고일, 승인번호 및 주택관리번호 2026000422"
+      },
+      "location": {
+        "pages": [
+          6
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          6
+        ],
+        "note": "전체 896세대 중 임대 45세대를 제외한 851세대, 특별공급 314세대, 일반공급 537세대, 2029년 6월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          6
+        ],
+        "note": "공급대상 및 면적 표의 주택형별 공급·전용면적과 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          6,
+          7
+        ],
+        "note": "층별 공급금액·세대수, 대지비·건축비·계약금·중도금 및 잔금 대조"
+      },
+      "loan": {
+        "pages": [
+          6,
+          41,
+          42
+        ],
+        "note": "중도금 60% 6회, 알선 60% 범위 이자후불제, 대납 및 상환 방법"
+      },
+      "downPayment": {
+        "pages": [
+          6
+        ],
+        "note": "계약금 10%, 계약 시 1,000만원 및 계약 후 1개월 이내 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          6
+        ],
+        "note": "입주 시 30%"
+      },
+      "balcony": {
+        "pages": [
+          42,
+          43,
+          44
+        ],
+        "note": "타입별 확장비 VAT 포함과 납부비율, 일괄 확장 및 유상옵션 조건"
+      },
+      "options": {
+        "pages": [
+          44,
+          45,
+          46,
+          47,
+          48,
+          49,
+          50
+        ],
+        "note": "타입별 유상옵션 공급금액 VAT 포함, 확장 시 선택 가능, 별도 계약 안내"
+      },
+      "parties": {
+        "pages": [
+          72
+        ],
+        "note": "사업주체 및 시공사 상호"
+      },
+      "guarantee": {
+        "pages": [
+          70
+        ],
+        "note": "주택도시보증공사 380,419,060,000원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제, 분양가상한제 미적용, 민간택지, 전매·거주의무·재당첨제한 없음"
+      },
+      "schedule": {
+        "pages": [
+          1
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
