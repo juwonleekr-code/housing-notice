@@ -1625,6 +1625,43 @@
       "avgPyeongPrice": 1509.0,
       "registrationVersion": 1,
       "remainderRatio": 30
+    },
+    {
+      "id": "cheonan-ipark-city-3",
+      "name": "천안 아이파크 시티 3단지",
+      "sido": "충청남도",
+      "sigungu": "천안시",
+      "district": "서북구 부대동",
+      "units": 896,
+      "moveIn": "2029-06",
+      "avgPyeong": 1688.0,
+      "kookmin84Ratio": 58.9,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "아이파크현대산업개발 주식회사",
+      "trust": null,
+      "constructor": "아이파크현대산업개발 주식회사",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 5434.558,
+      "balconyType": "유상",
+      "balconyPrice84": 1400,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함, 일괄 확장 선택 계약. 계약 시 10%·입주지정일 90%. 유상옵션은 확장 시 선택 가능.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약 후 1개월 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-09-04",
+      "brand": "아이파크",
+      "location": {
+        "sido": "충청남도",
+        "sigungu": "천안시",
+        "district": "서북구 부대동",
+        "address": "충청남도 천안시 서북구 부대동 394-2번지 일원"
+      },
+      "avgPyeongPrice": 1688.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30
     }
   ]
 }
