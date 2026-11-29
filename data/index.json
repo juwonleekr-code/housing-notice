@@ -1140,6 +1140,43 @@
       "avgPyeongPrice": 1655.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "thesharp-tricent",
+      "name": "더샵 트리센트",
+      "sido": "부산광역시",
+      "sigungu": "남구",
+      "district": "문현동",
+      "units": 803,
+      "moveIn": "2029-12",
+      "avgPyeong": 2450.0,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "문현마루지역주택조합",
+      "trust": null,
+      "constructor": "㈜포스코이앤씨",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 1116.59,
+      "balconyType": "유상",
+      "balconyPrice84": 2770,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%, 입주지정일 90%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약일로부터 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-07-24",
+      "brand": "더샵",
+      "location": {
+        "sido": "부산광역시",
+        "sigungu": "남구",
+        "district": "문현동",
+        "address": "부산광역시 남구 문현동 334번지 일원"
+      },
+      "avgPyeongPrice": 2450.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
