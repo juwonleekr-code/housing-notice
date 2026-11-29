@@ -1,0 +1,237 @@
+{
+  "id": "gimpo-hoban-pungmu3",
+  "name": "호반써밋 풍무Ⅲ",
+  "brand": "호반써밋",
+  "approvalNo": "김포시청 주택과-26406호(2026.07.08.)",
+  "noticeDate": "2026-07-09",
+  "correctionDate": null,
+  "location": {
+    "sido": "경기도",
+    "sigungu": "김포시",
+    "address": "경기도 김포시 사우동 458번지 일원",
+    "district": "풍무역세권 B4블록",
+    "showroom": "경기도 김포시 사우동 547-8"
+  },
+  "building": {
+    "scale": "지하 2층, 지상 29층, 8개동",
+    "totalUnits": 660,
+    "specialUnits": 448,
+    "generalUnits": 212,
+    "moveIn": "2029-05",
+    "heating": null,
+    "parking": null,
+    "seismic": null,
+    "schoolElem": null,
+    "regulated": false,
+    "resaleRestriction": true,
+    "resaleRestrictionPeriod": "3년 (소유권이전등기 완료 시 그때까지)",
+    "reWinRestriction": true,
+    "reWinRestrictionPeriod": "10년",
+    "obligationResidence": false,
+    "priceCap": true,
+    "landType": "공공택지 (분양가상한제 적용)"
+  },
+  "unitMix": [
+    {
+      "type": "59A",
+      "exclusive": 59.9848,
+      "supply": 82.1354,
+      "pyeong": 24.85,
+      "units": 130,
+      "ratio": 19.7,
+      "special": 90,
+      "general": 40,
+      "avgPrice": 58989,
+      "pyeongPrice": 2374,
+      "revenueEok": 766.9,
+      "balconyWon": 5970000,
+      "note": null
+    },
+    {
+      "type": "59B",
+      "exclusive": 59.9813,
+      "supply": 81.3722,
+      "pyeong": 24.61,
+      "units": 108,
+      "ratio": 16.4,
+      "special": 72,
+      "general": 36,
+      "avgPrice": 58057,
+      "pyeongPrice": 2359,
+      "revenueEok": 627.0,
+      "balconyWon": 4460000,
+      "note": null
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.9897,
+      "supply": 114.1037,
+      "pyeong": 34.52,
+      "units": 178,
+      "ratio": 27.0,
+      "special": 121,
+      "general": 57,
+      "avgPrice": 75515,
+      "pyeongPrice": 2188,
+      "revenueEok": 1344.2,
+      "balconyWon": 5860000,
+      "note": null
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.981,
+      "supply": 114.222,
+      "pyeong": 34.55,
+      "units": 103,
+      "ratio": 15.6,
+      "special": 70,
+      "general": 33,
+      "avgPrice": 74751,
+      "pyeongPrice": 2163,
+      "revenueEok": 769.9,
+      "balconyWon": 7130000,
+      "note": null
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.9874,
+      "supply": 114.4705,
+      "pyeong": 34.63,
+      "units": 65,
+      "ratio": 9.8,
+      "special": 44,
+      "general": 21,
+      "avgPrice": 73758,
+      "pyeongPrice": 2130,
+      "revenueEok": 479.4,
+      "balconyWon": 7100000,
+      "note": null
+    },
+    {
+      "type": "84D",
+      "exclusive": 84.9795,
+      "supply": 114.4026,
+      "pyeong": 34.61,
+      "units": 76,
+      "ratio": 11.5,
+      "special": 51,
+      "general": 25,
+      "avgPrice": 73015,
+      "pyeongPrice": 2110,
+      "revenueEok": 554.9,
+      "balconyWon": 5500000,
+      "note": null
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 2219,
+    "totalRevenueEok": 4542.3,
+    "method": "층별 공급금액 × 세대수 합계 ÷ 총 공급평수 (전 세대 면적가중)",
+    "kookmin84Ratio": 100,
+    "note": "전 세대 전용 85㎡ 이하(59계열 238 + 84계열 422). GDV가 분양원가 공시 합계 454,232,700,000원과 정확히 일치(상한제 공공택지 원가공개). 특별공급 448세대(67.9%)로 일반공급 212세대 — 특공 비중이 매우 높음. 평당가는 59계열(2,359~2,374만)이 84계열(2,110~2,188만)보다 높은 소형 프리미엄 구조.",
+    "verdict": "김포 풍무역세권 B4블록 분양가상한제 공공택지 호반써밋 660세대(29층 8개동), 전 세대 국민평형(59 36.1%·84 63.9%). 면적가중 평균 평당가 2,219만, GDV 4,542억(원가공시 총액과 일치), 84A 기준층 7.55억. 59계열 평당가가 84계열보다 약 170~260만 높은 소형 프리미엄 구조. 특별공급이 448세대(67.9%)로 일반공급은 212세대에 불과 — 신혼·생애최초·신생아 등 특공 수요 소화가 초기 분양률을 좌우. 전매제한 3년·재당첨 10년(거주의무 없음), 계약금 10%이나 1차 정액 1,000만(84A 기준층의 1.32%) C등급으로 진입장벽 완화, 중도금 60% 이자후불제(무이자 혜택 0). 발코니 84A 586만·풀옵션 6.4%로 상한제 현장답게 분양가 외 부가매출은 제한적(발코니 전세대 확장 시 약 39억). 호반산업이 시행·시공 겸 사업주체, KB부동산신탁은 자금관리 대리사무만 수행(사업비 조달 미관여) — 시공사 신용이 곧 사업 신용. 김포공항 항공기 소음 고지. HUG 분양보증 3,224.3억(GDV의 71%)."
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "59A": "5,970,000원",
+      "59B": "4,460,000원",
+      "84A": "5,860,000원",
+      "84B": "7,130,000원",
+      "84C": "7,100,000원",
+      "84D": "5,500,000원"
+    },
+    "developerView": "전타입 유상(84A 586만, 평당 약 17만 — 상한제 공공택지 수준). 계약 10%·중도 60%(2028-03-22)·잔금 30%. 일괄확장만 가능, 비확장 시 일부 옵션 선택 불가. 전세대 확장 가정 시 약 39.1억."
+  },
+  "loan": {
+    "ratio": 60,
+    "type": "이자후불제",
+    "detail": "공급대금의 60%(1~6회) 범위 내 중도금 이자후불제 대출 알선. 입주기간 개시일 전일까지 이자는 사업주체 대납, 잔금 납부 시 계약자 일시 상환.",
+    "benefitManwon84A": null,
+    "benefitBasis": "이자후불제(유이자) — 무이자 혜택 없음.",
+    "drawdownLimit": "적격대출 기준, 개인별 한도 축소·불가 시 자납",
+    "developerView": "사업주체 호반산업이 입주 전 이자 대납 후 잔금 시 회수."
+  },
+  "downPayment": {
+    "grade": "C",
+    "ratio": 10,
+    "structure": "계약금 10% = 1차 계약체결시 정액 1,000만 + 2차 30일 내 잔여. 중도금 60%(6회), 잔금 30%.",
+    "initialCashManwon": 1000,
+    "initialCashRatio": 1.32,
+    "gradeNote": "1차 정액 1,000만(84A 기준층 7.55억의 1.32%, 2% 미만)으로 C등급. 상한제 공공택지·전매제한 3년이지만 계약시 현금장벽은 낮춤."
+  },
+  "options": {
+    "essentialManwon": 1103,
+    "essentialRatio": 1.5,
+    "fullManwon": 4868,
+    "fullRatio": 6.4,
+    "systemAircon84A": 500,
+    "estDeveloperOptionRevenueEok": 73,
+    "developerView": "시스템에어컨(일반형/고급형 2종)·천장형 공기청정기·마감재·주방·조명·욕실·가전 특화를 세분화해 개별 선택 구조. 84A 시스템에어컨 최소안이 3개소(거실+주방+침실1, 500만)부터 시작. 발코니 비확장 시 일부 품목 선택 불가. 상한제로 분양가가 묶인 현장으로 풀옵션 6.4%는 등록 현장 중 낮은 편. 옵션매출은 필수+준필수 전세대 선택 가정 하한 약 73억.",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": "시스템에어컨 1안 일반형 3개소(거실+주방+침실1)",
+        "manwon84A": 500,
+        "ratio": 0.7
+      },
+      {
+        "tier": "필수+준필수",
+        "desc": "시스템에어컨 3개소 + 현관 특화(중문·신발장·창고 폴딩도어) + 복합환풍기 2개소 + 인덕션 + 식기세척기",
+        "manwon84A": 1103,
+        "ratio": 1.5
+      },
+      {
+        "tier": "풀옵션",
+        "desc": "시스템에어컨 5안 고급형(6개소) + 천장형 공기청정기 5개소 + 마감재·아트월·주방마감·드레스룸·붙박이장·조명·스위치·욕실1·2 특화 + 비데 + 인덕션·오븐·식기세척기(고급)",
+        "manwon84A": 4868,
+        "ratio": 6.4
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-07-09",
+    "correctionDate": null,
+    "special": "2026-07-20",
+    "general1": "2026-07-21",
+    "general2": "2026-07-22",
+    "winnerAnnounce": "2026-07-28",
+    "docSubmit": "2026-07-30 ~ 2026-08-07",
+    "contract": "2026-08-10 ~ 2026-08-12",
+    "interim": {
+      "1회": "2026-09-14",
+      "2회": "2027-01-22",
+      "3회": "2027-05-24",
+      "4회": "2027-09-22",
+      "5회": "2028-02-22",
+      "6회": "2028-07-24"
+    }
+  },
+  "parties": {
+    "developer": "㈜호반산업 (시행·시공 겸 사업주체)",
+    "trust": "케이비부동산신탁㈜ (대리사무·자금관리)",
+    "constructor": "㈜호반산업 (호반써밋)",
+    "trustNote": "대리사무계약 — KB부동산신탁은 분양수입금 관리(통장관리 포함)만 제한적으로 수행, 부족 사업비 조달에 관여하지 않음. 매도인·시행 책임은 사업주체 호반산업.",
+    "note": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 3224.3211,
+    "certNo": "제 05612026-101-0003400 호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": null
+  },
+  "specialSupply": {
+    "institution": 70,
+    "demolition": 1,
+    "multiChild": 70,
+    "newlywed": 103,
+    "elderParent": 19,
+    "firstHome": 115,
+    "newborn": 70,
+    "total": 448
+  }
+}
