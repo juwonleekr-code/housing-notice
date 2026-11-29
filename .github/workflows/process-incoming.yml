@@ -25,11 +25,12 @@ jobs:
     runs-on: ubuntu-latest
     permissions:
       contents: write
+      pages: write
 
     steps:
       - uses: actions/checkout@v4
         with:
-          token: ${{ secrets.HOUSING_NOTICE_DEPLOY }}
+          token: ${{ secrets.HOUSING_NOTICE_DEPLOY || github.token }}
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -45,6 +46,7 @@ jobs:
         run: python scripts/process_incoming.py
 
       - name: Commit and push
+        id: commit
         if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.check_only) }}
         run: |
           git config user.name "github-actions[bot]"
@@ -57,4 +59,11 @@ jobs:
           COUNT=$(python -c "import json;print(len(json.load(open('data/index.json'))['sites']))")
           git commit -m "auto: $(TZ=Asia/Seoul date +'%Y-%m-%d') index.json 재생성 (${COUNT}개 현장)"
           git pull --rebase origin main
-          git push https://x-access-token:${{ secrets.HOUSING_NOTICE_DEPLOY }}@github.com/juwonleekr-code/housing-notice.git HEAD:main
+          git push origin HEAD:main
+          echo "committed=1" >> "$GITHUB_OUTPUT"
+
+      - name: Request GitHub Pages rebuild
+        if: ${{ steps.commit.outputs.committed == '1' }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST "repos/${{ github.repository }}/pages/builds" || echo "Pages 빌드 요청 실패 — 브랜치 push로 자동 빌드됨"
