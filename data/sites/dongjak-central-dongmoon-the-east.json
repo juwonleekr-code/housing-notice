@@ -1,0 +1,292 @@
+{
+  "id": "dongjak-central-dongmoon-the-east",
+  "name": "동작 센트럴 동문 디 이스트",
+  "approvalNo": "서울특별시 동작구 재건축지원과-8704호(2026.07.01.)",
+  "noticeDate": "2026-07-02",
+  "correctionDate": null,
+  "location": {
+    "sido": "서울특별시",
+    "sigungu": "동작구",
+    "address": "서울특별시 동작구 상도동 363-10번지 일원",
+    "district": null,
+    "showroom": "서울특별시 동작구 상도동 356번지 3층"
+  },
+  "building": {
+    "scale": "지하 8층, 지상 29층, 3개동",
+    "totalUnits": 301,
+    "specialUnits": 38,
+    "generalUnits": 34,
+    "moveIn": "2030-02",
+    "heating": null,
+    "parking": 362,
+    "seismic": "VII / 0.222g",
+    "schoolElem": "영화초등학교 배정 예정",
+    "regulated": true,
+    "resaleRestriction": true,
+    "resaleRestrictionPeriod": "3년",
+    "reWinRestriction": true,
+    "reWinRestrictionPeriod": "10년",
+    "obligationResidence": false,
+    "priceCap": false,
+    "landType": "민간택지",
+    "supplyUnits": 72
+  },
+  "unitMix": [
+    {
+      "type": "46",
+      "exclusive": 46.9245,
+      "supply": 65.0112,
+      "pyeong": 14.19,
+      "units": 14,
+      "ratio": 19.44,
+      "special": 4,
+      "general": 10,
+      "avgPrice": 124021,
+      "pyeongPrice": 6306,
+      "revenueEok": 173.63,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "51",
+      "exclusive": 51.9425,
+      "supply": 72.1621,
+      "pyeong": 15.71,
+      "units": 5,
+      "ratio": 6.94,
+      "special": 3,
+      "general": 2,
+      "avgPrice": 134920,
+      "pyeongPrice": 6181,
+      "revenueEok": 67.46,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "53",
+      "exclusive": 53.9145,
+      "supply": 74.4,
+      "pyeong": 16.31,
+      "units": 6,
+      "ratio": 8.33,
+      "special": 5,
+      "general": 1,
+      "avgPrice": 145883,
+      "pyeongPrice": 6482,
+      "revenueEok": 87.53,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "56A",
+      "exclusive": 56.2527,
+      "supply": 79.5234,
+      "pyeong": 17.02,
+      "units": 3,
+      "ratio": 4.17,
+      "special": 1,
+      "general": 2,
+      "avgPrice": 157500,
+      "pyeongPrice": 6547,
+      "revenueEok": 47.25,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "56B",
+      "exclusive": 56.7074,
+      "supply": 79.6799,
+      "pyeong": 17.15,
+      "units": 4,
+      "ratio": 5.56,
+      "special": 1,
+      "general": 3,
+      "avgPrice": 153850,
+      "pyeongPrice": 6383,
+      "revenueEok": 61.54,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "58A",
+      "exclusive": 58.6784,
+      "supply": 80.7309,
+      "pyeong": 17.75,
+      "units": 11,
+      "ratio": 15.28,
+      "special": 7,
+      "general": 4,
+      "avgPrice": 162064,
+      "pyeongPrice": 6636,
+      "revenueEok": 178.27,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "58B",
+      "exclusive": 58.5476,
+      "supply": 81.1042,
+      "pyeong": 17.71,
+      "units": 7,
+      "ratio": 9.72,
+      "special": 3,
+      "general": 4,
+      "avgPrice": 162229,
+      "pyeongPrice": 6612,
+      "revenueEok": 113.56,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "58C",
+      "exclusive": 58.8959,
+      "supply": 81.911,
+      "pyeong": 17.82,
+      "units": 6,
+      "ratio": 8.33,
+      "special": 3,
+      "general": 3,
+      "avgPrice": 160333,
+      "pyeongPrice": 6471,
+      "revenueEok": 96.2,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "59",
+      "exclusive": 59.7098,
+      "supply": 82.1769,
+      "pyeong": 18.06,
+      "units": 10,
+      "ratio": 13.89,
+      "special": 7,
+      "general": 3,
+      "avgPrice": 163860,
+      "pyeongPrice": 6592,
+      "revenueEok": 163.86,
+      "balconyWon": 0,
+      "note": null
+    },
+    {
+      "type": "62",
+      "exclusive": 62.655,
+      "supply": 87.0086,
+      "pyeong": 18.95,
+      "units": 6,
+      "ratio": 8.33,
+      "special": 4,
+      "general": 2,
+      "avgPrice": 165500,
+      "pyeongPrice": 6288,
+      "revenueEok": 99.3,
+      "balconyWon": 0,
+      "note": null
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 6466,
+    "totalRevenueEok": 1088.6,
+    "method": "층별 공급금액×세대수 합계 / 총 공급평수",
+    "note": "총 301세대 중 일반분양 72세대만 매출 산정. 조합원 194세대 및 임대 35세대 제외.",
+    "kookmin84Ratio": 100,
+    "verdict": "일반분양 72세대 전부 전용 85㎡ 이하. 발코니 무상, 중도금 40% 이자후불제 및 20% 자납 조건."
+  },
+  "balcony": {
+    "all": "무상",
+    "byType": {
+      "46": "0원",
+      "51": "0원",
+      "53": "0원",
+      "56A": "0원",
+      "56B": "0원",
+      "58A": "0원",
+      "58B": "0원",
+      "58C": "0원",
+      "59": "0원",
+      "62": "0원"
+    },
+    "developerView": "발코니 확장 무상 제공으로 별도 확장 매출 없음."
+  },
+  "loan": {
+    "ratio": 40,
+    "type": "이자후불제",
+    "detail": "중도금 총 60% 중 1~4회 40% 대출 알선, 5회 20% 자납. 입주 시 대납이자 일시 납부.",
+    "benefitManwon84A": null,
+    "benefitBasis": "공고문 37쪽. 84A 타입 없음.",
+    "drawdownLimit": "계약금 10% 완납 후 지정 금융기관 별도 계약",
+    "developerView": "시행위탁자가 이자를 선납하고 입주 시 회수하는 구조."
+  },
+  "downPayment": {
+    "grade": "C",
+    "structure": "계약금 10%, 최초 46·51·53 타입 3000만원, 기타 5000만원, 잔여 계약금 30일 이내. 중도금 60%, 잔금 30%.",
+    "initialCashManwon": null,
+    "initialCashRatio": null,
+    "gradeNote": "타입별 정액제. 단일 최초 계약금 및 비율 산정 불가."
+  },
+  "options": {
+    "essentialManwon": null,
+    "essentialRatio": null,
+    "fullManwon": null,
+    "fullRatio": null,
+    "estDeveloperOptionRevenueEok": null,
+    "developerView": "84A 타입이 없어 84A 기준 옵션 지표는 null 처리.",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": null,
+        "manwon84A": null,
+        "ratio": null
+      },
+      {
+        "tier": "풀옵션",
+        "desc": null,
+        "manwon84A": null,
+        "ratio": null
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-07-02",
+    "correctionDate": null,
+    "special": "2026-07-13",
+    "general1": "2026-07-14",
+    "general2": "2026-07-16",
+    "winnerAnnounce": "2026-07-23",
+    "docSubmit": "2026-07-25 ~ 2026-07-30",
+    "contract": "2026-08-03 ~ 2026-08-05",
+    "interim": {
+      "1회": "2026-12-15",
+      "2회": "2027-08-17",
+      "3회": "2028-04-17",
+      "4회": "2029-01-15",
+      "5회": "2029-04-16"
+    },
+    "general1Other": "2026-07-15"
+  },
+  "parties": {
+    "developer": "장승배기역지역주택조합",
+    "trust": null,
+    "constructor": "동문건설(주)",
+    "trustNote": null,
+    "note": "지역주택조합 사업"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 762.02,
+    "certNo": "제01222026-101-0001400호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": "VII / 0.222g"
+  },
+  "specialSupply": {
+    "institution": 7,
+    "multiChild": 7,
+    "newlywed": 10,
+    "elderParent": 2,
+    "firstHome": 5,
+    "total": 38,
+    "newborn": 7
+  }
+}
