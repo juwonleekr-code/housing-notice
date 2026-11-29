@@ -910,7 +910,7 @@
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
-      "downPaymentStructure": "계약금 10% 계약시 일시납(정액 분할 없음), 중도금 60%(6회), 잔금 30%.",
+      "downPaymentStructure": "계약금 10% 계약시 일시납, 중도금 60%(6회), 잔금 30%.",
       "noticeDate": "2026-07-09",
       "brand": "서한이다음",
       "location": {
