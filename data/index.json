@@ -1327,6 +1327,43 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "yongin-dongil-highvill-park-valley-d1-1",
+      "name": "용인반도체클러스터 동일하이빌 파크밸리(D1-1블록)",
+      "sido": "경기도",
+      "sigungu": "용인시",
+      "district": "처인구 원삼면",
+      "units": 589,
+      "moveIn": "2029-01",
+      "avgPyeong": 1615.0,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "㈜동일코퍼레이션",
+      "trust": null,
+      "constructor": "㈜동일토건",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 2642.49,
+      "balconyType": "유상",
+      "balconyPrice84": 239,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%, 입주지정일 90%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-08-07",
+      "brand": "동일하이빌",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "용인시",
+        "district": "처인구 원삼면",
+        "address": "경기도 용인시 처인구 원삼면 용인 반도체 클러스터 일반산업단지 D1-1BL"
+      },
+      "avgPyeongPrice": 1615.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
