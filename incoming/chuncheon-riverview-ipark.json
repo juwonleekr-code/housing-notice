@@ -1,0 +1,2137 @@
+{
+  "id": "chuncheon-riverview-ipark",
+  "name": "춘천 리버뷰 아이파크",
+  "brand": "아이파크",
+  "approvalNo": "춘천시 공동주택과-22065호(2026.07.09.)",
+  "noticeDate": "2026-07-10",
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": false,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "location": {
+    "sido": "강원특별자치도",
+    "sigungu": "춘천시",
+    "district": "동면 장학리",
+    "address": "강원특별자치도 춘천시 동면 장학리 883번지 일원"
+  },
+  "building": {
+    "totalUnits": 262,
+    "scale": "지하 2층·지상 27층, 2개동",
+    "buildings": 2,
+    "specialUnits": 142,
+    "generalUnits": 120,
+    "moveIn": "2029-03"
+  },
+  "unitMix": [
+    {
+      "type": "59A",
+      "exclusive": 59.984,
+      "supply": 80.9695,
+      "units": 53,
+      "special": 28,
+      "general": 25,
+      "avgPrice": 39271.698113,
+      "pyeongPrice": 1603.0,
+      "revenueEok": 208.14
+    },
+    {
+      "type": "59B",
+      "exclusive": 59.9059,
+      "supply": 80.475,
+      "units": 26,
+      "special": 16,
+      "general": 10,
+      "avgPrice": 37973.076923,
+      "pyeongPrice": 1560.0,
+      "revenueEok": 98.73
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.9534,
+      "supply": 112.9678,
+      "units": 104,
+      "special": 56,
+      "general": 48,
+      "avgPrice": 55276.923077,
+      "pyeongPrice": 1618.0,
+      "revenueEok": 574.88
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.8254,
+      "supply": 113.0163,
+      "units": 79,
+      "special": 42,
+      "general": 37,
+      "avgPrice": 53578.481013,
+      "pyeongPrice": 1567.0,
+      "revenueEok": 423.27
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 1594.0,
+    "totalRevenueEok": 1305.02,
+    "kookmin84Ratio": 100,
+    "note": "공급금액 합계 기준. 발코니 확장비와 유상옵션은 별도."
+  },
+  "loan": {
+    "type": "무이자",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2026-12-07",
+      "2027-07-08",
+      "2028-01-07",
+      "2028-06-07",
+      "2028-09-07",
+      "2028-12-07"
+    ],
+    "detail": "분양대금 60% 범위 내 지정 취급기관 대출. 계약금 10% 완납이 조건이며 대출 미이용·불가 세대에는 별도 대체 지원 없음."
+  },
+  "downPayment": {
+    "ratio": 10,
+    "structure": "계약 시 1,000만원 정액, 계약일로부터 30일 이내 10% 중 잔여액 납부",
+    "steps": [
+      {
+        "label": "1회차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2회차 10% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약일로부터 30일 이내"
+      }
+    ],
+    "initialCashManwon": 1000
+  },
+  "remainder": {
+    "ratio": 30
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "59A": "17000000원",
+      "59B": "16000000원",
+      "84A": "20000000원",
+      "84B": "19000000원"
+    },
+    "note": "부가세 포함. 계약 시 10%, 입주지정일 90%."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 GRILL TYPE 4대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 685.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 GRILL TYPE 2대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 366.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 공기청정 GRILL TYPE 4대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 832.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 공기청정 GRILL TYPE 2대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 446.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 GRILL TYPE 5대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 890.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 GRILL TYPE 3대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 545.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 공기청정 GRILL TYPE 5대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 1092.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반 무풍 공기청정 GRILL TYPE 3대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 666.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 GRILL TYPE 4대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 831.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 GRILL TYPE 2대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 449.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 공기청정 GRILL TYPE 4대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 1005.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 공기청정 GRILL TYPE 2대",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 535.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 GRILL TYPE 5대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 1096.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 GRILL TYPE 3대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 675.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 공기청정 GRILL TYPE 5대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 1313.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "인피니티라인 무풍 공기청정 GRILL TYPE 3대",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 805.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          50
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 냉장고",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 621.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 냉장고",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 631.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "식기세척기 DW80F71Y1SEW",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 97.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "전기쿡탑 플렉스존",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 95.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "전기쿡탑 일반형",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 68.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "오븐 업그레이드",
+      "applicableTypes": [
+        "59A",
+        "59B"
+      ],
+      "price": 80.0,
+      "note": "59A, 59B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "오븐 업그레이드",
+      "applicableTypes": [
+        "84A",
+        "84B"
+      ],
+      "price": 55.0,
+      "note": "84A, 84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관중문 원슬라이딩도어",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 163.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관중문 원슬라이딩도어",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 163.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관중문 원슬라이딩도어",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 163.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관중문 원슬라이딩도어",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 163.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관특화 방화문 측벽 판넬",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 96.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관특화 방화문 측벽 판넬",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 96.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관특화 방화문 측벽 판넬",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 96.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관특화 방화문 측벽 판넬",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 96.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63B5056AK",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 397.0,
+      "note": "59A · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63B5056AK",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 291.0,
+      "note": "59B · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63B5056AK",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 1028.0,
+      "note": "84A · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63B5056AK",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 430.0,
+      "note": "84B · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63DG403EFK",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 373.0,
+      "note": "59A · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63DG403EFK",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 267.0,
+      "note": "59B · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63DG403EFK",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 1004.0,
+      "note": "84A · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방특화 NZ63DG403EFK",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 406.0,
+      "note": "84B · 전기쿡탑 옵션과 동시 선택 불가",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 엔지니어드스톤 확장기본형",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 222.0,
+      "note": "59A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 엔지니어드스톤 확장기본형",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 214.0,
+      "note": "59B · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 엔지니어드스톤 확장기본형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 160.0,
+      "note": "84A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 엔지니어드스톤 확장기본형",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 186.0,
+      "note": "84B · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 세라믹타일 확장기본형",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 941.0,
+      "note": "59A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 세라믹타일 확장기본형",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 925.0,
+      "note": "59B · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 세라믹타일 확장기본형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 968.0,
+      "note": "84A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 세라믹타일 확장기본형",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 1005.0,
+      "note": "84B · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "아트월특화 세라믹타일",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 373.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "아트월특화 세라믹타일",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 373.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "아트월특화 세라믹타일",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 492.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "아트월특화 세라믹타일",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 496.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "복도특화 시트·PET판넬",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 382.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "복도특화 시트·PET판넬",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 532.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "복도특화 시트·PET판넬",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 382.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "복도특화 시트·PET판넬",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 354.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸특화",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 636.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸특화",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 479.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸특화",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 695.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "드레스룸특화",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 508.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "마루 광폭강마루",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 125.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "마루 광폭강마루",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 124.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "마루 광폭강마루",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 171.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "마루 광폭강마루",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 169.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명특화 전체",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 834.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명특화 전체",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 845.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명특화 전체",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 997.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "조명특화 전체",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 971.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 엔지니어드스톤 주방특화형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 209.0,
+      "note": "84A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "주방 세라믹타일 주방특화형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 1001.0,
+      "note": "84A · 주방 엔지니어드스톤과 주방 세라믹타일 동시 선택 불가",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "복도특화 시트·PET판넬 주방특화형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 259.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "고급사각싱크볼과 외산수전",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 111.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "환기케어시스템 확장기본형",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 213.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "환기케어시스템 확장기본형",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 201.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "환기케어시스템 확장기본형",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 225.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "환기케어시스템 확장기본형",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 213.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 전실",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 263.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 전실",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 263.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 전실",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 265.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 전실",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 328.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 거실·안방",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 132.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 거실·안방",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 132.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 거실·안방",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 134.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "전동커튼 거실·안방",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 197.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 수전금구·샤워부스",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 56.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 수전금구·샤워부스",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 56.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 수전금구·샤워부스",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 60.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 수전금구·샤워부스",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 60.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 고급타일",
+      "applicableTypes": [
+        "59A"
+      ],
+      "price": 530.0,
+      "note": "59A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 고급타일",
+      "applicableTypes": [
+        "59B"
+      ],
+      "price": 511.0,
+      "note": "59B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 고급타일",
+      "applicableTypes": [
+        "84A"
+      ],
+      "price": 587.0,
+      "note": "84A",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실스타일링업 고급타일",
+      "applicableTypes": [
+        "84B"
+      ],
+      "price": 587.0,
+      "note": "84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "현관도어 오토클로저",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 139.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "욕실팬 2개소",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 108.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "비데일체형 양변기 플랫내추럴 2개소",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 198.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    },
+    {
+      "category": "인테리어/기타",
+      "name": "비데일체형 양변기 TCB-7000 1개소",
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "84A",
+        "84B"
+      ],
+      "price": 55.0,
+      "note": "59A, 59B, 84A, 84B",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "유상옵션의 적용 타입·구성·판매가(부가가치세 포함)"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "아이파크 현대산업개발(주)",
+    "constructor": "아이파크 현대산업개발(주)",
+    "trust": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01282026-101-0005900",
+    "amountEok": 913.514
+  },
+  "schedule": {
+    "special": "2026-07-20",
+    "general1": "2026-07-21",
+    "general2": "2026-07-22",
+    "winnerAnnounce": "2026-07-29",
+    "docSubmit": "2026-07-31 ~ 2026-08-02",
+    "contract": "2026-08-10 ~ 2026-08-12"
+  },
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "880cd8f4a5636eb44894af2fcf548583f0a71818071dd5a23a34dfd7a425aa8e",
+    "pageCount": 76,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75,
+      76
+    ],
+    "floorPrices": [
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 356000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "2층",
+        "units": 2,
+        "priceWon": 363000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 371000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 379000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "5~10층",
+        "units": 12,
+        "priceWon": 388000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "11~20층",
+        "units": 20,
+        "priceWon": 396000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59A",
+        "group": null,
+        "floor": "21층 이상",
+        "units": 14,
+        "priceWon": 404000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 350000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 357000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 366000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "5~10층",
+        "units": 6,
+        "priceWon": 375000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "11~20층",
+        "units": 10,
+        "priceWon": 382000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "59B",
+        "group": null,
+        "floor": "21층 이상",
+        "units": 7,
+        "priceWon": 390000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 511000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "3층",
+        "units": 4,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "4층",
+        "units": 4,
+        "priceWon": 533000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "5~10층",
+        "units": 24,
+        "priceWon": 545000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "11~20층",
+        "units": 40,
+        "priceWon": 556000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84A",
+        "group": null,
+        "floor": "21층 이상",
+        "units": 28,
+        "priceWon": 568000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 483000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "2층",
+        "units": 3,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "3층",
+        "units": 3,
+        "priceWon": 505000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "4층",
+        "units": 3,
+        "priceWon": 517000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "5~10층",
+        "units": 18,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "11~20층",
+        "units": 30,
+        "priceWon": 540000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      },
+      {
+        "type": "84B",
+        "group": null,
+        "floor": "21층 이상",
+        "units": 21,
+        "priceWon": 552000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "공급금액 및 납부일정의 층 구분·해당 세대수·공급금액 계"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          7
+        ],
+        "note": "공고 제목과 공고일 2026-07-10, 모집 승인번호"
+      },
+      "location": {
+        "pages": [
+          7,
+          76
+        ],
+        "note": "공급위치와 현장 약도"
+      },
+      "building": {
+        "pages": [
+          7
+        ],
+        "note": "공급규모, 특별·일반공급 합계, 2029년 3월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          7
+        ],
+        "note": "공급대상 표의 약식표기·전용·공급면적 소계·세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          8,
+          9
+        ],
+        "note": "공급금액 및 납부일정과 별도 비용 범위"
+      },
+      "loan": {
+        "pages": [
+          8,
+          46
+        ],
+        "note": "중도금 6회 10%씩, 60% 범위 무이자, 계약금 완납 후 대출"
+      },
+      "downPayment": {
+        "pages": [
+          8
+        ],
+        "note": "공급금액 및 납부일정 계약금 10%, 1회차 1천만원, 2회차 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          8
+        ],
+        "note": "입주지정일에 잔금 30%"
+      },
+      "balcony": {
+        "pages": [
+          48
+        ],
+        "note": "유상 확장비 및 납부 일정"
+      },
+      "options": {
+        "pages": [
+          50,
+          51,
+          52,
+          53,
+          54,
+          55,
+          56
+        ],
+        "note": "시스템에어컨·가전·인테리어 품목과 선택 제한. 발코니 확장 시 선택 가능."
+      },
+      "schedule": {
+        "pages": [
+          1,
+          6,
+          42
+        ],
+        "note": "42쪽 계약 종료일 연도가 2025로 기재되어 있으나, 1·6쪽 2026-08-12 및 42쪽의 3일간·수요일과 합치하는 2026-08-12 기록."
+      },
+      "guarantee": {
+        "pages": [
+          72
+        ],
+        "note": "주택도시보증공사 분양보증 91,351,400,000원"
+      },
+      "parties": {
+        "pages": [
+          75
+        ],
+        "note": "시행사와 시공회사가 동일 상호로 병합 표기됨"
+      },
+      "restrictions": {
+        "pages": [
+          1,
+          6
+        ],
+        "note": "비규제지역, 상한제 미적용, 전매·거주·재당첨 제한 없음"
+      }
+    }
+  }
+}
