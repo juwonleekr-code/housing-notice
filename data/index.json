@@ -1662,6 +1662,44 @@
       "avgPyeongPrice": 1688.0,
       "registrationVersion": 1,
       "remainderRatio": 30
+    },
+    {
+      "id": "the-sharp-bundang-highest",
+      "name": "더샵 분당하이스트",
+      "sido": "경기도",
+      "sigungu": "성남시",
+      "district": "분당구 정자동",
+      "units": 1149,
+      "moveIn": "2027-12",
+      "avgPyeong": 7778.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "느티마을4단지 리모델링주택조합",
+      "trust": null,
+      "constructor": "㈜포스코이앤씨",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3547.29,
+      "balconyType": null,
+      "balconyPrice84": null,
+      "balconyByType": false,
+      "balconyNote": "공정상 전 세대 발코니 확장형 기준 시공 예정. 별도 확장비 및 무상 여부는 공고문에 명시되지 않음.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 5,000만원 정액, 계약 후 1개월 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-09-11",
+      "brand": "더샵",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "성남시",
+        "district": "분당구 정자동",
+        "address": "경기도 성남시 분당구 정자동 90번지"
+      },
+      "avgPyeongPrice": 7778.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
