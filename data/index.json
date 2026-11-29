@@ -1439,6 +1439,43 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "jeil-punggyeongchae-cheomdan-3-a6",
+      "name": "제일풍경채 첨단3지구(A6BL)",
+      "sido": "전남광주통합특별시",
+      "sigungu": "북구",
+      "district": "월출동",
+      "units": 638,
+      "moveIn": "2029-08",
+      "avgPyeong": 1528.0,
+      "kookmin84Ratio": 49.7,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "첨단678피에프브이(주)",
+      "trust": null,
+      "constructor": "제일건설(주)",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 4027.12,
+      "balconyType": "유상",
+      "balconyPrice84": 1045,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약금 10%, 2027-01-11 중도금 20%, 입주지정일 잔금 70%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 1,000만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-08-14",
+      "brand": "제일풍경채",
+      "location": {
+        "sido": "전남광주통합특별시",
+        "sigungu": "북구",
+        "district": "월출동",
+        "address": "광주연구개발특구 첨단3지구 A6블록(전남광주통합특별시 북구 월출동)"
+      },
+      "avgPyeongPrice": 1528.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
