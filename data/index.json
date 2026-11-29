@@ -1103,6 +1103,43 @@
       "avgPyeongPrice": 1750.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "icheon-humanville-classone",
+      "name": "이천 휴먼빌 클래스원",
+      "sido": "경기도",
+      "sigungu": "이천시",
+      "district": "갈산동",
+      "units": 536,
+      "moveIn": "2029-09",
+      "avgPyeong": 1655.0,
+      "kookmin84Ratio": 100,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "일신건영㈜",
+      "trust": null,
+      "constructor": "일신건영㈜",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3034.368,
+      "balconyType": "유상",
+      "balconyPrice84": 1290,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%, 2028-03-15 중도금 10%, 입주지정일 80%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 1개월 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-07-16",
+      "brand": "휴먼빌",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "이천시",
+        "district": "갈산동",
+        "address": "경기도 이천시 갈산동 572-1번지 일원"
+      },
+      "avgPyeongPrice": 1655.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
