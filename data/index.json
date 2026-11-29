@@ -1513,6 +1513,44 @@
       "avgPyeongPrice": 4449.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "ssangyong-the-platinum-seodaemun",
+      "name": "쌍용 더 플래티넘 서대문",
+      "sido": "서울특별시",
+      "sigungu": "서대문구",
+      "district": "홍은동",
+      "units": 177,
+      "moveIn": "2030-01",
+      "avgPyeong": 4000.0,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "홍은동355번지일대 가로주택정비사업조합",
+      "trust": null,
+      "constructor": "쌍용건설(주)",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 815.599,
+      "balconyType": "유상",
+      "balconyPrice84": 2420,
+      "balconyByType": true,
+      "balconyNote": "별도 선택 계약. 부가세 포함, 계약 시 10%·입주지정일 90%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 2,000만원 정액, 계약 후 30일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-08-14",
+      "brand": "더 플래티넘",
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "서대문구",
+        "district": "홍은동",
+        "address": "서울특별시 서대문구 홍은동 355번지 일원"
+      },
+      "avgPyeongPrice": 4000.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
