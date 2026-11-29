@@ -272,6 +272,7 @@ function normalize(d){
   (()=>{
     if(d.downPaymentRatio != null){ d._dpRatio = d.downPaymentRatio; return; }
     if(dp.ratio         != null){ d._dpRatio = dp.ratio;           return; }
+    if(d.registration?.schemaVersion===1){ d._dpRatio = null; return; }
     if(dp.totalRatio    != null){ d._dpRatio = dp.totalRatio;      return; }
     const m = dp.structure && dp.structure.match(/^(\d+)%/);
     if(m){ d._dpRatio = Number(m[1]); return; }
@@ -283,7 +284,7 @@ function normalize(d){
   d._gdv      = (d.pl&&d.pl.totalRevenue) || pricing.totalRevenueEok;
   d._hug      = (d.pl&&d.pl.hugGuarantee) || guar.amountEok;
   d._hugCert  = guar.certNo || '';
-  d._k84r     = (d.pl&&d.pl.kookmin84Ratio) || pricing.kookmin84Ratio || d.kookmin84Ratio;
+  d._k84r     = (d.pl&&d.pl.kookmin84Ratio) ?? pricing.kookmin84Ratio ?? d.kookmin84Ratio;
   d._fullOpt  = (d.pl&&d.pl.fullOptionRatio!=null) ? d.pl.fullOptionRatio
                 : (d.options&&d.options.fullRatio!=null?d.options.fullRatio:null);
   d._plNote   = (d.pl&&d.pl.notes) || pricing.note || '';
@@ -309,6 +310,7 @@ function normalize(d){
     units:       u.units,
     unitAvgPrice:u.unitAvgPrice!= null ? u.unitAvgPrice: u.avgPrice,
     pyeongPrice: u.pyeongPrice,
+    revenueEok: u.revenueEok,
   }));
 
   // 유상옵션
@@ -358,9 +360,8 @@ function renderHero(d){
   const m=[];
   if(d._regulated!=null)m.push(d._regulated?badge('b-danger','규제지역'):badge('b-n','비규제'));
   if(d._resale)m.push(badge('b-warn','전매제한 '+(typeof d._resale==='string'?d._resale:'')));
-  if(d._loanType)m.push(d._loanType==='무이자'
-    ?badge('b-green','중도금 무이자 '+d._loanRatio+'%')
-    :badge('b-warn','중도금 유이자 '+d._loanRatio+'%'));
+  if(d._loanType)m.push(badge(d._loanType==='무이자'?'b-green':'b-warn',
+    '중도금 '+d._loanType+(d._loanRatio!=null?' '+d._loanRatio+'%':'')));
   if(d._dpGrade){const cl={A:'b-green',B:'b-green',C:'b-warn',D:'b-danger'}[d._dpGrade]||'b-n';
     m.push(badge(cl,'계약금 '+d._dpGrade+'등급'));}
   if(d._moveIn)m.push(badge('b-n','입주 '+d._moveIn));
@@ -405,26 +406,28 @@ function renderUnitTable(d){
   const tu  = units.reduce((a,u)=>a+u.units, 0);
   const trM = units.reduce((a,u)=>a+(u.unitAvgPrice*u.units), 0); // 만원 합계
   const tm  = units.reduce((a,u)=>a+(u.supplyM2*u.units), 0);     // ㎡ 합계
-  const wpp = tm ? Math.round(trM/tm*3.305785124) : 0;            // 만원/평
+  const registered=d.registration?.schemaVersion===1;
+  const wpp = registered ? d.pricing.avgPyeongPrice : (tm ? Math.round(trM/tm*3.305785124) : 0);
+  const totalRevenue = registered ? d.pricing.totalRevenueEok : Math.round(trM/10000);            // 만원/평
   document.getElementById('unitTbody').innerHTML=units.map(u=>{
     const sp = (tu?(u.units/tu*100).toFixed(1):'—')+'%';
-    const isK = u.type.startsWith('84');
-    const avgEok = (u.unitAvgPrice/10000).toFixed(2);             // 만→억 변환
-    const revEok = Math.round(u.unitAvgPrice*u.units/10000);      // 만원합계→억
+    const isK = registered ? u.exclusiveM2!=null && u.exclusiveM2<=85 : u.type.startsWith('84');
+    const avgEok = u.unitAvgPrice==null && registered ? '—' : (u.unitAvgPrice/10000).toFixed(2)+'억';             // 만→억 변환
+    const revEok = registered ? u.revenueEok : Math.round(u.unitAvgPrice*u.units/10000);      // 만원합계→억
     return `<tr class="${isK?'kookmin-row':''}">
       <td>${u.type}</td>
       <td class="num">${fmt(u.exclusiveM2,2)}</td>
       <td class="num">${fmt(u.supplyM2,2)}</td>
       <td class="num">${fmt(u.units)}</td>
       <td>${sp}</td>
-      <td class="num">${avgEok}억</td>
+      <td class="num">${avgEok}</td>
       <td class="num hl">${fmt(u.pyeongPrice)}만</td>
       <td class="num">${fmt(revEok)}억</td>
     </tr>`;
   }).join('');
   document.getElementById('tUnits').textContent = fmt(tu)+' 세대';
   document.getElementById('tPP').textContent    = fmt(wpp)+' 만/평';
-  document.getElementById('tRev').textContent   = fmt(Math.round(trM/10000))+' 억'; // 만→억
+  document.getElementById('tRev').textContent   = fmt(totalRevenue)+' 억'; // 만→억
 }
 
 function renderPL(d){
@@ -456,20 +459,21 @@ function renderOptions(d){
 
 function renderContract(d){
   const sc=d.schedule||{};
-  const steps=sc.contractSteps||sc.paymentSteps||[];
+  const registered=d.registration?.schemaVersion===1;
+  const steps=(registered ? d.downPayment.steps : (sc.contractSteps||sc.paymentSteps))||[];
   const pills=document.getElementById('contractPills');
 
   // 납부비율 Pills
   if(steps.length){
     pills.innerHTML=steps.map((s,i)=>`<div class="contract-pill">
       <span style="color:var(--sub);font-size:12px">${i+1}</span>
-      <span>${s.label||s.name}</span><span class="pct">${pct(s.ratio||s.pct)}</span>
+      <span>${s.label||s.name}</span><span class="pct">${s.amountWon!=null ? fmt(s.amountWon)+'원' : pct(s.ratio??s.pct)}</span>
     </div>`).join('');
   } else {
     // _dpRatio: structure 파싱으로 구한 실제 계약금 총비율 (예: 5, 10, 20)
-    const dpR = d._dpRatio != null ? d._dpRatio : 5;  // 없으면 일반적인 5% 기본값
+    const dpR = registered ? d._dpRatio : (d._dpRatio ?? 5);  // 없으면 일반적인 5% 기본값
     const lnR = d._loanRatio != null ? d._loanRatio : 0;
-    const bal = Math.max(0, 100 - dpR - lnR);
+    const bal = registered ? d.remainder.ratio : Math.max(0, 100 - dpR - lnR);
     const it  = [
       {label:'계약금', p:dpR},
       ...(lnR>0 ? [{label:`중도금 (${d._loanType||''})`, p:lnR}] : []),
@@ -477,7 +481,7 @@ function renderContract(d){
     ];
     pills.innerHTML=it.map((s,i)=>`<div class="contract-pill">
       <span style="color:var(--sub);font-size:12px">${i+1}</span>
-      <span>${s.label}</span><span class="pct">${s.p}%</span>
+      <span>${s.label}</span><span class="pct">${pct(s.p)}</span>
     </div>`).join('');
   }
 
@@ -506,6 +510,11 @@ function renderBalcony(d){
 
   // 발코니 유형 판별
   const allVal = bal.all;
+  const registered = d.registration?.schemaVersion===1;
+  if(registered && !allVal && !bal.byType){
+    el.textContent='발코니 확장비 정보 없음';
+    return;
+  }
   const isFree = typeof allVal==='string' && allVal.includes('무상');
 
   if(isFree){
@@ -519,7 +528,7 @@ function renderBalcony(d){
 
   // 신형 스키마: balcony가 {type: 만원값} 플랫 구조인 경우 byType으로 변환
   let byType = bal.byType || {};
-  if(!Object.keys(byType).length){
+  if(!registered && !Object.keys(byType).length){
     // flat 구조 여부 확인: bal 키가 타입명(숫자로 시작하거나 알파벳+숫자)인 경우
     const flatKeys = Object.keys(bal).filter(k=>k!=='all'&&k!=='byType'&&k!=='developerView');
     if(flatKeys.length) byType = Object.fromEntries(flatKeys.map(k=>[k, bal[k]]));
@@ -543,22 +552,22 @@ function renderBalcony(d){
   const units = d._unitTypes;
   const rows = units.map(u=>{
     let raw = byType[u.type];
-    if(!raw){
+    if(!registered && !raw){
       // prefix match: "84A1" → "84A" → "84"
       const keys = Object.keys(byType);
       raw = keys.find(k=>u.type.startsWith(k)) && byType[keys.find(k=>u.type.startsWith(k))];
       if(!raw) raw = keys.find(k=>k.startsWith(u.type.replace(/[0-9]+$/,''))) && byType[keys.find(k=>k.startsWith(u.type.replace(/[0-9]+$/,'')))];
     }
-    const manwon = raw ? parseManwon(raw) : null;
+    const manwon = raw ? (registered ? Number(raw.slice(0,-1))/10000 : parseManwon(raw)) : null;
     const isKookmin = u.exclusiveM2!=null && u.exclusiveM2 <= 85;
     const subtotalEok = (manwon!=null && u.units) ? +(manwon*u.units/10000).toFixed(1) : null;
     return {type:u.type, excl:u.exclusiveM2, units:u.units, manwon, isKookmin, subtotalEok};
   });
 
   const totalUnits = rows.reduce((a,r)=>a+(r.units||0),0);
-  const totalEok   = +rows.reduce((a,r)=>a+(r.subtotalEok||0),0).toFixed(1);
-  const kookminEok = +rows.filter(r=>r.isKookmin).reduce((a,r)=>a+(r.subtotalEok||0),0).toFixed(1);
-  const kookminPct = totalEok>0 ? Math.round(kookminEok/totalEok*100) : null;
+  const totalEok   = registered && rows.some(r=>r.subtotalEok==null) ? null : +rows.reduce((a,r)=>a+(r.subtotalEok||0),0).toFixed(1);
+  const kookminEok = registered && (totalEok==null || rows.some(r=>r.excl==null)) ? null : +rows.filter(r=>r.isKookmin).reduce((a,r)=>a+(r.subtotalEok||0),0).toFixed(1);
+  const kookminPct = totalEok>0 && kookminEok!=null ? Math.round(kookminEok/totalEok*100) : null;
 
   const tbody = rows.map(r=>`
     <tr class="${r.isKookmin?'bln-kookmin':''}">
@@ -571,7 +580,7 @@ function renderBalcony(d){
 
   el.innerHTML=`
     <div class="bln-summary">
-      <span class="badge b-warn" style="font-size:13px;padding:5px 14px">발코니 유상 확장</span>
+      <span class="badge b-warn" style="font-size:13px;padding:5px 14px">발코니 ${allVal==='혼합'?'유·무상 혼합':allVal==='유상'||!registered?'유상 확장':'타입별 확장비'}</span>
       ${Object.keys(byType).length>1?'<span style="font-size:13px;color:var(--sub)">타입별 상이 · ● 국민평형(85㎡이하)</span>':''}
     </div>
     <div class="bln-tbl-wrap">
@@ -584,18 +593,18 @@ function renderBalcony(d){
         <tfoot><tr class="tfoot">
           <td colspan="3">합계</td>
           <td class="num">${fmt(totalUnits)}</td>
-          <td class="num">${totalEok.toFixed(1)}억</td>
+          <td class="num">${totalEok?.toFixed(1) ?? '—'}억</td>
         </tr></tfoot>
       </table>
     </div>
     <div style="display:flex;gap:10px;flex-wrap:wrap">
       <div class="bln-stat">
         <div class="bln-stat-lbl">발코니 총 수입 추정</div>
-        <div class="bln-stat-val">${totalEok.toFixed(1)}<span class="bln-stat-unit">억</span></div>
+        <div class="bln-stat-val">${totalEok?.toFixed(1) ?? '—'}<span class="bln-stat-unit">억</span></div>
       </div>
       <div class="bln-stat">
         <div class="bln-stat-lbl">국민평형(●) 발코니 수입</div>
-        <div class="bln-stat-val">${kookminEok.toFixed(1)}<span class="bln-stat-unit">억${kookminPct!=null?' ('+kookminPct+'%)':''}</span></div>
+        <div class="bln-stat-val">${kookminEok?.toFixed(1) ?? '—'}<span class="bln-stat-unit">억${kookminPct!=null?' ('+kookminPct+'%)':''}</span></div>
       </div>
     </div>
     ${bal.developerView?`<p class="bln-note">${bal.developerView}</p>`:''}

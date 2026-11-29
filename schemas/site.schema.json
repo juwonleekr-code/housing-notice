@@ -1,0 +1,857 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "입주자모집공고 PDF 신규 등록",
+  "type": "object",
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9-]*$"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "brand": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "approvalNo": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "noticeDate": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "format": "date"
+    },
+    "location": {
+      "type": "object",
+      "properties": {
+        "sido": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sigungu": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "district": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "address": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "sido",
+        "sigungu",
+        "district",
+        "address"
+      ],
+      "additionalProperties": false
+    },
+    "building": {
+      "type": "object",
+      "properties": {
+        "totalUnits": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "scale": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "buildings": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "specialUnits": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "generalUnits": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "moveIn": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "totalUnits"
+      ],
+      "additionalProperties": false
+    },
+    "unitMix": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "type": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exclusive": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "supply": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "exclusiveMinimum": 0
+          },
+          "units": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "avgPrice": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "pyeongPrice": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "revenueEok": {
+            "type": [
+              "number",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "special": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "general": {
+            "type": [
+              "integer",
+              "null"
+            ],
+            "minimum": 0
+          },
+          "note": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "minLength": 1
+          }
+        },
+        "required": [
+          "type",
+          "exclusive",
+          "supply",
+          "units",
+          "avgPrice",
+          "pyeongPrice",
+          "revenueEok"
+        ],
+        "additionalProperties": false
+      }
+    },
+    "pricing": {
+      "$ref": "#/$defs/pricing"
+    },
+    "loan": {
+      "type": "object",
+      "properties": {
+        "type": {
+          "enum": [
+            "무이자",
+            "이자후불제",
+            "일반 유이자",
+            null
+          ]
+        },
+        "ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "count": {
+          "type": [
+            "integer",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "schedule": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "format": "date"
+              }
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "detail": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "type",
+        "ratio"
+      ],
+      "additionalProperties": false
+    },
+    "downPayment": {
+      "type": "object",
+      "properties": {
+        "ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "structure": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "steps": {
+          "anyOf": [
+            {
+              "type": "array",
+              "items": {
+                "type": "object",
+                "properties": {
+                  "label": {
+                    "type": "string",
+                    "minLength": 1
+                  },
+                  "ratio": {
+                    "type": [
+                      "number",
+                      "null"
+                    ],
+                    "minimum": 0,
+                    "maximum": 100
+                  },
+                  "amountWon": {
+                    "type": [
+                      "integer",
+                      "null"
+                    ],
+                    "minimum": 0
+                  },
+                  "due": {
+                    "type": [
+                      "string",
+                      "null"
+                    ],
+                    "minLength": 1
+                  }
+                },
+                "required": [
+                  "label",
+                  "ratio",
+                  "amountWon",
+                  "due"
+                ],
+                "additionalProperties": false
+              },
+              "minItems": 1
+            },
+            {
+              "type": "null"
+            }
+          ]
+        },
+        "initialCashManwon": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "initialCashRatio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "grade": {
+          "enum": [
+            "A",
+            "B",
+            "C",
+            "D",
+            null
+          ]
+        },
+        "gradeNote": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "ratio",
+        "structure",
+        "steps"
+      ],
+      "additionalProperties": false
+    },
+    "remainder": {
+      "type": "object",
+      "properties": {
+        "ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        }
+      },
+      "required": [
+        "ratio"
+      ],
+      "additionalProperties": false
+    },
+    "balcony": {
+      "type": "object",
+      "properties": {
+        "all": {
+          "enum": [
+            "무상",
+            "유상",
+            "혼합",
+            null
+          ]
+        },
+        "byType": {
+          "type": [
+            "object",
+            "null"
+          ],
+          "additionalProperties": {
+            "anyOf": [
+              {
+                "type": "string",
+                "pattern": "^(0|[1-9][0-9]*)원$"
+              },
+              {
+                "type": "null"
+              }
+            ]
+          }
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "all",
+        "byType"
+      ],
+      "additionalProperties": false
+    },
+    "options": {
+      "anyOf": [
+        {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "category": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "name": {
+                "type": "string",
+                "minLength": 1
+              },
+              "price": {
+                "type": [
+                  "number",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "note": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "applicableTypes": {
+                "type": [
+                  "array",
+                  "null"
+                ],
+                "items": {
+                  "type": "string",
+                  "minLength": 1
+                },
+                "uniqueItems": true
+              },
+              "source": {
+                "$ref": "#/$defs/source"
+              }
+            },
+            "required": [
+              "category",
+              "name",
+              "price",
+              "note",
+              "applicableTypes",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        {
+          "type": "null"
+        }
+      ]
+    },
+    "registration": {
+      "type": "object",
+      "properties": {
+        "schemaVersion": {
+          "const": 1,
+          "type": "integer"
+        },
+        "pdfSha256": {
+          "type": "string",
+          "pattern": "^[0-9a-f]{64}$"
+        },
+        "pageCount": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "reviewedPages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "floorPrices": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "minLength": 1
+              },
+              "group": {
+                "type": [
+                  "string",
+                  "null"
+                ],
+                "minLength": 1
+              },
+              "floor": {
+                "type": "string",
+                "minLength": 1
+              },
+              "units": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "priceWon": {
+                "type": [
+                  "integer",
+                  "null"
+                ],
+                "minimum": 0
+              },
+              "source": {
+                "$ref": "#/$defs/source"
+              }
+            },
+            "required": [
+              "type",
+              "group",
+              "floor",
+              "units",
+              "priceWon",
+              "source"
+            ],
+            "additionalProperties": false
+          }
+        },
+        "evidence": {
+          "type": "object",
+          "minProperties": 1,
+          "additionalProperties": {
+            "$ref": "#/$defs/source"
+          }
+        },
+        "publishedMetrics": {
+          "anyOf": [
+            {
+              "type": "object",
+              "properties": {
+                "avgPyeongPrice": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "totalRevenueEok": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0
+                },
+                "kookmin84Ratio": {
+                  "type": [
+                    "number",
+                    "null"
+                  ],
+                  "minimum": 0,
+                  "maximum": 100
+                },
+                "note": {
+                  "type": [
+                    "string",
+                    "null"
+                  ],
+                  "minLength": 1
+                }
+              },
+              "required": [
+                "avgPyeongPrice",
+                "totalRevenueEok",
+                "kookmin84Ratio"
+              ],
+              "additionalProperties": false
+            },
+            {
+              "type": "null"
+            }
+          ]
+        }
+      },
+      "required": [
+        "schemaVersion",
+        "pdfSha256",
+        "pageCount",
+        "reviewedPages",
+        "floorPrices",
+        "evidence",
+        "publishedMetrics"
+      ],
+      "additionalProperties": false
+    },
+    "parties": {
+      "type": "object",
+      "properties": {
+        "developer": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "constructor": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "trust": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "guarantee": {
+      "type": "object",
+      "properties": {
+        "agency": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "certNo": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "amountEok": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "schedule": {
+      "type": "object",
+      "properties": {
+        "special": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "general1": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "general2": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "winnerAnnounce": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "docSubmit": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        },
+        "contract": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [],
+      "additionalProperties": false
+    },
+    "regulated": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "priceCap": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "landType": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1
+    },
+    "transferRestriction": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "reselectionRestriction": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    },
+    "residencyObligation": {
+      "type": [
+        "boolean",
+        "null"
+      ]
+    }
+  },
+  "required": [
+    "id",
+    "name",
+    "approvalNo",
+    "noticeDate",
+    "location",
+    "building",
+    "unitMix",
+    "pricing",
+    "loan",
+    "downPayment",
+    "remainder",
+    "balcony",
+    "options",
+    "registration"
+  ],
+  "additionalProperties": false,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "properties": {
+        "pages": {
+          "type": "array",
+          "items": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "minItems": 1,
+          "uniqueItems": true
+        },
+        "note": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "pages",
+        "note"
+      ],
+      "additionalProperties": false
+    },
+    "pricing": {
+      "type": "object",
+      "properties": {
+        "avgPyeongPrice": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "totalRevenueEok": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0
+        },
+        "kookmin84Ratio": {
+          "type": [
+            "number",
+            "null"
+          ],
+          "minimum": 0,
+          "maximum": 100
+        },
+        "note": {
+          "type": [
+            "string",
+            "null"
+          ],
+          "minLength": 1
+        }
+      },
+      "required": [
+        "avgPyeongPrice",
+        "totalRevenueEok",
+        "kookmin84Ratio"
+      ],
+      "additionalProperties": false
+    }
+  }
+}

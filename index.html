@@ -197,6 +197,7 @@ let ALL = [], chartInst = null, activeSido = '';
 
 /* ── 뱃지 ── */
 function regBadge(s){
+  if(s.registrationVersion===1 && s.regulated==null) return '';
   return s.regulated
     ? `<span class="badge b-danger">규제지역</span>`
     : `<span class="badge b-n">비규제</span>`;
@@ -206,7 +207,7 @@ function regBadge(s){
 function paymentBlock(s){
   // downPaymentRatio가 null이면 downPaymentStructure에서 직접 파싱 (fallback)
   let dpRatio = s.downPaymentRatio;
-  if (dpRatio == null && s.downPaymentStructure) {
+  if (dpRatio == null && s.registrationVersion !== 1 && s.downPaymentStructure) {
     const st = s.downPaymentStructure;
     let m = st.match(/^(\d+)%/);
     if (!m) m = st.match(/계약금\s*(\d+)%/);
@@ -215,7 +216,7 @@ function paymentBlock(s){
 
   const dp   = dpRatio  != null ? dpRatio      : '?';
   const loan = s.loanRatio != null ? s.loanRatio : '?';
-  const rem  = (dpRatio != null && s.loanRatio != null)
+  const rem  = s.registrationVersion === 1 ? (s.remainderRatio ?? '?') : (dpRatio != null && s.loanRatio != null)
                ? 100 - dpRatio - s.loanRatio : '?';
 
   // 계약금 짧은 주석
@@ -236,7 +237,8 @@ function paymentBlock(s){
   // loanType 정규화 (raw값이 "중도금무이자", "유이자(이자후불제)" 등 혼재)
   const rawType = s.loanType || '';
   const loanLabel = rawType.includes('무이자') ? '무이자'
-    : (rawType.includes('이자후불') || rawType.includes('유이자')) ? '이자후불제'
+    : rawType.includes('이자후불') ? '이자후불제'
+    : rawType.includes('유이자') ? '일반 유이자'
     : rawType;
   const loanCls = loanLabel==='무이자' ? 'pf-free' : loanLabel ? 'pf-paid' : '';
 
@@ -271,15 +273,18 @@ function balconyRow(s){
     detail = `<span class="bln-d">${s.balconyNote}</span>`;
   }
 
-  return `<div class="c-bln"><span class="bln-lbl bln-paid">발코니 유상</span>${detail}</div>`;
+  return `<div class="c-bln"><span class="bln-lbl bln-paid">발코니 ${type==='혼합'?'유·무상 혼합':'유상'}</span>${detail}</div>`;
 }
 
 /* ── KPI ── */
 function renderKPI(arr){
   const n=arr.length;
   const tu=arr.reduce((a,s)=>a+s.units,0);
-  const wp=n?Math.round(arr.reduce((a,s)=>a+s.avgPyeong*s.units,0)/tu):0;
-  const ak=n?Math.round(arr.reduce((a,s)=>a+s.kookmin84Ratio,0)/n):0;
+  const priced=arr.filter(s=>s.avgPyeong!=null && s.units>0);
+  const pricedUnits=priced.reduce((a,s)=>a+s.units,0);
+  const eligible=arr.filter(s=>s.kookmin84Ratio!=null);
+  const wp=pricedUnits?Math.round(priced.reduce((a,s)=>a+s.avgPyeong*s.units,0)/pricedUnits):null;
+  const ak=eligible.length?Math.round(eligible.reduce((a,s)=>a+s.kookmin84Ratio,0)/eligible.length):null;
   document.getElementById('kN').innerHTML=`${fmt(n)}<span class="kpi-unit">개</span>`;
   document.getElementById('kU').innerHTML=`${fmt(tu)}<span class="kpi-unit">세대</span>`;
   document.getElementById('kP').innerHTML=`${fmt(wp)}<span class="kpi-unit">만/평</span>`;
@@ -288,6 +293,7 @@ function renderKPI(arr){
 
 /* ── Chart (2개 이상 현장이면 표시) ── */
 function renderChart(arr){
+  arr=arr.filter(s=>s.avgPyeong!=null);
   const sec=document.getElementById('chartSec');
   // 2개 미만이면 숨김
   if(arr.length<2){sec.style.display='none';return;}
@@ -425,7 +431,7 @@ function renderCards(arr){
         <div><div class="cs-label">총 세대수</div>
           <div class="cs-val">${fmt(s.units)}<span class="cs-unit">세대</span></div></div>
         <div><div class="cs-label">국민평형 비중</div>
-          <div class="cs-val">${s.kookmin84Ratio}<span class="cs-unit">%</span></div></div>
+          <div class="cs-val">${s.kookmin84Ratio ?? '—'}<span class="cs-unit">%</span></div></div>
         <div><div class="cs-label">모집 공고</div>
           <div class="cs-val" style="font-size:17px;letter-spacing:-.2px">${s.noticeDate||'—'}</div></div>
       </div>
@@ -441,10 +447,10 @@ function renderCards(arr){
 function getSorted(arr,sort){
   const m={
     'notice-asc':  (a,b)=>(a.noticeDate||'').localeCompare(b.noticeDate||''),
-    'pp-asc':      (a,b)=>a.avgPyeong-b.avgPyeong,
-    'pp-desc':     (a,b)=>b.avgPyeong-a.avgPyeong,
-    'units-desc':  (a,b)=>b.units-a.units,
-    'kookmin-desc':(a,b)=>b.kookmin84Ratio-a.kookmin84Ratio,
+    'pp-asc':      (a,b)=>(a.avgPyeong??Infinity)-(b.avgPyeong??Infinity),
+    'pp-desc':     (a,b)=>(b.avgPyeong??-Infinity)-(a.avgPyeong??-Infinity),
+    'units-desc':  (a,b)=>(b.units??-Infinity)-(a.units??-Infinity),
+    'kookmin-desc':(a,b)=>(b.kookmin84Ratio??-Infinity)-(a.kookmin84Ratio??-Infinity),
     'movein-asc':  (a,b)=>(a.moveIn||'').localeCompare(b.moveIn||''),
   };
   return [...arr].sort(m[sort]||m['notice-asc']);

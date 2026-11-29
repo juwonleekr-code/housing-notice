@@ -8,6 +8,8 @@ on:
       - 'data/sites/*.json'
       - 'data/index.json'
       - 'scripts/process_incoming.py'
+      - 'scripts/validate_site.py'
+      - 'schemas/site.schema.json'
       - '.github/workflows/process-incoming.yml'
   workflow_dispatch:
     inputs:
@@ -36,6 +38,9 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: '3.11'
+
+      - name: Install PDF registration validator
+        run: python -m pip install jsonschema==4.26.0
 
       - name: Validate only
         if: ${{ github.event_name == 'workflow_dispatch' && inputs.check_only }}

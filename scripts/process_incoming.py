@@ -20,6 +20,7 @@ import re
 import shutil
 import sys
 from datetime import datetime, timedelta, timezone
+from pathlib import Path
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 INCOMING_DIR = os.path.join(ROOT, 'incoming')
@@ -100,13 +101,15 @@ def deep_merge(old, new):
 
 # ───────────────────────── 정규화 규칙 ─────────────────────────
 def normalize_loan_type(v):
-    """'중도금무이자' / '무이자(중도금)' → '무이자', '유이자' / '이자후불' → '이자후불제'"""
+    """'중도금무이자' / '무이자(중도금)' → '무이자', '이자후불' → '이자후불제'"""
     if not v or not isinstance(v, str):
         return v
     if '무이자' in v:
         return '무이자'
-    if '이자후불' in v or '유이자' in v:
+    if '이자후불' in v:
         return '이자후불제'
+    if '유이자' in v:
+        return '일반 유이자'
     return v.strip()
 
 
@@ -172,7 +175,7 @@ def normalize_site(site):
             parent[path[-1]] = normalize_loan_type(parent[path[-1]])
     if s.get('loanType'):
         s['loanType'] = normalize_loan_type(s['loanType'])
-    if isinstance(s.get('balcony'), dict):
+    if 'registration' not in s and isinstance(s.get('balcony'), dict):
         s['balcony'] = normalize_balcony(s['balcony'])
 
     # unitMix: type.startsWith / 가격 연산에서 null 이 터지지 않도록
@@ -289,7 +292,26 @@ def derive_entry(site):
         'location': copy.deepcopy(loc) if loc else None,
         'avgPyeongPrice': avg,
     }
-    e.update(balcony_fields(site))
+    if 'registration' in site:
+        bal = site['balcony']
+        by_type = bal['byType'] or {}
+        raw84 = by_type.get('84A') if '84A' in by_type else next(
+            (value for key, value in by_type.items() if key.startswith('84')), None)
+        e.update({
+            'registrationVersion': 1,
+            'units': bld.get('totalUnits'),
+            'avgPyeong': pr['avgPyeongPrice'],
+            'avgPyeongPrice': pr['avgPyeongPrice'],
+            'kookmin84Ratio': pr['kookmin84Ratio'],
+            'downPaymentRatio': dp['ratio'],
+            'remainderRatio': site['remainder']['ratio'],
+            'balconyType': bal['all'],
+            'balconyPrice84': to_manwon(raw84),
+            'balconyByType': len(by_type) > 1,
+            'balconyNote': bal.get('note'),
+        })
+    else:
+        e.update(balcony_fields(site))
     return e
 
 
@@ -308,6 +330,8 @@ def finalize_entry(e, warnings):
     for k, dflt in STR_DEFAULTS.items():
         if out.get(k) is None:
             out[k] = out['id'] if k == 'name' else dflt
+    if out.get('registrationVersion') == 1:
+        return out
     for k in BOOL_FIELDS:
         out[k] = bool(out.get(k))
     for k in NUM_REQUIRED:
@@ -455,6 +479,24 @@ def main():
     log, warnings = [], []
     old_index = load_json(INDEX_PATH) if os.path.exists(INDEX_PATH) else {'sites': []}
     old_by_id = {s.get('id'): s for s in old_index.get('sites', []) if isinstance(s, dict)}
+
+    # 기존 수동 업로드 형식을 지원하고 PDF 등록 봉투에는 엄격한 검증을 적용한다.
+    pending_errors = []
+    for fp in sorted(glob.glob(os.path.join(INCOMING_DIR, '*.json'))):
+        try:
+            candidate = load_json(fp)
+        except ValueError:
+            continue  # 기존 파싱 실패 격리 동작
+        if isinstance(candidate, dict) and 'registration' in candidate:
+            from validate_site import validate_file
+            try:
+                pending_errors.extend(f'{fp}: {error}' for error in validate_file(Path(fp)))
+            except (OSError, ValueError, ArithmeticError) as exc:
+                pending_errors.append(f'{fp}: {exc}')
+    if pending_errors:
+        for error in pending_errors:
+            print(f' ✗ {error}', file=sys.stderr)
+        sys.exit(1)
 
     updated = [] if check_only else process_incoming(old_by_id, log)
     new_index, sites, aliases, orphans = build_index(old_index, updated, not check_only, log, warnings)
