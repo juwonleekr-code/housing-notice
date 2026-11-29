@@ -1700,6 +1700,43 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "munsu-ro-vista-the-park",
+      "name": "문수로 비스타 더파크",
+      "sido": "울산광역시",
+      "sigungu": "남구",
+      "district": "무거동",
+      "units": 700,
+      "moveIn": "2029-05",
+      "avgPyeong": 2353.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "㈜동원개발",
+      "trust": null,
+      "constructor": "㈜동원개발",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 5514.17,
+      "balconyType": "유상",
+      "balconyPrice84": 2060,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 일괄 확장 선택 계약. 계약 시 10%·2027-03-10에 20%·입주지정일 70%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-09-11",
+      "brand": "비스타",
+      "location": {
+        "sido": "울산광역시",
+        "sigungu": "남구",
+        "district": "무거동",
+        "address": "울산광역시 남구 무거동 1615-1번지(무거삼호지구 11BL) 일원"
+      },
+      "avgPyeongPrice": 2353.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
