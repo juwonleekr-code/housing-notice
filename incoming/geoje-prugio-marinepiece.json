@@ -1,0 +1,188 @@
+{
+  "id": "geoje-prugio-marinepiece",
+  "name": "거제 푸르지오 마린피스",
+  "brand": "푸르지오",
+  "approvalNo": "거제시 건축과-29571호(2026.07.03.)",
+  "noticeDate": "2026-07-07",
+  "correctionDate": null,
+  "location": {
+    "sido": "경상남도",
+    "sigungu": "거제시",
+    "address": "경상남도 거제시 장평동 1번지 외 6필지",
+    "district": "장평동",
+    "showroom": "경상남도 거제시 고현동 1099-2"
+  },
+  "building": {
+    "scale": "지하 3층, 지상 36층, 4개동",
+    "totalUnits": 423,
+    "specialUnits": 168,
+    "generalUnits": 255,
+    "moveIn": "2029-11",
+    "heating": null,
+    "parking": 568,
+    "seismic": null,
+    "schoolElem": null,
+    "regulated": false,
+    "resaleRestriction": false,
+    "resaleRestrictionPeriod": null,
+    "reWinRestriction": false,
+    "reWinRestrictionPeriod": null,
+    "obligationResidence": false,
+    "priceCap": false,
+    "landType": "민간택지 (분양가상한제 미적용)"
+  },
+  "unitMix": [
+    {
+      "type": "84",
+      "exclusive": 84.6886,
+      "supply": 112.2001,
+      "pyeong": 33.94,
+      "units": 268,
+      "ratio": 63.4,
+      "special": 148,
+      "general": 120,
+      "avgPrice": 47529,
+      "pyeongPrice": 1400,
+      "revenueEok": 1273.8,
+      "balconyWon": 22000000,
+      "note": null
+    },
+    {
+      "type": "105",
+      "exclusive": 105.1765,
+      "supply": 134.6108,
+      "pyeong": 40.72,
+      "units": 33,
+      "ratio": 7.8,
+      "special": 4,
+      "general": 29,
+      "avgPrice": 60233,
+      "pyeongPrice": 1479,
+      "revenueEok": 198.8,
+      "balconyWon": 24200000,
+      "note": null
+    },
+    {
+      "type": "107",
+      "exclusive": 107.4383,
+      "supply": 136.3024,
+      "pyeong": 41.23,
+      "units": 122,
+      "ratio": 28.8,
+      "special": 16,
+      "general": 106,
+      "avgPrice": 60992,
+      "pyeongPrice": 1479,
+      "revenueEok": 744.1,
+      "balconyWon": 24200000,
+      "note": null
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 1433,
+    "totalRevenueEok": 2216.7,
+    "method": "층별 공급금액 × 세대수 합계 ÷ 총 공급평수 (전 세대 면적가중)",
+    "kookmin84Ratio": 63.4,
+    "note": "전용 84㎡ 268세대(63.4%) + 105㎡ 33세대 + 107㎡ 122세대. 105·107은 전용 85㎡ 초과로 건축비 부가세 포함. 평당가 역전구조(105·107 1,479만 > 84 1,400만) — 트리븐 김해와 같은 방향(중대형이 평당 더 비쌈).",
+    "verdict": "거제 장평동 민간택지·비규제 423세대(36층 4개동) 대우건설 푸르지오. 면적가중 평균 평당가 1,433만(GDV 2,217억)으로 경남권 등록 현장 중 하단이나, 84㎡ 비중 63.4%에 그치고 105·107 중대형이 36.6%(155세대)를 차지하며 중대형 평당가가 오히려 높은(1,479만 vs 84 1,400만) 역전구조 — 조선업 경기에 연동되는 거제 수요가 중대형 155세대를 소화할 수 있는지가 분양성 핵심 변수. 발코니 전타입 유상(84 2,200만·평당 약 65만, 등록 현장 최고 수준)과 중도금 60% 이자후불제(무이자 혜택 0)로 수분양자 부담이 큰 셋업인 반면, 계약금 10% 중 1차 정액 500만(84 평균가의 1.05%) C등급 + 전매제한·재당첨제한·거주의무 전무로 초기 진입장벽은 최저 — 비규제+전매제한 부재 조합이라 초기 계약률 대비 허수·단기전매 모니터링 필요. 관리형토지신탁(한국투자부동산신탁) + 시행위탁자 동아디앤씨·제이씨산업개발 연대책임, 시공 대우건설. HUG 분양보증 1,551.7억(GDV의 70%)."
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "84": "2,200만원",
+      "105": "2,420만원",
+      "107": "2,420만원"
+    },
+    "developerView": "전타입 유상(VAT 포함), 84 2,200만·105/107 2,420만. 부분 확장 불가(일괄)·비확장 시 추가선택품목 선택 불가로 발코니→옵션 연쇄 구조. 전세대 확장 가정 시 발코니 매출 약 96.5억."
+  },
+  "loan": {
+    "ratio": 60,
+    "type": "이자후불제",
+    "detail": "총 공급대금의 60% 범위 내 중도금 이자후불제 융자알선(6회, 각 10%). 시행위탁자 또는 시공자가 지정하는 대출취급기관. 대출 불가·한도 축소 시 계약자 자납.",
+    "benefitManwon84A": null,
+    "benefitBasis": "이자후불제(유이자) — 무이자 혜택 없음. 입주 시 대납이자 계약자 부담.",
+    "drawdownLimit": "비규제 — 개인별 대출한도·정책에 따라 축소 또는 불가 가능",
+    "developerView": "이자후불제로 시행사는 입주 전 이자를 대납 후 회수 — 무이자 대비 금융비용 부담이 적은 셋업. 수분양자 실질부담 증가 요인."
+  },
+  "downPayment": {
+    "grade": "C",
+    "ratio": 10,
+    "structure": "계약금 10% = 1차 계약시 정액 500만 + 2차 30일 이내 잔여. 중도금 60%(6회), 잔금 30%.",
+    "initialCashManwon": 500,
+    "initialCashRatio": 1.05,
+    "gradeNote": "1차 정액 500만(84 평균 분양가 4.75억의 약 1.05%, 2% 미만)으로 C등급. 표면 계약금은 10%이나 계약시 현금장벽은 500만으로 최소화 — 전매제한·재당첨제한 없음과 결합해 허수계약 리스크 점검 필요."
+  },
+  "options": {
+    "essentialManwon": 926,
+    "essentialRatio": 1.9,
+    "fullManwon": 5457,
+    "fullRatio": 11.5,
+    "systemAircon84A": 420,
+    "estDeveloperOptionRevenueEok": 42,
+    "developerView": "시스템에어컨 미선택 시 거실(스탠드)·침실1(벽걸이)만 냉매배관 → 나머지 침실은 배관·콘센트 미시공으로 사실상 선택 강제. 발코니 비확장 시 옵션 선택 불가(연쇄). 주방특화 3안(1,063만) 선택 여부에 따라 중문·조명·에어컨 안이 갈리는 패키지 설계로 상위 옵션 유도. 옵션 매출은 필수+준필수 전세대 선택 가정 하한 약 42억, 풀옵션 비중이 높아질수록 확대.",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": "시스템에어컨 2개소(거실+침실1, 2-1안). 미선택 시 나머지 침실 냉매배관 미시공",
+        "manwon84A": 420,
+        "ratio": 0.9
+      },
+      {
+        "tier": "필수+준필수",
+        "desc": "시스템에어컨 2개소 + 현관 자동중문 + 식기세척기(일반) + 욕실 복합환풍기 + 인덕션(일반)",
+        "manwon84A": 926,
+        "ratio": 1.9
+      },
+      {
+        "tier": "풀옵션",
+        "desc": "주방특화 3안 + 시스템에어컨 5개소 + 청정환기 4개소 + 벽/바닥 마감재·조명·수납·드레스룸·욕실 특화 + 냉장고장 패키지 + 고급형 쿡탑·오븐·식세기 등 전 품목",
+        "manwon84A": 5457,
+        "ratio": 11.5
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-07-07",
+    "correctionDate": null,
+    "special": "2026-07-20",
+    "general1": "2026-07-21",
+    "general2": "2026-07-22",
+    "winnerAnnounce": "2026-07-29",
+    "docSubmit": "2026-08-01 ~ 2026-08-07",
+    "contract": "2026-08-11 ~ 2026-08-13",
+    "interim": {
+      "1회": "2027-01-14",
+      "2회": "2027-07-14",
+      "3회": "2028-01-14",
+      "4회": "2028-07-14",
+      "5회": "2028-12-14",
+      "6회": "2029-05-14"
+    }
+  },
+  "parties": {
+    "developer": "㈜동아디앤씨 · ㈜제이씨산업개발 (시행위탁자)",
+    "trust": "한국투자부동산신탁㈜ (관리형토지신탁)",
+    "constructor": "㈜대우건설 (푸르지오)",
+    "trustNote": "관리형토지신탁 — 시행수탁자 한국투자부동산신탁이 사업주체·매도인 지위이나 신탁재산 범위 내 책임. 분양대금 반환 등 실질 매도인 의무는 시행위탁자 동아디앤씨·제이씨산업개발이 연대 부담. 시공사 대우건설은 하자담보책임.",
+    "note": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 1551.655,
+    "certNo": "제 01282026-101-0005800 호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": null
+  },
+  "specialSupply": {
+    "institution": 27,
+    "multiChild": 42,
+    "newlywed": 40,
+    "elderParent": 13,
+    "firstHome": 19,
+    "newborn": 27,
+    "total": 168
+  }
+}
