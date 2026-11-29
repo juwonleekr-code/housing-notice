@@ -1,0 +1,252 @@
+{
+  "id": "cheonan-upseong-prugio-lakecity-2",
+  "name": "업성 푸르지오 레이크시티 2단지",
+  "brand": "푸르지오",
+  "approvalNo": "천안시 공동주택과-28377호(2026.07.03.)",
+  "noticeDate": "2026-07-10",
+  "correctionDate": null,
+  "location": {
+    "sido": "충청남도",
+    "sigungu": "천안시",
+    "address": "충청남도 천안시 서북구 업성동 업성3도시개발구역 A2BL",
+    "district": "업성3도시개발구역 A2BL",
+    "showroom": "충청남도 천안시 서북구 성성동 45-17"
+  },
+  "building": {
+    "scale": "지하 2층, 지상 38~39층, 4개동",
+    "totalUnits": 448,
+    "specialUnits": 201,
+    "generalUnits": 247,
+    "moveIn": "2029-09",
+    "heating": null,
+    "parking": null,
+    "seismic": null,
+    "schoolElem": null,
+    "regulated": false,
+    "resaleRestriction": false,
+    "resaleRestrictionPeriod": null,
+    "reWinRestriction": false,
+    "reWinRestrictionPeriod": null,
+    "obligationResidence": false,
+    "priceCap": false,
+    "landType": "민간택지 (도시개발구역, 분양가상한제 미적용)"
+  },
+  "unitMix": [
+    {
+      "type": "72A",
+      "exclusive": 72.7578,
+      "supply": 99.1749,
+      "pyeong": 30.0,
+      "units": 113,
+      "ratio": 25.2,
+      "special": 59,
+      "general": 54,
+      "avgPrice": 47698,
+      "pyeongPrice": 1590,
+      "revenueEok": 539.0,
+      "balconyWon": 13000000,
+      "note": null
+    },
+    {
+      "type": "72B",
+      "exclusive": 72.7539,
+      "supply": 99.6227,
+      "pyeong": 30.14,
+      "units": 78,
+      "ratio": 17.4,
+      "special": 39,
+      "general": 39,
+      "avgPrice": 47928,
+      "pyeongPrice": 1590,
+      "revenueEok": 373.8,
+      "balconyWon": 14000000,
+      "note": null
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.9631,
+      "supply": 115.3431,
+      "pyeong": 34.89,
+      "units": 37,
+      "ratio": 8.3,
+      "special": 17,
+      "general": 20,
+      "avgPrice": 56205,
+      "pyeongPrice": 1611,
+      "revenueEok": 208.0,
+      "balconyWon": 14000000,
+      "note": null
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.9637,
+      "supply": 115.2148,
+      "pyeong": 34.85,
+      "units": 74,
+      "ratio": 16.5,
+      "special": 39,
+      "general": 35,
+      "avgPrice": 55781,
+      "pyeongPrice": 1601,
+      "revenueEok": 412.8,
+      "balconyWon": 16000000,
+      "note": null
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.8624,
+      "supply": 115.4466,
+      "pyeong": 34.92,
+      "units": 74,
+      "ratio": 16.5,
+      "special": 39,
+      "general": 35,
+      "avgPrice": 55703,
+      "pyeongPrice": 1595,
+      "revenueEok": 412.2,
+      "balconyWon": 14000000,
+      "note": null
+    },
+    {
+      "type": "95A",
+      "exclusive": 95.7927,
+      "supply": 129.6493,
+      "pyeong": 39.22,
+      "units": 35,
+      "ratio": 7.8,
+      "special": 4,
+      "general": 31,
+      "avgPrice": 69626,
+      "pyeongPrice": 1775,
+      "revenueEok": 243.7,
+      "balconyWon": 17000000,
+      "note": null
+    },
+    {
+      "type": "95B",
+      "exclusive": 95.789,
+      "supply": 129.5075,
+      "pyeong": 39.18,
+      "units": 37,
+      "ratio": 8.3,
+      "special": 4,
+      "general": 33,
+      "avgPrice": 72567,
+      "pyeongPrice": 1852,
+      "revenueEok": 268.5,
+      "balconyWon": 18000000,
+      "note": null
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 1637,
+    "totalRevenueEok": 2458.0,
+    "method": "층별 공급금액 × 세대수 합계 ÷ 총 공급평수 (전 세대 면적가중)",
+    "kookmin84Ratio": 83.9,
+    "note": "72계열 191세대(42.6%)·84계열 185세대(41.3%)·95계열 72세대(16.1%). 95A·95B는 전용 85㎡ 초과로 건축비 부가세 포함. 평당가 대형 상승 구조(72·84 1,590~1,611만 → 95B 1,852만). 2단지 단독 공고.",
+    "verdict": "천안 서북구 업성3도시개발구역 A2BL 민간택지·비규제 대우건설 푸르지오 448세대(38~39층 4개동) — 업성 레이크시티 2단지. 면적가중 평균 평당가 1,637만(GDV 2,458억), 84A 기준층(10~19층) 5.59억. 72계열 42.6%·84계열 41.3%로 국민평형 83.9%, 95계열 16.1%는 평당가 1,775~1,852만으로 대형일수록 평당가가 오르는 구조 — 95㎡ 72세대 소화가 관건. 계약금 5%(1차 정액 500만, 84A 기준층의 0.89%) C등급 + 전매제한·재당첨제한·거주의무 전무로 진입장벽 최저 — 등록 현장 중 계약시 현금 비율이 가장 낮은 축, 허수계약·단기전매 모니터링 필요. 잔금 35%로 입주 시점 부담이 큼. 중도금 60% 이자후불제(무이자 혜택 0). 발코니 84A 1,400만(평당 약 40만)·전세대 확장 시 약 66억, 풀옵션 84A 20.8%(1.16억, 빌트인 냉장고·쉐브론 원목마루·알파룸 특화 포함)로 등록 현장 최고 수준 — 분양가 밖 부가매출 의존도가 높은 셋업. 관리형토지신탁(교보자산신탁, 사업비 조달의무는 시행위탁자) + 시행위탁자 디에스디삼호·제이에스비앤알, 시공 대우건설. HUG 분양보증 1,597.7억(GDV의 65%)."
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "72A": "1,300만원",
+      "72B": "1,400만원",
+      "84A": "1,400만원",
+      "84B": "1,600만원",
+      "84C": "1,400만원",
+      "95A": "1,700만원",
+      "95B": "1,800만원"
+    },
+    "developerView": "전타입 유상(84A 1,400만, 평당 약 40만). 계약금 10%·잔금 90%(입주지정일). 모든 유상옵션은 발코니 확장 시에만 선택 가능(연쇄). 전세대 확장 가정 시 약 65.6억."
+  },
+  "loan": {
+    "ratio": 60,
+    "type": "이자후불제",
+    "detail": "총 분양대금의 60% 범위 내 중도금 이자후불제(6회). 시행위탁자 및 시공사 지정 대출취급기관. 대납종료일까지 이자는 사업주체 대납, 잔금 시 일괄 상환.",
+    "benefitManwon84A": null,
+    "benefitBasis": "이자후불제(유이자) — 무이자 혜택 없음.",
+    "drawdownLimit": "개인별 한도·정책에 따라 축소 또는 불가 시 자납",
+    "developerView": "사업주체가 입주 전 이자 대납 후 잔금 시 회수."
+  },
+  "downPayment": {
+    "grade": "C",
+    "ratio": 5,
+    "structure": "계약금 5% = 1차 계약시 정액 500만 + 2차 계약후 1개월 이내 잔여. 중도금 60%(6회), 잔금 35%.",
+    "initialCashManwon": 500,
+    "initialCashRatio": 0.89,
+    "gradeNote": "1차 정액 500만(84A 기준층 5.59억의 0.89%)으로 C등급. 계약금 총액도 5%에 그치고 전매제한 없음 — 진입장벽 최저 수준. 대신 잔금 35%로 입주 시 자금부담 집중."
+  },
+  "options": {
+    "essentialManwon": 1090,
+    "essentialRatio": 2.0,
+    "fullManwon": 11595,
+    "fullRatio": 20.8,
+    "systemAircon84A": 560,
+    "estDeveloperOptionRevenueEok": 49,
+    "developerView": "모든 유상옵션은 발코니 확장 전제(연쇄). 84A 시스템에어컨 최소안이 3대(거실+주방+침실1, 일반형 560만). 바닥(광폭/쉐브론 원목마루 최대 1,530만)·벽(유럽산 대형세라믹 최대 1,095만)·주방·알파룸 특화(1,398만)·빌트인 냉장고(최대 1,090만) 등 고가 품목이 많아 풀옵션 84A 20.8%로 등록 현장 최고 — 비규제 민간택지에서 분양가는 1,600만대로 억제하고 옵션으로 수익을 끌어올리는 전형. 옵션매출은 필수+준필수 전세대 선택 가정 하한 약 49억, 실제는 그 이상 가능.",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": "시스템에어컨 1-1안 일반형 3대(거실+주방+침실1)",
+        "manwon84A": 560,
+        "ratio": 1.0
+      },
+      {
+        "tier": "필수+준필수",
+        "desc": "시스템에어컨 3대 + 현관 중문 + 욕실 복합환풍기 + 인덕션(일반) + 식기세척기(일반)",
+        "manwon84A": 1090,
+        "ratio": 2.0
+      },
+      {
+        "tier": "풀옵션",
+        "desc": "쉐브론 원목마루 + 유럽산 대형세라믹 벽 + 주방·알파룸·드레스룸·욕실·조명 특화 + 붙박이장 + 비데 + 빌트인 냉장고(고급)·오븐·인덕션·식세기·의류관리기·로봇청소기 + 시스템에어컨 6대(고급) + 청정환기 5대",
+        "manwon84A": 11595,
+        "ratio": 20.8
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-07-10",
+    "correctionDate": null,
+    "special": "2026-07-20",
+    "general1": "2026-07-21",
+    "general2": "2026-07-22",
+    "winnerAnnounce": "2026-07-28",
+    "docSubmit": "2026-07-31 ~ 2026-08-04",
+    "contract": "2026-08-10 ~ 2026-08-12",
+    "interim": {
+      "1회": "2026-11-13",
+      "2회": "2027-05-07",
+      "3회": "2027-11-12",
+      "4회": "2028-07-07",
+      "5회": "2028-11-10",
+      "6회": "2029-03-09"
+    }
+  },
+  "parties": {
+    "developer": "디에스디삼호㈜ · ㈜제이에스비앤알 (시행위탁자)",
+    "trust": "교보자산신탁㈜ (관리형토지신탁)",
+    "constructor": "㈜대우건설 (푸르지오)",
+    "trustNote": "관리형토지신탁(사업비 조달의무는 시행위탁자 부담) — 교보자산신탁은 매도인 겸 시행수탁자로서 수탁자 의무만 부담. 실질 매도인 책임은 시행위탁자 디에스디삼호·제이에스비앤알. 시공 대우건설.",
+    "note": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 1597.6727,
+    "certNo": "제 01282026-101-0005700 호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": null
+  },
+  "specialSupply": {
+    "institution": 35,
+    "multiChild": 41,
+    "newlywed": 54,
+    "elderParent": 12,
+    "firstHome": 24,
+    "newborn": 35,
+    "total": 201
+  }
+}
