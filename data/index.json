@@ -921,6 +921,42 @@
         "showroom": "경기도 구리시 인창동 614-7번지"
       },
       "avgPyeongPrice": 1852
+    },
+    {
+      "id": "gimpo-hoban-pungmu3",
+      "name": "호반써밋 풍무Ⅲ",
+      "sido": "경기도",
+      "sigungu": "김포시",
+      "district": "풍무역세권 B4블록",
+      "units": 660,
+      "moveIn": "2029-05",
+      "avgPyeong": 2219,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": "C",
+      "developer": "㈜호반산업 (시행·시공 겸 사업주체)",
+      "trust": "케이비부동산신탁㈜ (대리사무·자금관리)",
+      "constructor": "㈜호반산업 (호반써밋)",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 4542.3,
+      "balconyType": "유상",
+      "balconyPrice84": 586,
+      "balconyByType": true,
+      "balconyNote": "유상",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약금 10% = 1차 계약체결시 정액 1,000만 + 2차 30일 내 잔여. 중도금 60%(6회), 잔금 30%.",
+      "noticeDate": "2026-07-09",
+      "brand": "호반써밋",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "김포시",
+        "address": "경기도 김포시 사우동 458번지 일원",
+        "district": "풍무역세권 B4블록",
+        "showroom": "경기도 김포시 사우동 547-8"
+      },
+      "avgPyeongPrice": 2219
     }
   ]
 }
