@@ -885,6 +885,42 @@
         "showroom": "경상남도 거제시 고현동 1099-2"
       },
       "avgPyeongPrice": 1433
+    },
+    {
+      "id": "namyangju-jinjeop-seohan-s1bl",
+      "name": "남양주 진접 서한이다음(S1BL)",
+      "sido": "경기도",
+      "sigungu": "남양주시",
+      "district": "진접2 공공주택지구 S1BL",
+      "units": 361,
+      "moveIn": "2029-01",
+      "avgPyeong": 1852,
+      "kookmin84Ratio": 59.3,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": "A",
+      "developer": "㈜서한 (시행·시공 겸 사업주체)",
+      "trust": null,
+      "constructor": "㈜서한 (서한이다음)",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 2327.8,
+      "balconyType": "유상",
+      "balconyPrice84": 539,
+      "balconyByType": true,
+      "balconyNote": "유상",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약금 10% 계약시 일시납(정액 분할 없음), 중도금 60%(6회), 잔금 30%.",
+      "noticeDate": "2026-07-09",
+      "brand": "서한이다음",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "남양주시",
+        "address": "경기도 남양주시 진접2 공공주택지구 S1BL",
+        "district": "진접2 공공주택지구 S1BL",
+        "showroom": "경기도 구리시 인창동 614-7번지"
+      },
+      "avgPyeongPrice": 1852
     }
   ]
 }
