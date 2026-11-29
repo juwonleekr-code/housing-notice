@@ -1251,6 +1251,44 @@
       "avgPyeongPrice": 1542.0,
       "registrationVersion": 1,
       "remainderRatio": null
+    },
+    {
+      "id": "chungjeongno-station-xi-rene",
+      "name": "충정로역자이르네",
+      "sido": "서울특별시",
+      "sigungu": "중구",
+      "district": "중림동",
+      "units": 299,
+      "moveIn": "2030-05",
+      "avgPyeong": 6603.0,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "㈜이노디앤씨",
+      "trust": "한국투자부동산신탁㈜",
+      "constructor": "자이에스앤디㈜·지에스건설㈜",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3805.41,
+      "balconyType": "유상",
+      "balconyPrice84": 3500,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약금 10%, 2027-02-05 중도금 10%, 입주지정일 잔금 80%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 5,000만원 정액, 계약 후 15일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-08-07",
+      "brand": "자이르네",
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "중구",
+        "district": "중림동",
+        "address": "서울특별시 중구 중림동 157-2번지 일원"
+      },
+      "avgPyeongPrice": 6603.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
