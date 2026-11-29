@@ -1,0 +1,222 @@
+{
+  "id": "namyangju-jinjeop-seohan-s1bl",
+  "name": "남양주 진접 서한이다음(S1BL)",
+  "brand": "서한이다음",
+  "approvalNo": "경기도 남양주시 주택과-16958호(2026.07.08.)",
+  "noticeDate": "2026-07-09",
+  "correctionDate": null,
+  "location": {
+    "sido": "경기도",
+    "sigungu": "남양주시",
+    "address": "경기도 남양주시 진접2 공공주택지구 S1BL",
+    "district": "진접2 공공주택지구 S1BL",
+    "showroom": "경기도 구리시 인창동 614-7번지"
+  },
+  "building": {
+    "scale": "지하 2층, 지상 최고 29층, 5개동 (총 512세대 중 일반분양 361세대, LH 공공임대 151세대)",
+    "totalUnits": 361,
+    "specialUnits": 156,
+    "generalUnits": 205,
+    "moveIn": "2029-01",
+    "heating": null,
+    "parking": null,
+    "seismic": null,
+    "schoolElem": "(가칭)진접2초 통학구역 — 개교 전 (가칭)진접1초(2028.3 개교예정) 임시배치",
+    "regulated": false,
+    "resaleRestriction": true,
+    "resaleRestrictionPeriod": "3년 (소유권이전등기 완료 시 그때까지)",
+    "reWinRestriction": true,
+    "reWinRestrictionPeriod": "10년",
+    "obligationResidence": true,
+    "obligationResidencePeriod": "3년",
+    "priceCap": true,
+    "landType": "공공택지 (공공주택지구·대규모택지개발지구, 분양가상한제 적용)",
+    "supplyUnits": 361
+  },
+  "unitMix": [
+    {
+      "type": "72A",
+      "exclusive": 72.4726,
+      "supply": 96.5554,
+      "pyeong": 29.21,
+      "units": 48,
+      "ratio": 13.3,
+      "special": 33,
+      "general": 15,
+      "avgPrice": 56162,
+      "pyeongPrice": 1923,
+      "revenueEok": 269.6,
+      "balconyWon": 4647000,
+      "note": null
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.4746,
+      "supply": 111.4215,
+      "pyeong": 33.7,
+      "units": 133,
+      "ratio": 36.8,
+      "special": 84,
+      "general": 49,
+      "avgPrice": 63158,
+      "pyeongPrice": 1874,
+      "revenueEok": 840.0,
+      "balconyWon": 5392000,
+      "note": null
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.7614,
+      "supply": 112.3041,
+      "pyeong": 33.97,
+      "units": 33,
+      "ratio": 9.1,
+      "special": 20,
+      "general": 13,
+      "avgPrice": 64723,
+      "pyeongPrice": 1905,
+      "revenueEok": 213.6,
+      "balconyWon": 6339000,
+      "note": null
+    },
+    {
+      "type": "95A",
+      "exclusive": 95.2508,
+      "supply": 125.1022,
+      "pyeong": 37.84,
+      "units": 137,
+      "ratio": 38.0,
+      "special": 19,
+      "general": 118,
+      "avgPrice": 68438,
+      "pyeongPrice": 1808,
+      "revenueEok": 937.6,
+      "balconyWon": 6727000,
+      "note": null
+    },
+    {
+      "type": "95B",
+      "exclusive": 95.3102,
+      "supply": 125.3455,
+      "pyeong": 37.92,
+      "units": 10,
+      "ratio": 2.8,
+      "special": 0,
+      "general": 10,
+      "avgPrice": 67026,
+      "pyeongPrice": 1768,
+      "revenueEok": 67.0,
+      "balconyWon": 4642000,
+      "note": null
+    }
+  ],
+  "pricing": {
+    "avgPyeongPrice": 1852,
+    "totalRevenueEok": 2327.8,
+    "method": "층별 공급금액 × 세대수 합계 ÷ 총 공급평수 (일반분양 361세대, 면적가중)",
+    "kookmin84Ratio": 59.3,
+    "note": "임대주택건설형 공모 사업 — 총 512세대 중 151세대(72A 34·84A 94·84B 23)는 LH 공공임대로 매출 산정에서 제외. 95A·95B는 전용 85㎡ 초과로 건축비 부가세 포함. 평당가는 소형일수록 높은 정상 구조(72A 1,923만 → 95B 1,768만). 분양가상한제 원가공시 총액 3,243.7억은 임대분 포함 상한 산정 기준금액.",
+    "verdict": "남양주 진접2 공공주택지구 S1BL, 분양가상한제 공공택지 서한이다음 일반분양 361세대(전체 512세대 중 LH 임대 151세대 제외). 면적가중 평균 평당가 1,852만(GDV 2,328억), 84A 기준층 6.24억. 국민평형(85㎡ 이하) 59.3%, 95㎡ 중대형이 40.7%(147세대)로 비중이 높으나 평당가는 소형일수록 높은 정상 구조. 등록 현장 최초의 계약금 A등급(10% 정률·계약시 일시납, 84A 기준층 약 6,244만)으로 진입장벽이 높아 허수계약 위험은 낮은 대신 초기 계약률 자체가 관건. 전매제한 3년·재당첨 10년·거주의무 3년으로 실수요 한정, 중도금 60% 이자후불제(무이자 혜택 0). 발코니 84A 539만(평당 약 16만)·풀옵션 7.3%로 분양가 외 부가매출은 작은 편 — 상한제로 분양가가 묶인 대신 옵션 끌어올리기 여지도 제한적. 서한이 시행·시공 겸 사업주체(신탁 없음)로 시공사 신용이 곧 사업 신용. HUG 분양보증 1,629.5억(GDV의 70%)."
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "72A": "4,647,000원",
+      "84A": "5,392,000원",
+      "84B": "6,339,000원",
+      "95A": "6,727,000원",
+      "95B": "4,642,000원"
+    },
+    "developerView": "전타입 유상이나 단가 낮음(84A 539만, 평당 약 16만 — 상한제 공공택지 특성). 계약금 20%·잔금 80% 입주지정일. 비확장 시 유상옵션 선택 불가(연쇄). 전세대 확장 가정 시 발코니 매출 약 21.2억."
+  },
+  "loan": {
+    "ratio": 60,
+    "type": "이자후불제",
+    "detail": "총 공급대금의 60% 범위 내 중도금 이자후불제 융자알선(6회). 입주지정 최초일 전일까지 이자는 사업주체 대납 후 입주 시 계약자 일시 상환.",
+    "benefitManwon84A": null,
+    "benefitBasis": "이자후불제(유이자) — 무이자 혜택 없음.",
+    "drawdownLimit": "계약금 납부 후 사업주체·시공사 지정 대출취급기관. 대출기관 미확정(추후 공지)",
+    "developerView": "시행·시공 겸 사업주체 서한이 입주 전 이자 대납 후 회수 — 금융비용 일시 부담."
+  },
+  "downPayment": {
+    "grade": "A",
+    "ratio": 10,
+    "structure": "계약금 10% 계약시 일시납(정액 분할 없음), 중도금 60%(6회), 잔금 30%.",
+    "initialCashManwon": 6244,
+    "initialCashRatio": 10.0,
+    "gradeNote": "계약금 10% 정률 일시납 → A등급 (등록 현장 최초). 84A 기준층 계약시 현금 약 6,244만으로 진입장벽 높음 — 전매제한 3년·거주의무 3년과 결합해 실수요 위주 계약, 허수계약 리스크 낮음."
+  },
+  "options": {
+    "essentialManwon": 528,
+    "essentialRatio": 0.8,
+    "fullManwon": 4532,
+    "fullRatio": 7.3,
+    "systemAircon84A": 286,
+    "estDeveloperOptionRevenueEok": 19,
+    "developerView": "시스템에어컨 미선택 시 냉매배관은 거실·안방 2개소만 → 나머지 침실 사실상 선택 강제. 발코니 비확장 시 옵션 선택 불가. 주방특화(StyleUp 1,573만 / 레이아웃변경 1,925만)가 옵션의 핵심이며 인덕션·고급후드가 주방특화 패키지 안에 묶여 개별 선택 불가. 상한제로 분양가가 묶인 현장이지만 옵션 비중(풀 7.3%)은 등록 현장 평균 수준. 옵션매출은 필수+준필수 전세대 선택 가정 하한 약 19억.",
+    "tiers": [
+      {
+        "tier": "사실상필수",
+        "desc": "천장형 시스템에어컨 선택1(거실+안방, LG). 미선택 시 냉매배관 거실·안방만",
+        "manwon84A": 286,
+        "ratio": 0.5
+      },
+      {
+        "tier": "필수+준필수",
+        "desc": "시스템에어컨 2개소 + 현관 3연동 중문 + 욕실 복합환풍기",
+        "manwon84A": 528,
+        "ratio": 0.8
+      },
+      {
+        "tier": "풀옵션",
+        "desc": "주방특화②(레이아웃변경·인덕션 포함) + 시스템에어컨 4개소(삼성 선택3) + 디자인월·조명·욕실·드레스룸 특화 + 책장 + 붙박이장 + 중문 + 환풍기",
+        "manwon84A": 4532,
+        "ratio": 7.3
+      }
+    ]
+  },
+  "schedule": {
+    "noticeDate": "2026-07-09",
+    "correctionDate": null,
+    "special": "2026-07-20",
+    "general1": "2026-07-21",
+    "general2": "2026-07-22",
+    "winnerAnnounce": "2026-07-29",
+    "docSubmit": "2026-07-30 ~ 2026-08-02",
+    "contract": "2026-08-10 ~ 2026-08-12",
+    "interim": {
+      "1회": "2026-11-30",
+      "2회": "2027-02-26",
+      "3회": "2027-06-30",
+      "4회": "2027-10-29",
+      "5회": "2028-01-31",
+      "6회": "2028-06-30"
+    }
+  },
+  "parties": {
+    "developer": "㈜서한 (시행·시공 겸 사업주체)",
+    "trust": null,
+    "constructor": "㈜서한 (서한이다음)",
+    "trustNote": null,
+    "note": "신탁 없이 서한이 시행·시공 겸 사업주체. 분양대금은 HUG 결제관리계좌(동부PF금융지사)로 관리. 임대주택건설형 공모 — 151세대는 LH 공공임대 공급 예정."
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사(HUG)",
+    "amountEok": 1629.4614,
+    "certNo": "제 03412026-101-0000200 호"
+  },
+  "certifications": {
+    "energy": null,
+    "greenBuilding": null,
+    "seismic": null
+  },
+  "specialSupply": {
+    "institution": 21,
+    "multiChild": 36,
+    "newlywed": 32,
+    "elderParent": 10,
+    "firstHome": 36,
+    "newborn": 21,
+    "total": 156
+  }
+}
