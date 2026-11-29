@@ -2,8 +2,23 @@ name: Process Incoming Site JSON
 
 on:
   push:
+    branches: [main]
     paths:
       - 'incoming/*.json'
+      - 'data/sites/*.json'
+      - 'data/index.json'
+      - 'scripts/process_incoming.py'
+      - '.github/workflows/process-incoming.yml'
+  workflow_dispatch:
+    inputs:
+      check_only:
+        description: '검증만 실행 (파일 변경·커밋 없음)'
+        type: boolean
+        default: false
+
+concurrency:
+  group: housing-notice-data
+  cancel-in-progress: false
 
 jobs:
   process:
@@ -21,14 +36,25 @@ jobs:
         with:
           python-version: '3.11'
 
-      - name: Process incoming JSON files
+      - name: Validate only
+        if: ${{ github.event_name == 'workflow_dispatch' && inputs.check_only }}
+        run: python scripts/process_incoming.py --check
+
+      - name: Process incoming + rebuild index.json + validate
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.check_only) }}
         run: python scripts/process_incoming.py
 
       - name: Commit and push
+        if: ${{ !(github.event_name == 'workflow_dispatch' && inputs.check_only) }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add data/
-          git add -A
-          git diff --staged --quiet || git commit -m "auto: $(date +'%Y-%m-%d') 신규 현장 추가"
-          git push https://x-access-token:${{ secrets.HOUSING_NOTICE_DEPLOY }}@github.com/juwonleekr-code/housing-notice.git
+          git add -A data/ incoming/
+          if git diff --staged --quiet; then
+            echo "변경 없음 — 커밋 생략"
+            exit 0
+          fi
+          COUNT=$(python -c "import json;print(len(json.load(open('data/index.json'))['sites']))")
+          git commit -m "auto: $(TZ=Asia/Seoul date +'%Y-%m-%d') index.json 재생성 (${COUNT}개 현장)"
+          git pull --rebase origin main
+          git push https://x-access-token:${{ secrets.HOUSING_NOTICE_DEPLOY }}@github.com/juwonleekr-code/housing-notice.git HEAD:main

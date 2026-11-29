@@ -1,5 +1,5 @@
 {
-  "updated": "2026-07-22",
+  "updated": "2026-11-29",
   "sites": [
     {
       "id": "kimhae-sinmun-central",
@@ -165,7 +165,7 @@
       "resaleRestriction": true,
       "totalRevenueEok": 3510,
       "balconyType": "유상",
-      "balconyPrice84": 5860000,
+      "balconyPrice84": 586,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
@@ -201,7 +201,7 @@
       "resaleRestriction": false,
       "totalRevenueEok": 2334,
       "balconyType": "유상",
-      "balconyPrice84": 21450000,
+      "balconyPrice84": 2145,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 5,
@@ -237,7 +237,7 @@
       "resaleRestriction": false,
       "totalRevenueEok": 3532,
       "balconyType": "유상",
-      "balconyPrice84": 14720000,
+      "balconyPrice84": 1472,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 5,
@@ -273,7 +273,7 @@
       "resaleRestriction": true,
       "totalRevenueEok": 1939,
       "balconyType": "유상",
-      "balconyPrice84": 7090000,
+      "balconyPrice84": 709,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
@@ -309,7 +309,7 @@
       "resaleRestriction": true,
       "totalRevenueEok": 15252,
       "balconyType": "유상",
-      "balconyPrice84": 18450000,
+      "balconyPrice84": 1845,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
@@ -345,7 +345,7 @@
       "resaleRestriction": false,
       "totalRevenueEok": 4582,
       "balconyType": "유상",
-      "balconyPrice84": 16500000,
+      "balconyPrice84": 1650,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
@@ -381,7 +381,7 @@
       "resaleRestriction": false,
       "totalRevenueEok": 15815,
       "balconyType": "유상",
-      "balconyPrice84": 28800000,
+      "balconyPrice84": 2880,
       "balconyByType": true,
       "balconyNote": "유상",
       "downPaymentRatio": 10,
@@ -592,6 +592,10 @@
       "regulated": false,
       "resaleRestriction": false,
       "totalRevenueEok": 8113.9,
+      "balconyType": "유상",
+      "balconyPrice84": 546,
+      "balconyByType": true,
+      "balconyNote": "타입별",
       "downPaymentRatio": 10,
       "downPaymentStructure": null,
       "noticeDate": "2026-06-12",
@@ -601,11 +605,7 @@
         "sigungu": "서구",
         "address": "인천광역시 서구 불로동 696번지 일원"
       },
-      "avgPyeongPrice": 1896,
-      "balconyType": "유상",
-      "balconyPrice84": 546,
-      "balconyByType": true,
-      "balconyNote": "타입별"
+      "avgPyeongPrice": 1896
     },
     {
       "id": "theshap-geomdan-lakepark-ab23bl",
@@ -626,6 +626,10 @@
       "regulated": false,
       "resaleRestriction": false,
       "totalRevenueEok": 7888.7,
+      "balconyType": "유상",
+      "balconyPrice84": 546,
+      "balconyByType": true,
+      "balconyNote": "타입별",
       "downPaymentRatio": 10,
       "downPaymentStructure": null,
       "noticeDate": "2026-06-12",
@@ -635,11 +639,7 @@
         "sigungu": "서구",
         "address": "인천광역시 서구 마전동 산175-7번지 일원"
       },
-      "avgPyeongPrice": 1911,
-      "balconyType": "유상",
-      "balconyPrice84": 546,
-      "balconyByType": true,
-      "balconyNote": "타입별"
+      "avgPyeongPrice": 1911
     },
     {
       "id": "sinjeju-dongmun-dieast-signature-1",
@@ -660,6 +660,10 @@
       "regulated": false,
       "resaleRestriction": false,
       "totalRevenueEok": 2114.28,
+      "balconyType": "유상",
+      "balconyPrice84": 7260,
+      "balconyByType": true,
+      "balconyNote": "타입별",
       "downPaymentRatio": 10,
       "downPaymentStructure": null,
       "noticeDate": "2026-06-23",
@@ -669,11 +673,7 @@
         "sigungu": "제주시",
         "address": "제주특별자치도 제주시 연동 274-12번지외 4필지"
       },
-      "avgPyeongPrice": 3357,
-      "balconyType": "유상",
-      "balconyPrice84": 7260,
-      "balconyByType": true,
-      "balconyNote": "타입별"
+      "avgPyeongPrice": 3357
     },
     {
       "id": "sinjeju-dongmun-dieast-signature-2",
@@ -694,6 +694,10 @@
       "regulated": false,
       "resaleRestriction": false,
       "totalRevenueEok": 2320.36,
+      "balconyType": "유상",
+      "balconyPrice84": 7249,
+      "balconyByType": true,
+      "balconyNote": "타입별",
       "downPaymentRatio": 10,
       "downPaymentStructure": null,
       "noticeDate": "2026-06-23",
@@ -703,18 +707,14 @@
         "sigungu": "제주시",
         "address": "제주특별자치도 제주시 연동 274-25번지외 5필지"
       },
-      "avgPyeongPrice": 3376,
-      "balconyType": "유상",
-      "balconyPrice84": 7249,
-      "balconyByType": true,
-      "balconyNote": "타입별"
+      "avgPyeongPrice": 3376
     },
     {
       "id": "hillstate-siheung-the-class",
       "name": "힐스테이트 시흥더클래스",
       "sido": "경기도",
       "sigungu": "시흥시",
-      "district": null,
+      "district": "대야동",
       "units": 430,
       "moveIn": "2029-03",
       "avgPyeong": 2630,
@@ -741,14 +741,15 @@
         "sigungu": "시흥시",
         "dong": "대야동",
         "address": "경기도 시흥시 대야동 140-5번지 일원"
-      }
+      },
+      "avgPyeongPrice": 2630
     },
     {
       "id": "hillstate-guwol-artpark",
       "name": "힐스테이트 구월아트파크",
       "sido": "인천광역시",
       "sigungu": "남동구",
-      "district": null,
+      "district": "구월동",
       "units": 496,
       "moveIn": "2030-10",
       "avgPyeong": 2379,
@@ -775,14 +776,15 @@
         "sigungu": "남동구",
         "dong": "구월동",
         "address": "인천광역시 남동구 구월동 1455번지"
-      }
+      },
+      "avgPyeongPrice": 2379
     },
     {
       "id": "osan-heritage-xi-1",
       "name": "오산헤리티지자이 1단지",
       "sido": "경기도",
       "sigungu": "오산시",
-      "district": null,
+      "district": "양산동",
       "units": 1069,
       "moveIn": "2029-09",
       "avgPyeong": 2331,
@@ -809,7 +811,44 @@
         "sigungu": "오산시",
         "dong": "양산동",
         "address": "경기도 오산시 양산동 223번지 일원"
-      }
+      },
+      "avgPyeongPrice": 2331
+    },
+    {
+      "id": "dongjak-central-dongmoon-the-east",
+      "name": "동작 센트럴 동문 디 이스트",
+      "sido": "서울특별시",
+      "sigungu": "동작구",
+      "district": null,
+      "units": 301,
+      "moveIn": "2030-02",
+      "avgPyeong": 6466,
+      "kookmin84Ratio": 100,
+      "loanType": "이자후불제",
+      "loanRatio": 40,
+      "downPaymentGrade": "C",
+      "developer": "장승배기역지역주택조합",
+      "trust": null,
+      "constructor": "동문건설(주)",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 1088.6,
+      "balconyType": "무상",
+      "balconyPrice84": null,
+      "balconyByType": false,
+      "balconyNote": "전타입 무상",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약금 10%, 최초 46·51·53 타입 3000만원, 기타 5000만원, 잔여 계약금 30일 이내. 중도금 60%, 잔금 30%.",
+      "noticeDate": "2026-07-02",
+      "brand": null,
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "동작구",
+        "address": "서울특별시 동작구 상도동 363-10번지 일원",
+        "district": null,
+        "showroom": "서울특별시 동작구 상도동 356번지 3층"
+      },
+      "avgPyeongPrice": 6466
     }
   ]
 }

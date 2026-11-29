@@ -465,7 +465,7 @@ function renderAll(){
 }
 
 /* ── Init ── */
-fetch('data/index.json').then(r=>r.json()).then(d=>{
+fetch('data/index.json?v='+Date.now(),{cache:'no-store'}).then(r=>r.json()).then(d=>{
   ALL=d.sites||[];
   document.getElementById('hdMeta').textContent=`최종 갱신 ${d.updated||'—'} · ${ALL.length}개 현장`;
   renderAll();
