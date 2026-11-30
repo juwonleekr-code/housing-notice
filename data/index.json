@@ -2035,6 +2035,43 @@
       "avgPyeongPrice": 2170.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "gumi-parkone-desian",
+      "name": "구미 파크원 데시앙",
+      "sido": "경상북도",
+      "sigungu": "구미시",
+      "district": "도량동",
+      "units": 1355,
+      "moveIn": "2030-02",
+      "avgPyeong": 1490.0,
+      "kookmin84Ratio": 48.3,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "지엠파크 주식회사·주식회사 태영건설",
+      "trust": null,
+      "constructor": "주식회사 태영건설",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 7780.72,
+      "balconyType": "유상",
+      "balconyPrice84": 1350,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약금 10%·잔금 90%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 1,000만원, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-11-18",
+      "brand": "데시앙",
+      "location": {
+        "sido": "경상북도",
+        "sigungu": "구미시",
+        "district": "도량동",
+        "address": "경상북도 구미시 도량동 산40-4번지 일원"
+      },
+      "avgPyeongPrice": 1490.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
