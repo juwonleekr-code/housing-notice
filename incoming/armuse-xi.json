@@ -1,0 +1,2601 @@
+{
+  "id": "armuse-xi",
+  "name": "아르뮤제자이",
+  "brand": "자이",
+  "approvalNo": "안산시청 주택과-38524호(2026.11.11.)",
+  "noticeDate": "2026-11-12",
+  "location": {
+    "sido": "경기도",
+    "sigungu": "안산시",
+    "district": "상록구 성포동",
+    "address": "경기도 안산시 상록구 성포동 586번지 일원"
+  },
+  "building": {
+    "totalUnits": 984,
+    "scale": "지하 6층·지상 49층, 6개동 중 공급 대상 4개동",
+    "buildings": 4,
+    "specialUnits": 271,
+    "generalUnits": 713,
+    "moveIn": "2031-03"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.8861,
+      "supply": 119.2032,
+      "units": 180,
+      "special": 98,
+      "general": 82,
+      "avgPrice": 108823.333333,
+      "pyeongPrice": 3018.0,
+      "revenueEok": 1958.82
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.958,
+      "supply": 120.6563,
+      "units": 88,
+      "special": 45,
+      "general": 43,
+      "avgPrice": 108497.727273,
+      "pyeongPrice": 2973.0,
+      "revenueEok": 954.78
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.87,
+      "supply": 120.9921,
+      "units": 90,
+      "special": 48,
+      "general": 42,
+      "avgPrice": 108253.333333,
+      "pyeongPrice": 2958.0,
+      "revenueEok": 974.28
+    },
+    {
+      "type": "99A",
+      "exclusive": 99.9001,
+      "supply": 140.8321,
+      "units": 180,
+      "special": 23,
+      "general": 157,
+      "avgPrice": 125202.222222,
+      "pyeongPrice": 2939.0,
+      "revenueEok": 2253.64
+    },
+    {
+      "type": "99B",
+      "exclusive": 99.9015,
+      "supply": 140.3974,
+      "units": 272,
+      "special": 35,
+      "general": 237,
+      "avgPrice": 122208.088235,
+      "pyeongPrice": 2878.0,
+      "revenueEok": 3324.06
+    },
+    {
+      "type": "104",
+      "exclusive": 104.8286,
+      "supply": 147.4366,
+      "units": 174,
+      "special": 22,
+      "general": 152,
+      "avgPrice": 139000.0,
+      "pyeongPrice": 3117.0,
+      "revenueEok": 2418.6
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 11884.18,
+    "avgPyeongPrice": 2973.0,
+    "kookmin84Ratio": 36.4,
+    "note": "공고 공급 984세대 기준. 전용 85㎡ 초과 주택형 부가세 포함, 별도 유상옵션 제외."
+  },
+  "loan": {
+    "type": "이자후불제",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-07-14",
+      "2028-04-10",
+      "2029-01-05",
+      "2029-10-15",
+      "2030-04-12",
+      "2030-10-10"
+    ],
+    "detail": "사업주체 지정 금융기관에서 공급대금의 60% 범위 내 이자후불제 대출 알선 예정. 입주 시 지정 기일까지 대출 상환 및 대납이자를 일시 납부."
+  },
+  "downPayment": {
+    "ratio": 5,
+    "structure": "계약 시 공급가의 5% 일시납",
+    "initialCashManwon": null,
+    "steps": [
+      {
+        "label": "계약 시",
+        "ratio": 5,
+        "amountWon": null,
+        "due": "계약 시"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 35
+  },
+  "balcony": {
+    "all": "무상",
+    "byType": {
+      "84A": "0원",
+      "84B": "0원",
+      "84C": "0원",
+      "99A": "0원",
+      "99B": "0원",
+      "104": "0원"
+    },
+    "note": "사업주체 무상 제공. 비확장 요청 및 미확장에 따른 비용 반환 불가."
+  },
+  "options": [
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1848.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 Style Up 및 거실 와이드형 선택 시. 정정 공고 기준 거실 우물천장은 건축화조명·포인트 실크벽지 적용.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1771.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 Style Up 선택·거실 와이드형 미선택 시. 정정 공고 기준 거실 우물천장은 건축화조명·포인트 실크벽지 적용.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 2002.0,
+      "applicableTypes": [
+        "84B",
+        "84C"
+      ],
+      "note": "84B, 84C · 주방 Style Up 선택·거실 와이드형 미선택 시. 정정 공고 기준 거실 우물천장은 건축화조명·포인트 실크벽지 적용.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 2409.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 주방 Style Up 선택·거실 와이드형 미선택 시. 정정 공고 기준 거실 우물천장은 건축화조명·포인트 실크벽지 적용.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 2101.0,
+      "applicableTypes": [
+        "99B"
+      ],
+      "note": "99B · 주방 Style Up 선택·거실 와이드형 미선택 시. 정정 공고 기준 거실 우물천장은 건축화조명·포인트 실크벽지 적용.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1232.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 Style Up 미선택·거실 와이드형 선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1155.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 Style Up·거실 와이드형 모두 미선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1023.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 주방 Style Up·거실 와이드형 모두 미선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1012.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 주방 Style Up·거실 와이드형 모두 미선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1298.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 주방 Style Up·거실 와이드형 모두 미선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "인테리어 Style Up",
+      "price": 1100.0,
+      "applicableTypes": [
+        "99B"
+      ],
+      "note": "99B · 주방 Style Up·거실 와이드형 모두 미선택 시.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "인테리어 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "주방 Style Up",
+      "price": 671.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 단독 계약 시. 주방 특화가구·우물천장 및 간접조명·독립형 후드·특화 수전·세라믹 상판·포셀린 벽타일.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "주방 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "주방 Style Up",
+      "price": 935.0,
+      "applicableTypes": [
+        "84B",
+        "84C",
+        "99B"
+      ],
+      "note": "84B, 84C, 99B · 단독 계약 시. 주방 특화가구·우물천장 및 간접조명·독립형 후드·특화 수전·세라믹 상판·포셀린 벽타일.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "주방 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스타일업",
+      "name": "주방 Style Up",
+      "price": 1111.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 단독 계약 시. 주방 특화가구·우물천장 및 간접조명·독립형 후드·특화 수전·세라믹 상판·포셀린 벽타일.",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "주방 Style Up 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "평면 레이아웃",
+      "name": "침실 4 특화",
+      "price": 88.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 11월 20일 정정 공고 기준",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "침실 4 특화 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "평면 레이아웃",
+      "name": "베타룸 특화",
+      "price": 88.0,
+      "applicableTypes": [
+        "99B"
+      ],
+      "note": "99B · 11월 20일 정정 공고 기준",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "베타룸 특화 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "평면 레이아웃",
+      "name": "베타룸 특화",
+      "price": 451.0,
+      "applicableTypes": [
+        "104"
+      ],
+      "note": "104 · 11월 20일 정정 공고 기준",
+      "source": {
+        "pages": [
+          43
+        ],
+        "note": "베타룸 특화 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 210.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B · 104 기본 제공",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "현관 중문 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 붙박이장",
+      "price": 133.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B",
+        "104"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B, 104",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "침실 붙박이장 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 특화",
+      "price": 253.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 104 기본 제공",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "욕실 특화 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "욕실 특화",
+      "price": 220.0,
+      "applicableTypes": [
+        "99A",
+        "99B"
+      ],
+      "note": "99A, 99B · 104 기본 제공",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "욕실 특화 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "특화 수납장",
+      "price": 93.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B · 주방 Style Up 선택 시 별도 선택 가능. 가전 소물장·로봇청소기장. 104 기본 제공.",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "특화 수납장 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "인덕션",
+      "price": 123.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B",
+        "104"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B, 104",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "인덕션 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "LG 복합환풍기",
+      "price": 180.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B · LG 바스에어시스템. 104 기본 제공.",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "LG 복합환풍기 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 2대",
+      "price": 275.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 3대",
+      "price": 410.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 5대",
+      "price": 680.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 6대",
+      "price": 815.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1,2,3+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 2대",
+      "price": 275.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 3대",
+      "price": 410.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 5대",
+      "price": 680.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 6대",
+      "price": 815.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1,2,3,4",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 2대",
+      "price": 275.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 3대",
+      "price": 410.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 5대",
+      "price": 680.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 6대",
+      "price": 815.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 7대",
+      "price": 950.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3+베타룸+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기 7대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 2대",
+      "price": 385.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 3대",
+      "price": 520.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 5대",
+      "price": 790.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 6대",
+      "price": 925.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 기본형 · 거실+주방+침실1,2,3+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 2대",
+      "price": 385.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 3대",
+      "price": 520.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 5대",
+      "price": 790.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 6대",
+      "price": 925.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 기본형 · 거실+주방+침실1,2,3,4",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 2대",
+      "price": 385.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 3대",
+      "price": 520.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 5대",
+      "price": 790.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 6대",
+      "price": 925.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 7대",
+      "price": 1060.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 기본형 · 거실+주방+침실1,2,3+베타룸+알파룸",
+      "source": {
+        "pages": [
+          44
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 7대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 2대",
+      "price": 275.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 3대",
+      "price": 410.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 5대",
+      "price": 680.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 2대",
+      "price": 275.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 3대",
+      "price": 410.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 5대",
+      "price": 680.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기 6대",
+      "price": 815.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 2대",
+      "price": 385.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 3대",
+      "price": 520.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 5대",
+      "price": 790.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실확장형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 2대",
+      "price": 385.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 2대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 3대",
+      "price": 520.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 3대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 5대",
+      "price": 790.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 5대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "시스템공기청정기·프리미엄 전열교환기 6대",
+      "price": 925.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실확장형 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          45
+        ],
+        "note": "시스템공기청정기·프리미엄 전열교환기 6대 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 1",
+      "price": 654.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 1 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 2",
+      "price": 1024.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 2 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 3",
+      "price": 1182.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실+주방+침실1,2,3+알파룸",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 3 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 1",
+      "price": 715.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 1 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 2",
+      "price": 1061.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 2 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 3",
+      "price": 1219.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · 거실+주방+침실1,2,3,4",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 3 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 1",
+      "price": 712.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 1 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 2",
+      "price": 1029.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 2 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 3",
+      "price": 1217.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 3 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 기본형 선택 4",
+      "price": 1375.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1,2,3+베타룸+알파룸",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 기본형 선택 4 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 거실확장형 선택 1",
+      "price": 712.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 거실확장형 선택 1 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 거실확장형 선택 2",
+      "price": 1029.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 거실확장형 선택 2 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 거실확장형 선택 1",
+      "price": 714.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 거실확장형 선택 1 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 거실확장형 선택 2",
+      "price": 1060.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1,2,3",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 거실확장형 선택 2 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "LG전자 거실확장형 선택 3",
+      "price": 1218.0,
+      "applicableTypes": [
+        "99B",
+        "104"
+      ],
+      "note": "99B, 104 · 거실+주방+침실1,2,3+베타룸",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG전자 거실확장형 선택 3 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 오브제컬렉션 Fit&Max",
+      "price": 669.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B",
+        "104"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B, 104 · M62BAAA332·Z334AAA151 · 주방가전 표에 타입 구분 없음",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG 오브제컬렉션 Fit&Max 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 광파오븐",
+      "price": 54.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B",
+        "104"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B, 104 · MZ385EBTAD · 주방가전 표에 타입 구분 없음",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG 광파오븐 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 식기세척기",
+      "price": 146.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C",
+        "99A",
+        "99B",
+        "104"
+      ],
+      "note": "84A, 84B, 84C, 99A, 99B, 104 · DIE6PT · 주방가전 표에 타입 구분 없음",
+      "source": {
+        "pages": [
+          46
+        ],
+        "note": "LG 식기세척기 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 344.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 280.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 282.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 376.0,
+      "applicableTypes": [
+        "99A"
+      ],
+      "note": "99A · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 318.0,
+      "applicableTypes": [
+        "99B"
+      ],
+      "note": "99B · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 318.0,
+      "applicableTypes": [
+        "104"
+      ],
+      "note": "104 · Ceramic 50",
+      "source": {
+        "pages": [
+          47
+        ],
+        "note": "후퍼옵틱 열차단필름 공급금액, 부가세 포함"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "화이트코리아(주)",
+    "constructor": "지에스건설(주)",
+    "trust": "우리자산신탁(주)"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01282026-101-0010000",
+    "amountEok": 7724.717
+  },
+  "schedule": {
+    "special": "2026-11-23",
+    "general1": "2026-11-24",
+    "general2": "2026-11-25",
+    "winnerAnnounce": "2026-12-01",
+    "docSubmit": "2026-12-05 ~ 2026-12-08",
+    "contract": "2026-12-13 ~ 2026-12-15"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": true,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "a7a3840a174ab58483c89227b692eea450ed6af062ac724ea7f1f1a90c01bcdc",
+    "pageCount": 61,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61
+    ],
+    "floorPrices": [
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 1034000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 1043000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "5층",
+        "units": 4,
+        "priceWon": 1048000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "6-10층",
+        "units": 20,
+        "priceWon": 1061000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "11-19층",
+        "units": 36,
+        "priceWon": 1077000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "21-29층",
+        "units": 36,
+        "priceWon": 1094000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "30-39층",
+        "units": 40,
+        "priceWon": 1099000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 6호·103동 5호·104동 1호",
+        "floor": "40-49층",
+        "units": 40,
+        "priceWon": 1105000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호·102동 6호·103동 5호·104동 1호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 1040000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "6-10층",
+        "units": 5,
+        "priceWon": 1052000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "11-19층",
+        "units": 9,
+        "priceWon": 1069000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "21-29층",
+        "units": 9,
+        "priceWon": 1085000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "30-39층",
+        "units": 10,
+        "priceWon": 1090000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "101동 2호",
+        "floor": "40-49층",
+        "units": 10,
+        "priceWon": 1096000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 101동 2호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 1048000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "6-10층",
+        "units": 5,
+        "priceWon": 1061000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "11-19층",
+        "units": 9,
+        "priceWon": 1077000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "21-29층",
+        "units": 9,
+        "priceWon": 1094000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "30-39층",
+        "units": 10,
+        "priceWon": 1099000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "102동 5호",
+        "floor": "40-49층",
+        "units": 10,
+        "priceWon": 1105000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84B 102동 5호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 1037000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "5층",
+        "units": 2,
+        "priceWon": 1042000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "6-10층",
+        "units": 10,
+        "priceWon": 1055000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "11-19층",
+        "units": 18,
+        "priceWon": 1072000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "21-29층",
+        "units": 18,
+        "priceWon": 1088000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "30-39층",
+        "units": 20,
+        "priceWon": 1093000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "103동 4호·104동 2호",
+        "floor": "40-49층",
+        "units": 20,
+        "priceWon": 1099000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84C 103동 4호·104동 2호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 1191000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 1197000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "5층",
+        "units": 2,
+        "priceWon": 1204000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "6-10층",
+        "units": 10,
+        "priceWon": 1218000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "11-19층",
+        "units": 18,
+        "priceWon": 1238000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "21-29층",
+        "units": 18,
+        "priceWon": 1259000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "99A 101동 6호·104동 5호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "30-39층",
+        "units": 20,
+        "priceWon": 1266000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 101동 6호·104동 5호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "101동 6호·104동 5호",
+        "floor": "40-49층",
+        "units": 20,
+        "priceWon": 1272000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 101동 6호·104동 5호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 1191000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 1197000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "5층",
+        "units": 2,
+        "priceWon": 1204000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "6-10층",
+        "units": 10,
+        "priceWon": 1218000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "11-19층",
+        "units": 18,
+        "priceWon": 1238000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "21-29층",
+        "units": 18,
+        "priceWon": 1259000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "30-39층",
+        "units": 20,
+        "priceWon": 1266000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "99A",
+        "group": "102동 1호·103동 1호",
+        "floor": "40-49층",
+        "units": 20,
+        "priceWon": 1272000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99A 102동 1호·103동 1호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 1162000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 1169000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "5층",
+        "units": 3,
+        "priceWon": 1175000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "6-10층",
+        "units": 15,
+        "priceWon": 1190000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "11-19층",
+        "units": 27,
+        "priceWon": 1209000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "21-29층",
+        "units": 27,
+        "priceWon": 1229000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "30-39층",
+        "units": 30,
+        "priceWon": 1236000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "101동 5호·104동 3,4호",
+        "floor": "40-49층",
+        "units": 30,
+        "priceWon": 1242000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 101동 5호·104동 3,4호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 1162000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 1169000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "5층",
+        "units": 3,
+        "priceWon": 1175000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "6-10층",
+        "units": 15,
+        "priceWon": 1190000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "11-19층",
+        "units": 27,
+        "priceWon": 1209000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "21-29층",
+        "units": 27,
+        "priceWon": 1229000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "30-39층",
+        "units": 30,
+        "priceWon": 1236000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "99B",
+        "group": "102동 2호·103동 2,3호",
+        "floor": "40-49층",
+        "units": 30,
+        "priceWon": 1242000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "99B 102동 2호·103동 2,3호 40-49층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "5층",
+        "units": 4,
+        "priceWon": 1342000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "6-10층",
+        "units": 20,
+        "priceWon": 1356400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 6-10층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "11-19층",
+        "units": 36,
+        "priceWon": 1375400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 11-19층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "21-29층",
+        "units": 36,
+        "priceWon": 1395400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 21-29층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "30-39층",
+        "units": 40,
+        "priceWon": 1402400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 30-39층 공급금액 표"
+        }
+      },
+      {
+        "type": "104",
+        "group": "101동 3,4호·102동 3,4호",
+        "floor": "40-49층",
+        "units": 38,
+        "priceWon": 1408400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "104 101동 3,4호·102동 3,4호 40-49층 공급금액 표"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          2,
+          7
+        ],
+        "note": "주택관리번호 2026000576. 최초 공고 2026-11-12, 승인 2026-11-11, 정정 2026-11-20."
+      },
+      "location": {
+        "pages": [
+          7
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          7
+        ],
+        "note": "6개동 중 공급 대상 4개동 984세대, 특별 271세대, 일반 713세대, 2031년 3월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          7
+        ],
+        "note": "타입별 공급·전용면적과 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          8,
+          9
+        ],
+        "note": "동·호·층별 공급가 및 대지비·건축비·부가세·납부액 대조"
+      },
+      "loan": {
+        "pages": [
+          8,
+          41,
+          42
+        ],
+        "note": "중도금 60%, 알선 대출 이자후불제"
+      },
+      "downPayment": {
+        "pages": [
+          8
+        ],
+        "note": "계약 시 5% 일시납"
+      },
+      "remainder": {
+        "pages": [
+          8
+        ],
+        "note": "입주지정일 35%"
+      },
+      "balcony": {
+        "pages": [
+          43
+        ],
+        "note": "전 세대 무상 확장 및 미확장 요청 불가"
+      },
+      "options": {
+        "pages": [
+          1,
+          43,
+          44,
+          45,
+          46,
+          47
+        ],
+        "note": "11월 20일 정정된 인테리어·주방 Style Up 시공 내역 및 99B 베타룸 특화 880,000원 추가 반영. 공급금액 부가세 포함. 유상옵션 상세 납부일정은 계약 시 또는 추후 안내. 포인트 컬러는 주방 및 인테리어 Style Up 동시 선택 시에만 적용."
+      },
+      "parties": {
+        "pages": [
+          53
+        ],
+        "note": "시행수탁자·시행위탁자·시공사 상호"
+      },
+      "guarantee": {
+        "pages": [
+          51
+        ],
+        "note": "주택도시보증공사 772,471,700,000원"
+      },
+      "restrictions": {
+        "pages": [
+          2
+        ],
+        "note": "비규제, 민간택지, 전매 6개월, 상한제 미적용, 거주의무·재당첨 제한 없음"
+      },
+      "schedule": {
+        "pages": [
+          2
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
