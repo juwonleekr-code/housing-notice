@@ -1998,6 +1998,43 @@
       "registrationVersion": 1,
       "remainderRatio": 30,
       "financedRatio": 40
+    },
+    {
+      "id": "hobansummit-choryang",
+      "name": "호반써밋 초량",
+      "sido": "부산광역시",
+      "sigungu": "동구",
+      "district": "초량3동",
+      "units": 432,
+      "moveIn": "2029-08",
+      "avgPyeong": 2170.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "초량3구역 주택재개발정비사업조합",
+      "trust": null,
+      "constructor": "㈜호반건설",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 1491.875,
+      "balconyType": "유상",
+      "balconyPrice84": 2400,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함. 계약 시 10%·2027-12-15 20%·입주지정일 70%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-11-13",
+      "brand": "호반써밋",
+      "location": {
+        "sido": "부산광역시",
+        "sigungu": "동구",
+        "district": "초량3동",
+        "address": "부산광역시 동구 초량3동 659번지 일원"
+      },
+      "avgPyeongPrice": 2170.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
