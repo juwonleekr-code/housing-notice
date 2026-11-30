@@ -2072,6 +2072,43 @@
       "avgPyeongPrice": 1490.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "doosan-weve-treseum-iksan",
+      "name": "두산위브 트레지움 익산",
+      "sido": "전북특별자치도",
+      "sigungu": "익산시",
+      "district": "동산동",
+      "units": 591,
+      "moveIn": "2030-02",
+      "avgPyeong": 1360.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "세경1차아파트 재건축정비사업조합",
+      "trust": null,
+      "constructor": "두산건설 주식회사",
+      "regulated": false,
+      "resaleRestriction": false,
+      "totalRevenueEok": 1036.3416,
+      "balconyType": "유상",
+      "balconyPrice84": 1800,
+      "balconyByType": true,
+      "balconyNote": "부가세 포함, 계약 시 10%·입주지정일 90%.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+      "noticeDate": "2026-11-18",
+      "brand": "두산위브",
+      "location": {
+        "sido": "전북특별자치도",
+        "sigungu": "익산시",
+        "district": "동산동",
+        "address": "전북특별자치도 익산시 동산동 1057번지 일원"
+      },
+      "avgPyeongPrice": 1360.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
