@@ -1848,6 +1848,44 @@
       "avgPyeongPrice": 2973.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "gyeonghuigung-epit",
+      "name": "경희궁 에피트",
+      "sido": "서울특별시",
+      "sigungu": "종로구",
+      "district": "교남동",
+      "units": 228,
+      "moveIn": "2030-08",
+      "avgPyeong": 7450.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "지엘돈의문디앤씨 주식회사",
+      "trust": "한국투자부동산신탁 주식회사",
+      "constructor": "에이치엘디앤아이한라 주식회사",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3064.1285,
+      "balconyType": "유상",
+      "balconyPrice84": 3500,
+      "balconyByType": true,
+      "balconyNote": "별도 계약. 계약 시 10%·2028-07-10에 10%·입주지정일 80%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 5,000만원 정액, 계약 후 15일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-11-13",
+      "brand": "에피트",
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "종로구",
+        "district": "교남동",
+        "address": "서울특별시 종로구 교남동 28번지 일원"
+      },
+      "avgPyeongPrice": 7450.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
