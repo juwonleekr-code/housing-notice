@@ -1923,6 +1923,43 @@
       "avgPyeongPrice": 1495.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "hwajeong-1-arelle",
+      "name": "화정1지구 아르엘",
+      "sido": "울산광역시",
+      "sigungu": "동구",
+      "district": "화정동",
+      "units": 802,
+      "moveIn": "2029-11",
+      "avgPyeong": 1583.0,
+      "kookmin84Ratio": 81.0,
+      "loanType": "무이자",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "화정1지구이다음피에프브이 주식회사 / ㈜서한",
+      "trust": null,
+      "constructor": "㈜서한",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 4437.194,
+      "balconyType": "무상",
+      "balconyPrice84": 0,
+      "balconyByType": true,
+      "balconyNote": "발코니 확장 기본 무상 제공.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 1,000만원, 계약 후 30일 이내 공급가 5%에서 1,000만원을 뺀 금액, 계약 후 180일 이내 공급가 5%",
+      "noticeDate": "2026-11-13",
+      "brand": "아르엘",
+      "location": {
+        "sido": "울산광역시",
+        "sigungu": "동구",
+        "district": "화정동",
+        "address": "울산광역시 동구 화정동 12-6번지 일원"
+      },
+      "avgPyeongPrice": 1583.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30
     }
   ]
 }
