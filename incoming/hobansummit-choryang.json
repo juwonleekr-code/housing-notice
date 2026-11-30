@@ -1,0 +1,1630 @@
+{
+  "id": "hobansummit-choryang",
+  "name": "호반써밋 초량",
+  "brand": "호반써밋",
+  "approvalNo": "부산광역시 동구 건축과-56987호(2026.11.12.)",
+  "noticeDate": "2026-11-13",
+  "location": {
+    "sido": "부산광역시",
+    "sigungu": "동구",
+    "district": "초량3동",
+    "address": "부산광역시 동구 초량3동 659번지 일원"
+  },
+  "building": {
+    "totalUnits": 432,
+    "scale": "지하 3층·지상 24층, 5개동",
+    "buildings": 5,
+    "specialUnits": 137,
+    "generalUnits": 99,
+    "moveIn": "2029-08"
+  },
+  "unitMix": [
+    {
+      "type": "59A",
+      "exclusive": 59.9445,
+      "supply": 82.4368,
+      "units": 59,
+      "special": 35,
+      "general": 24,
+      "avgPrice": 55144.915254,
+      "pyeongPrice": 2211.0,
+      "revenueEok": 325.355
+    },
+    {
+      "type": "59B",
+      "exclusive": 59.9942,
+      "supply": 82.2479,
+      "units": 42,
+      "special": 24,
+      "general": 18,
+      "avgPrice": 53774.285714,
+      "pyeongPrice": 2161.0,
+      "revenueEok": 225.852
+    },
+    {
+      "type": "70A",
+      "exclusive": 70.9993,
+      "supply": 96.6802,
+      "units": 35,
+      "special": 18,
+      "general": 17,
+      "avgPrice": 61557.142857,
+      "pyeongPrice": 2105.0,
+      "revenueEok": 215.45
+    },
+    {
+      "type": "84A",
+      "exclusive": 84.9763,
+      "supply": 110.2579,
+      "units": 100,
+      "special": 60,
+      "general": 40,
+      "avgPrice": 72521.8,
+      "pyeongPrice": 2174.0,
+      "revenueEok": 725.218
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 1491.875,
+    "avgPyeongPrice": 2170.0,
+    "kookmin84Ratio": 100.0,
+    "note": "조합원·임대·보류지를 제외한 공고 공급 236세대의 공급금액 기준. 별도 발코니 확장비·유상옵션 제외."
+  },
+  "loan": {
+    "type": "무이자",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-07-14",
+      "2027-11-15",
+      "2028-04-14",
+      "2028-08-14",
+      "2028-12-14",
+      "2029-04-16"
+    ],
+    "detail": "알선 금융기관에서 공급대금의 60% 범위 내 무이자 대출 예정. 적격 대출의 이자는 입주기간 개시일 전일까지 사업주체가 부담하며, 이후 이자는 계약자가 직접 납부."
+  },
+  "downPayment": {
+    "ratio": 5,
+    "structure": "계약 시 500만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+    "initialCashManwon": 500,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 5000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 5% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약 후 30일 이내"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 35
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "59A": "17000000원",
+      "59B": "17000000원",
+      "70A": "20000000원",
+      "84A": "24000000원"
+    },
+    "note": "부가세 포함. 계약 시 10%·2027-12-15 20%·입주지정일 70%."
+  },
+  "options": [
+    {
+      "category": "환기",
+      "name": "LG 천장형 공기청정기 1안",
+      "price": 240.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A",
+        "84A"
+      ],
+      "note": "59A, 59B, 70A, 84A · 거실·침실 1",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "LG 천장형 공기청정기 1안 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "LG 천장형 공기청정기 2안",
+      "price": 350.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A",
+        "84A"
+      ],
+      "note": "59A, 59B, 70A, 84A · 거실·침실 1·2",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "LG 천장형 공기청정기 2안 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "LG 천장형 공기청정기 3안",
+      "price": 350.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A",
+        "84A"
+      ],
+      "note": "59A, 59B, 70A, 84A · 거실·침실 1·3",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "LG 천장형 공기청정기 3안 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "LG 천장형 공기청정기 4안",
+      "price": 460.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A",
+        "84A"
+      ],
+      "note": "59A, 59B, 70A, 84A · 거실·침실 1·2·3",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "LG 천장형 공기청정기 4안 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "LG 천장형 공기청정기 5안",
+      "price": 580.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·침실 1·2·3·다목적실. 주방 평면 특화 선택 시 불가.",
+      "source": {
+        "pages": [
+          51
+        ],
+        "note": "LG 천장형 공기청정기 5안 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 253.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 수동 3연동 슬라이딩 도어 및 일상화 수납공간 하부조명",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "현관 중문 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 253.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 수동 3연동 슬라이딩 도어 및 일상화 수납공간 하부조명",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "현관 중문 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 215.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 수동 3연동 슬라이딩 도어 및 일상화 수납공간 하부조명",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "현관 중문 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 215.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 수동 3연동 슬라이딩 도어 및 일상화 수납공간 하부조명",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "현관 중문 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 세라믹 타일",
+      "price": 299.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "거실 아트월 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 세라믹 타일",
+      "price": 271.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "거실 아트월 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 세라믹 타일",
+      "price": 387.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "거실 아트월 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 세라믹 타일",
+      "price": 338.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "거실 아트월 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 벽 세라믹 타일",
+      "price": 416.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 거실 아트월 세라믹 타일 선택 시 가능",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "복도 벽 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "복도 벽 세라믹 타일",
+      "price": 434.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 거실 아트월 세라믹 타일 선택 시 가능",
+      "source": {
+        "pages": [
+          52
+        ],
+        "note": "복도 벽 세라믹 타일 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 323.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 광폭 강마루·시트 패널",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 172.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 복도 벽 세라믹 타일 선택·침실 2 특화 선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 213.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 복도 벽 세라믹 타일 선택·침실 2 특화 미선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 270.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 복도 벽 세라믹 타일 미선택·침실 2 특화 선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 312.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 복도 벽 세라믹 타일 미선택·침실 2 특화 미선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 228.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 복도 벽 세라믹 타일 선택·침실 2 특화 선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 274.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 복도 벽 세라믹 타일 선택·침실 2 특화 미선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 331.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 복도 벽 세라믹 타일 미선택·침실 2 특화 선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 377.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 복도 벽 세라믹 타일 미선택·침실 2 특화 미선택",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 333.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 평면 특화 미선택 시",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "벽·바닥 마감재 특화",
+      "price": 281.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 평면 특화 선택 시",
+      "source": {
+        "pages": [
+          53
+        ],
+        "note": "벽·바닥 마감재 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 평면 특화",
+      "price": 465.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 대형 팬트리·장식장 및 주방 변경",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 평면 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "코너 장식장",
+      "price": 89.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 냉장고장과 코너 장식장",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "코너 장식장 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 마감 특화",
+      "price": 274.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 기본형 주방, 세라믹 상판·벽",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 마감 특화",
+      "price": 306.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 기본형 주방, 세라믹 상판·벽",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 마감 특화",
+      "price": 480.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 기본형 주방, 세라믹 상판·벽",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 마감 특화",
+      "price": 597.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 기본형 주방, 세라믹 상판·벽",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 마감 특화",
+      "price": 496.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 평면 특화 선택 시, 세라믹 상판·벽",
+      "source": {
+        "pages": [
+          54
+        ],
+        "note": "주방 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 1",
+      "price": 364.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 3연동 슬라이딩 도어·벽 판넬형 선반·제습기·특화 조명. 선택 2와 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 1",
+      "price": 312.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 3연동 슬라이딩 도어·벽 판넬형 선반·제습기·특화 조명. 선택 2와 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 1",
+      "price": 292.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 3연동 슬라이딩 도어·벽 판넬형 선반·제습기·특화 조명. 선택 2와 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 1",
+      "price": 400.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 3연동 슬라이딩 도어·벽 판넬형 선반·제습기·특화 조명. 선택 2와 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 2",
+      "price": 313.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 유리 가구도어·벽 판넬형 선반·특화 파우더장·제습기. 선택 1과 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 2",
+      "price": 316.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 유리 가구도어·벽 판넬형 선반·특화 파우더장·제습기. 선택 1과 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화 선택 2",
+      "price": 420.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 유리 가구도어·벽 판넬형 선반·특화 파우더장·제습기. 선택 1과 중복 불가.",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "드레스룸 특화 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 2 특화",
+      "price": 148.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 4짝 양개 슬라이딩도어",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 2 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 2 특화",
+      "price": 154.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 4짝 양개 슬라이딩도어",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 2 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 1",
+      "price": 114.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 내부 서랍형",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 1",
+      "price": 114.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 내부 서랍형",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 1",
+      "price": 131.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 내부 서랍형",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 1",
+      "price": 131.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 내부 서랍형",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 1 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 2",
+      "price": 126.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 침실 3 설치",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 2",
+      "price": 126.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 침실 3 설치",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 2",
+      "price": 143.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 침실 3 설치",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장 선택 2",
+      "price": 143.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 침실 3 설치",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "침실 3 붙박이장 선택 2 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "거실·침실 1 조명 특화",
+      "price": 241.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 리니어 조명·실링팬·다운라이트",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "거실·침실 1 조명 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "거실·침실 1 조명 특화",
+      "price": 287.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 리니어 조명·실링팬·다운라이트",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "거실·침실 1 조명 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "주방 조명 특화",
+      "price": 48.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방 평면 특화 선택 시 가능. 아일랜드·식탁 마그네틱등.",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 조명 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "거실·주방·침실 1 조명 특화",
+      "price": 270.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 리니어 조명·실링팬·다운라이트",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "거실·주방·침실 1 조명 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "거실·주방·침실 1 조명 특화",
+      "price": 315.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 리니어 조명·실링팬·다운라이트",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "거실·주방·침실 1 조명 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스마트홈",
+      "name": "스위치 특화",
+      "price": 59.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A"
+      ],
+      "note": "59A, 59B, 70A · 고급형 생활 정보기 및 홈 AI 스위치",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "스위치 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "스마트홈",
+      "name": "스위치 특화",
+      "price": 69.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 고급형 생활 정보기 및 홈 AI 스위치",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "스위치 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 마감 특화",
+      "price": 176.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 외산 벽 타일·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "공용욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 마감 특화",
+      "price": 176.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 외산 벽 타일·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "공용욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 마감 특화",
+      "price": 179.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 외산 벽 타일·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "공용욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 마감 특화",
+      "price": 179.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 외산 벽 타일·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "공용욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "부부욕실 마감 특화",
+      "price": 177.0,
+      "applicableTypes": [
+        "59A"
+      ],
+      "note": "59A · 외산 벽 타일·상부장 간접등·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "부부욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "부부욕실 마감 특화",
+      "price": 177.0,
+      "applicableTypes": [
+        "59B"
+      ],
+      "note": "59B · 외산 벽 타일·상부장 간접등·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "부부욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "부부욕실 마감 특화",
+      "price": 178.0,
+      "applicableTypes": [
+        "70A"
+      ],
+      "note": "70A · 외산 벽 타일·상부장 간접등·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "부부욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "부부욕실 마감 특화",
+      "price": 178.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 외산 벽 타일·상부장 간접등·복합환풍기·무광 ABS 천장",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "부부욕실 마감 특화 금액, 부가세 포함"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "비데일체형 양변기",
+      "price": 41.0,
+      "applicableTypes": [
+        "59A",
+        "59B",
+        "70A",
+        "84A"
+      ],
+      "note": "59A, 59B, 70A, 84A · 욕실 1 또는 2, 1개소 기준 금액",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "비데일체형 양변기 금액, 부가세 포함"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "초량3구역 주택재개발정비사업조합",
+    "constructor": "㈜호반건설",
+    "trust": null
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "05612026-101-0004800",
+    "amountEok": 992.06965
+  },
+  "schedule": {
+    "special": "2026-11-23",
+    "general1": "2026-11-24",
+    "general2": "2026-11-25",
+    "winnerAnnounce": "2026-12-01",
+    "docSubmit": "2026-12-06 ~ 2026-12-08",
+    "contract": "2026-12-14 ~ 2026-12-16"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": true,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "33594b7ffd25c31a57b358944042d28237f1965d0e3afd10ce3ce9b24022d7c3",
+    "pageCount": 72,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+    ],
+    "floorPrices": [
+      {
+        "type": "59A",
+        "group": "101동 4,5호·103동 1호·104동 1호",
+        "floor": "2층",
+        "units": 4,
+        "priceWon": 512500000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "59A 101동 4,5호·103동 1호·104동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101동 4,5호·103동 1호·104동 1호",
+        "floor": "3층",
+        "units": 4,
+        "priceWon": 523700000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "59A 101동 4,5호·103동 1호·104동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101동 4,5호·103동 1호·104동 1호",
+        "floor": "4층",
+        "units": 4,
+        "priceWon": 535000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "59A 101동 4,5호·103동 1호·104동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101동 4,5호·103동 1호·104동 1호",
+        "floor": "5~9층",
+        "units": 13,
+        "priceWon": 546300000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "59A 101동 4,5호·103동 1호·104동 1호 5~9층 공급금액 표"
+        }
+      },
+      {
+        "type": "59A",
+        "group": "101동 4,5호·103동 1호·104동 1호",
+        "floor": "10층 이상",
+        "units": 34,
+        "priceWon": 563200000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "59A 101동 4,5호·103동 1호·104동 1호 10층 이상 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 487900000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 1층 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "2층",
+        "units": 2,
+        "priceWon": 498800000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 509800000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 520800000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "5~9층",
+        "units": 9,
+        "priceWon": 531700000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 5~9층 공급금액 표"
+        }
+      },
+      {
+        "type": "59B",
+        "group": "104동 2,3호",
+        "floor": "10층 이상",
+        "units": 26,
+        "priceWon": 548200000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "59B 104동 2,3호 10층 이상 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "1층",
+        "units": 1,
+        "priceWon": 559200000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 1층 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "2층",
+        "units": 2,
+        "priceWon": 571800000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 584400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 596900000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "5~9층",
+        "units": 6,
+        "priceWon": 609500000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 5~9층 공급금액 표"
+        }
+      },
+      {
+        "type": "70A",
+        "group": "103동 2,3호",
+        "floor": "10층 이상",
+        "units": 22,
+        "priceWon": 628300000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "70A 103동 2,3호 10층 이상 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "1층",
+        "units": 5,
+        "priceWon": 664600000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 1층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "2층",
+        "units": 8,
+        "priceWon": 679600000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "3층",
+        "units": 8,
+        "priceWon": 694500000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "4층",
+        "units": 8,
+        "priceWon": 709500000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "5~9층",
+        "units": 22,
+        "priceWon": 724400000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 5~9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호",
+        "floor": "10층 이상",
+        "units": 49,
+        "priceWon": 746800000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 101동 1호·102동 1,2,3호·103동 4,5호·104동 4,5호 10층 이상 공급금액 표"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          7,
+          69
+        ],
+        "note": "주택관리번호 2026000566, 최초 공고 2026-11-13. 2026-11-17 정정으로 69쪽 전기감리 회사명이 ㈜이에스엔지니어링에서 ㈜썬엔지니어링으로 변경."
+      },
+      "location": {
+        "pages": [
+          7
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          7
+        ],
+        "note": "전체 432세대 중 236세대 공급, 특별 137세대·일반 99세대, 2029년 8월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          7
+        ],
+        "note": "타입별 전용·공급면적과 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          8,
+          9
+        ],
+        "note": "동·라인·층별 공급가 및 대지비·건축비·계약금·중도금·잔금 대조"
+      },
+      "loan": {
+        "pages": [
+          8,
+          47
+        ],
+        "note": "중도금 60% 6회 및 지정 금융기관 무이자 조건"
+      },
+      "downPayment": {
+        "pages": [
+          8,
+          9
+        ],
+        "note": "계약금 5%, 1차 500만원 및 계약 후 30일 내 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          8
+        ],
+        "note": "입주 예정일 35%"
+      },
+      "balcony": {
+        "pages": [
+          49
+        ],
+        "note": "타입별 VAT 포함 확장비 및 10%·20%·70% 대조"
+      },
+      "options": {
+        "pages": [
+          51,
+          52,
+          53,
+          54,
+          55,
+          56,
+          57
+        ],
+        "note": "주택형별 유상옵션 VAT 포함. 계약 시 10%·2028-01-14 20%·입주지정일 70%."
+      },
+      "parties": {
+        "pages": [
+          72
+        ],
+        "note": "사업주체·시공사 상호"
+      },
+      "guarantee": {
+        "pages": [
+          70
+        ],
+        "note": "주택도시보증공사 99,206,965,000원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제, 민간택지, 상한제 미적용, 전매 6개월, 거주의무·재당첨 제한 없음"
+      },
+      "schedule": {
+        "pages": [
+          1
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
