@@ -1960,6 +1960,44 @@
       "avgPyeongPrice": 1583.0,
       "registrationVersion": 1,
       "remainderRatio": 30
+    },
+    {
+      "id": "harrington-place-mullae",
+      "name": "해링턴 플레이스 문래",
+      "sido": "서울특별시",
+      "sigungu": "영등포구",
+      "district": "문래동3가",
+      "units": 218,
+      "moveIn": "2030-03",
+      "avgPyeong": 5403.0,
+      "kookmin84Ratio": 100.0,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "남해종합건설 주식회사",
+      "trust": "우리자산신탁 주식회사",
+      "constructor": "효성중공업 주식회사",
+      "regulated": true,
+      "resaleRestriction": true,
+      "totalRevenueEok": 3906.74,
+      "balconyType": "유상",
+      "balconyPrice84": 2500,
+      "balconyByType": true,
+      "balconyNote": "전 타입 2,500만원, 부가세 포함. 일괄 확장 선택 계약. 계약 시 10%·입주지정일 90%.",
+      "downPaymentRatio": 10,
+      "downPaymentStructure": "계약 시 5,000만원 정액, 계약일로부터 14일 이내 10% 중 잔여액 납부",
+      "noticeDate": "2026-11-13",
+      "brand": "해링턴 플레이스",
+      "location": {
+        "sido": "서울특별시",
+        "sigungu": "영등포구",
+        "district": "문래동3가",
+        "address": "서울특별시 영등포구 문래동3가 27-1번지 일원"
+      },
+      "avgPyeongPrice": 5403.0,
+      "registrationVersion": 1,
+      "remainderRatio": 30,
+      "financedRatio": 40
     }
   ]
 }
