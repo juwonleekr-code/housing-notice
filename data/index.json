@@ -1811,6 +1811,43 @@
       "avgPyeongPrice": 2384.0,
       "registrationVersion": 1,
       "remainderRatio": 35
+    },
+    {
+      "id": "armuse-xi",
+      "name": "아르뮤제자이",
+      "sido": "경기도",
+      "sigungu": "안산시",
+      "district": "상록구 성포동",
+      "units": 984,
+      "moveIn": "2031-03",
+      "avgPyeong": 2973.0,
+      "kookmin84Ratio": 36.4,
+      "loanType": "이자후불제",
+      "loanRatio": 60,
+      "downPaymentGrade": null,
+      "developer": "화이트코리아(주)",
+      "trust": "우리자산신탁(주)",
+      "constructor": "지에스건설(주)",
+      "regulated": false,
+      "resaleRestriction": true,
+      "totalRevenueEok": 11884.18,
+      "balconyType": "무상",
+      "balconyPrice84": 0,
+      "balconyByType": true,
+      "balconyNote": "사업주체 무상 제공. 비확장 요청 및 미확장에 따른 비용 반환 불가.",
+      "downPaymentRatio": 5,
+      "downPaymentStructure": "계약 시 공급가의 5% 일시납",
+      "noticeDate": "2026-11-12",
+      "brand": "자이",
+      "location": {
+        "sido": "경기도",
+        "sigungu": "안산시",
+        "district": "상록구 성포동",
+        "address": "경기도 안산시 상록구 성포동 586번지 일원"
+      },
+      "avgPyeongPrice": 2973.0,
+      "registrationVersion": 1,
+      "remainderRatio": 35
     }
   ]
 }
