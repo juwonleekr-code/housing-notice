@@ -1,0 +1,5423 @@
+{
+  "id": "elif-nonsan-the-edition",
+  "name": "엘리프 논산 디에디션",
+  "brand": "엘리프",
+  "approvalNo": "논산시 도시주택과-46438호(2026.11.11.)",
+  "noticeDate": "2026-11-13",
+  "location": {
+    "sido": "충청남도",
+    "sigungu": "논산시",
+    "district": "내동",
+    "address": "충청남도 논산시 내동3지구 도시개발구역 7블록 1로트 (내동 495번지 외)"
+  },
+  "building": {
+    "totalUnits": 499,
+    "scale": "지하 3층·지상 17~26층, 8개동",
+    "buildings": 8,
+    "specialUnits": 268,
+    "generalUnits": 231,
+    "moveIn": "2030-01"
+  },
+  "unitMix": [
+    {
+      "type": "84A",
+      "exclusive": 84.9946,
+      "supply": 111.465,
+      "units": 372,
+      "special": 203,
+      "general": 169,
+      "avgPrice": 50735.483871,
+      "pyeongPrice": 1505.0,
+      "revenueEok": 1887.36
+    },
+    {
+      "type": "84B",
+      "exclusive": 84.9806,
+      "supply": 112.2658,
+      "units": 90,
+      "special": 48,
+      "general": 42,
+      "avgPrice": 50657.777778,
+      "pyeongPrice": 1492.0,
+      "revenueEok": 455.92
+    },
+    {
+      "type": "84C",
+      "exclusive": 84.968,
+      "supply": 112.0655,
+      "units": 37,
+      "special": 17,
+      "general": 20,
+      "avgPrice": 47870.27027,
+      "pyeongPrice": 1412.0,
+      "revenueEok": 177.12
+    }
+  ],
+  "pricing": {
+    "totalRevenueEok": 2520.4,
+    "avgPyeongPrice": 1495.0,
+    "kookmin84Ratio": 100.0,
+    "note": "공고 공급 499세대의 공급금액 기준. 별도 발코니 확장비·유상옵션 제외."
+  },
+  "loan": {
+    "type": "무이자",
+    "ratio": 60,
+    "count": 6,
+    "schedule": [
+      "2027-05-17",
+      "2027-11-15",
+      "2028-05-15",
+      "2028-11-15",
+      "2029-03-15",
+      "2029-07-16"
+    ],
+    "detail": "알선 금융기관에서 공급대금의 60% 범위 내 무이자 대출 예정. 적격 대출의 이자는 입주지정기간 최초일 전일까지 사업주체가 부담하며, 최초일부터 발생하는 이자는 계약자가 직접 납부."
+  },
+  "downPayment": {
+    "ratio": 5,
+    "structure": "계약 시 1,000만원 정액, 계약 후 30일 이내 5% 중 잔여액 납부",
+    "initialCashManwon": 1000,
+    "steps": [
+      {
+        "label": "1차 계약 시",
+        "ratio": null,
+        "amountWon": 10000000,
+        "due": "계약 시"
+      },
+      {
+        "label": "2차 5% 중 잔여액",
+        "ratio": null,
+        "amountWon": null,
+        "due": "계약 후 30일 이내"
+      }
+    ]
+  },
+  "remainder": {
+    "ratio": 35
+  },
+  "balcony": {
+    "all": "유상",
+    "byType": {
+      "84A": "17000000원",
+      "84B": "17000000원",
+      "84C": "17000000원"
+    },
+    "note": "전 타입 1,700만원, 부가세 포함. 계약 시 10%·입주지정일 90%."
+  },
+  "options": [
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 3대",
+      "price": 600.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 3대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 5대",
+      "price": 870.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 5대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 6대",
+      "price": 980.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·침실 1·2·3·알파룸 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 6대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 3대",
+      "price": 600.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 3대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 5대",
+      "price": 870.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1·2·3 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 5대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 6대",
+      "price": 980.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·침실 1·2·3·알파룸 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 6대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 3대",
+      "price": 600.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 3대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "시스템에어컨",
+      "name": "일반형 5대",
+      "price": 870.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·침실 1·2·3 · 설치 구성 택 1",
+      "source": {
+        "pages": [
+          55
+        ],
+        "note": "일반형 5대 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 베이직",
+      "price": 390.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 세라믹 벽·상판, 사각 싱크볼, 고급 수전 및 상판 콘센트 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 베이직 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 시그니처",
+      "price": 730.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 세라믹 벽·상판, 조명형 고급 주방가구 및 주방조명 특화 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 시그니처 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 베이직",
+      "price": 410.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 세라믹 벽·상판, 사각 싱크볼, 고급 수전 및 상판 콘센트 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 베이직 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 시그니처",
+      "price": 690.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 세라믹 벽·상판, 조명형 고급 주방가구 및 주방조명 특화 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 시그니처 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 베이직",
+      "price": 410.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 세라믹 벽·상판, 사각 싱크볼, 고급 수전 및 상판 콘센트 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 베이직 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방 특화 시그니처",
+      "price": 690.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 세라믹 벽·상판, 조명형 고급 주방가구 및 주방조명 특화 · 베이직과 시그니처 중 택 1",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "주방 특화 시그니처 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "빌트인 냉장고·냉동고·김치냉장고",
+      "price": 740.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 인출형 키큰장 포함",
+      "source": {
+        "pages": [
+          56
+        ],
+        "note": "빌트인 냉장고·냉동고·김치냉장고 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "주방",
+      "name": "주방팬트리 특화",
+      "price": 110.0,
+      "applicableTypes": [
+        "84B",
+        "84C"
+      ],
+      "note": "84B, 84C · 건식벽·문짝·시스템가구",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "주방팬트리 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "현관 중문",
+      "price": 150.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 수동 3연동",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "현관 중문 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 240.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 기본형, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 200.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 알파룸 특화 선택 시, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 220.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 기본형, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 200.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 주방팬트리 특화 선택 시, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 220.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 기본형, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실·복도 디자인월",
+      "price": 200.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 주방팬트리 특화 선택 시, 거실 아트월 제외",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실·복도 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 기본형",
+      "price": 60.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·복도. 84A 알파룸 특화 시 선택 불가",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 기본형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 알파룸 특화형",
+      "price": 60.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·복도·주방팬트리",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 알파룸 특화형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 전실형",
+      "price": 100.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·주방·복도·침실·드레스룸, 해당 평면 알파룸 또는 팬트리 포함",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 전실형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 기본형",
+      "price": 60.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·복도",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 기본형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 전실형",
+      "price": 100.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실·주방·복도·침실·드레스룸, 해당 평면 알파룸 또는 팬트리 포함",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 전실형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 기본형",
+      "price": 60.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·복도",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 기본형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "디자인마루 전실형",
+      "price": 100.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실·주방·복도·침실·드레스룸, 해당 평면 알파룸 또는 팬트리 포함",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "디자인마루 전실형 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 디자인월",
+      "price": 30.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 세라믹 타일과 택 1",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실 아트월 디자인월 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "거실 아트월 세라믹 타일",
+      "price": 370.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 디자인월과 택 1",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "거실 아트월 세라믹 타일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 특화",
+      "price": 200.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실 직간접조명·픽처레일 박스 및 조명·실링팬",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "조명 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 특화",
+      "price": 200.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 직간접조명·픽처레일 박스 및 조명·실링팬",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "조명 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "조명",
+      "name": "조명 특화",
+      "price": 200.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실 직간접조명·픽처레일 박스 및 조명·실링팬",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "조명 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "스마트홈",
+      "name": "스마트홈 특화",
+      "price": 100.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 스마트 월패드·안면인식 도어카메라",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "스마트홈 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "알파룸 특화",
+      "price": 380.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 주방팬트리·홈바 및 현관팬트리 확대",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "알파룸 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 250.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 고급형 수납·파우더장 및 슬라이딩 유리도어",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "드레스룸 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 320.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 고급형 수납·파우더장 및 슬라이딩 유리도어",
+      "source": {
+        "pages": [
+          57
+        ],
+        "note": "드레스룸 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "드레스룸 특화",
+      "price": 330.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 고급형 수납·파우더장 및 슬라이딩 유리도어",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "드레스룸 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장",
+      "price": 120.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "침실 3 붙박이장 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 2 붙박이장",
+      "price": 120.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "침실 2 붙박이장 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "침실 3 붙박이장",
+      "price": 120.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "침실 3 붙박이장 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "공용욕실 특화",
+      "price": 240.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 대형 타일, 고급 세면대·수전·비데일체형 양변기",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "공용욕실 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "부부욕실 특화",
+      "price": 220.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 대형 타일, 고급 세면대·수전·비데일체형 양변기",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "부부욕실 특화 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "쿠첸 인덕션",
+      "price": 45.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · CIR-BB330TOB2",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "쿠첸 인덕션 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 인덕션",
+      "price": 100.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · BEI3ASB4BIE",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "LG 인덕션 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 빌트인 식기세척기",
+      "price": 150.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · DIE6PT",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "LG 빌트인 식기세척기 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "LG 빌트인 광파오븐",
+      "price": 75.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · MZ385EBTAD",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "LG 빌트인 광파오븐 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "힘펠 복합환풍기",
+      "price": 60.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 공용욕실 휴젠뜨 루미",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "힘펠 복합환풍기 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "욕실",
+      "name": "힘펠 복합환풍기",
+      "price": 60.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 부부욕실 휴젠뜨 루미",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "힘펠 복합환풍기 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가전",
+      "name": "힘펠 제습기",
+      "price": 130.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · DHV-5PCCU",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "힘펠 제습기 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 250.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 외창 내부",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "후퍼옵틱 열차단필름 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 280.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 외창 내부",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "후퍼옵틱 열차단필름 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "후퍼옵틱 열차단필름",
+      "price": 260.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 외창 내부",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "후퍼옵틱 열차단필름 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "창호",
+      "name": "윈가드 복합 안전방충망",
+      "price": 320.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · 안전방충망과 주방 미세먼지 방진망",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "윈가드 복합 안전방충망 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "무기질 도료",
+      "price": 390.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 전실",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "무기질 도료 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "무기질 도료",
+      "price": 370.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 전실, 알파룸 특화 선택 시",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "무기질 도료 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "무기질 도료",
+      "price": 380.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 전실",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "무기질 도료 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "무기질 도료",
+      "price": 350.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 전실",
+      "source": {
+        "pages": [
+          58
+        ],
+        "note": "무기질 도료 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 110.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 210.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·침실 1 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 360.0,
+      "applicableTypes": [
+        "84A"
+      ],
+      "note": "84A · 거실·침실 1·2·3 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 210.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 2개소 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 290.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 2개소·침실 1 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 530.0,
+      "applicableTypes": [
+        "84B"
+      ],
+      "note": "84B · 거실 2개소·침실 1·2·3(침실 3은 2개소) · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 210.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실 2개소 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 290.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실 2개소·침실 1 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "가구 및 마감",
+      "name": "전동 커튼레일",
+      "price": 460.0,
+      "applicableTypes": [
+        "84C"
+      ],
+      "note": "84C · 거실 2개소·침실 1·2·3 · 구성 택 1",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "전동 커튼레일 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "경동나비엔 공기청정 환기시스템",
+      "price": 110.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · TAC521, 선택형",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "경동나비엔 공기청정 환기시스템 부가세 포함 공급금액 및 납부액"
+      }
+    },
+    {
+      "category": "환기",
+      "name": "힘펠 공기청정 환기시스템",
+      "price": 110.0,
+      "applicableTypes": [
+        "84A",
+        "84B",
+        "84C"
+      ],
+      "note": "84A, 84B, 84C · HRD-200EPI, 선택형",
+      "source": {
+        "pages": [
+          59
+        ],
+        "note": "힘펠 공기청정 환기시스템 부가세 포함 공급금액 및 납부액"
+      }
+    }
+  ],
+  "parties": {
+    "developer": "주식회사 부린개발",
+    "constructor": "계룡건설산업 주식회사",
+    "trust": "한국자산신탁 주식회사"
+  },
+  "guarantee": {
+    "agency": "주택도시보증공사",
+    "certNo": "01282026-101-0010100",
+    "amountEok": 1638.26
+  },
+  "schedule": {
+    "special": "2026-11-23",
+    "general1": "2026-11-24",
+    "general2": "2026-11-25",
+    "winnerAnnounce": "2026-12-02",
+    "docSubmit": "2026-12-05 ~ 2026-12-09",
+    "contract": "2026-12-14 ~ 2026-12-17"
+  },
+  "regulated": false,
+  "priceCap": false,
+  "landType": "민간택지",
+  "transferRestriction": false,
+  "reselectionRestriction": false,
+  "residencyObligation": false,
+  "registration": {
+    "schemaVersion": 1,
+    "pdfSha256": "52664eea3a469cb28a7db9dd450c143f0c906d6796f57792dd916163f0912307",
+    "pageCount": 75,
+    "reviewedPages": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13,
+      14,
+      15,
+      16,
+      17,
+      18,
+      19,
+      20,
+      21,
+      22,
+      23,
+      24,
+      25,
+      26,
+      27,
+      28,
+      29,
+      30,
+      31,
+      32,
+      33,
+      34,
+      35,
+      36,
+      37,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59,
+      60,
+      61,
+      62,
+      63,
+      64,
+      65,
+      66,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72,
+      73,
+      74,
+      75
+    ],
+    "floorPrices": [
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 476000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            7
+          ],
+          "note": "84A 101동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 512000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 1호",
+        "floor": "19~24층",
+        "units": 6,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 1호 19~24층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "2층",
+        "units": 3,
+        "priceWon": 470000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "3층",
+        "units": 3,
+        "priceWon": 476000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "4층",
+        "units": 3,
+        "priceWon": 480000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "5층",
+        "units": 3,
+        "priceWon": 484000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "6층",
+        "units": 3,
+        "priceWon": 488000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "7층",
+        "units": 3,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "8층",
+        "units": 3,
+        "priceWon": 496000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "9층",
+        "units": 3,
+        "priceWon": 500000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "10층",
+        "units": 3,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "11층",
+        "units": 3,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "12층",
+        "units": 3,
+        "priceWon": 508000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "13층",
+        "units": 3,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "14층",
+        "units": 3,
+        "priceWon": 512000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "15층",
+        "units": 3,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "16층",
+        "units": 3,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "17층",
+        "units": 3,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "18층",
+        "units": 3,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "101동 2,3호·102동 1호",
+        "floor": "19~24층",
+        "units": 18,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 101동 2,3호·102동 1호 19~24층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 468000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 474000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            8
+          ],
+          "note": "84A 102동 2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 508000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 512000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "102동 2호",
+        "floor": "19~24층",
+        "units": 6,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 102동 2호 19~24층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 480000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 2호",
+        "floor": "19~25층",
+        "units": 7,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 2호 19~25층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "2층",
+        "units": 3,
+        "priceWon": 480000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "3층",
+        "units": 3,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "4층",
+        "units": 3,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "5층",
+        "units": 3,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "6층",
+        "units": 3,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "7층",
+        "units": 3,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "8층",
+        "units": 3,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "9층",
+        "units": 3,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "10층",
+        "units": 3,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "11층",
+        "units": 3,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "12층",
+        "units": 3,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "13층",
+        "units": 3,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "14층",
+        "units": 3,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            9
+          ],
+          "note": "84A 103동 3,4호·105동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "15층",
+        "units": 3,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 103동 3,4호·105동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "16층",
+        "units": 3,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 103동 3,4호·105동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "17층",
+        "units": 3,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 103동 3,4호·105동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "18층",
+        "units": 3,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 103동 3,4호·105동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "103동 3,4호·105동 1호",
+        "floor": "19~26층",
+        "units": 24,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 103동 3,4호·105동 1호 19~26층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "2층",
+        "units": 2,
+        "priceWon": 456000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 462000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 466000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "5층",
+        "units": 2,
+        "priceWon": 470000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "6층",
+        "units": 2,
+        "priceWon": 474000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "7층",
+        "units": 2,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "8층",
+        "units": 2,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "9층",
+        "units": 2,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "10층",
+        "units": 2,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "11층",
+        "units": 2,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "12층",
+        "units": 2,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "13층",
+        "units": 2,
+        "priceWon": 496000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "14층",
+        "units": 2,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "15층",
+        "units": 2,
+        "priceWon": 500000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "16층",
+        "units": 2,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "17층",
+        "units": 2,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "18층",
+        "units": 2,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 1,2호",
+        "floor": "19~24층",
+        "units": 12,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 1,2호 19~24층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 456000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 462000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 466000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 470000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 474000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 496000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 500000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            10
+          ],
+          "note": "84A 104동 3호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 104동 3호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 104동 3호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "104동 3호",
+        "floor": "19~23층",
+        "units": 5,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 104동 3호 19~23층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 484000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 488000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 496000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 500000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 508000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 512000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "105동 2호",
+        "floor": "19~26층",
+        "units": 8,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 105동 2호 19~26층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 480000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 516000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            11
+          ],
+          "note": "84A 106동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "106동 1호",
+        "floor": "19~20층",
+        "units": 2,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 106동 1호 19~20층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 455000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 461000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 465000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 469000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 473000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 477000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 481000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 485000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 489000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 491000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 493000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 495000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 497000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "107동 2호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 499000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 107동 2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "2층",
+        "units": 2,
+        "priceWon": 484000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "3층",
+        "units": 2,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "4층",
+        "units": 2,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "5층",
+        "units": 2,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "6층",
+        "units": 2,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "7층",
+        "units": 2,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "8층",
+        "units": 2,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "9층",
+        "units": 2,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "10층",
+        "units": 2,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "11층",
+        "units": 2,
+        "priceWon": 520000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "12층",
+        "units": 2,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "13층",
+        "units": 2,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "14층",
+        "units": 2,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "15층",
+        "units": 2,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "16층",
+        "units": 2,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84A",
+        "group": "108동 2,3호",
+        "floor": "17층",
+        "units": 2,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84A 108동 2,3호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 473000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 479000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 483000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 487000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 491000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 495000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 499000000,
+        "source": {
+          "pages": [
+            12
+          ],
+          "note": "84B 103동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 503000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 507000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 509000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 511000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 513000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 515000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 517000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 519000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 521000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 523000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "103동 1호",
+        "floor": "19~25층",
+        "units": 7,
+        "priceWon": 525000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 103동 1호 19~25층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 459000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 465000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 469000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 473000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 477000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 481000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 485000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 489000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 493000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 495000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 497000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 499000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 501000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 503000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 505000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 507000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 509000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "104동 4호",
+        "floor": "19~23층",
+        "units": 5,
+        "priceWon": 525000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 104동 4호 19~23층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 473000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 479000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 483000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 487000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 491000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 495000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 499000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 503000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 507000000,
+        "source": {
+          "pages": [
+            13
+          ],
+          "note": "84B 106동 3호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 509000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 511000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 513000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 515000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 517000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 519000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 521000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 523000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "106동 3호",
+        "floor": "19층",
+        "units": 1,
+        "priceWon": 525000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 106동 3호 19층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 1호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 488000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 510000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 514000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 518000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 522000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 524000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 526000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 528000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 530000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84B",
+        "group": "108동 4호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 532000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84B 108동 4호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 456000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84C 106동 2호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 462000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84C 106동 2호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 466000000,
+        "source": {
+          "pages": [
+            14
+          ],
+          "note": "84C 106동 2호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 470000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 474000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 492000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 494000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 496000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 498000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 500000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 502000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 504000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 506000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "106동 2호",
+        "floor": "19~20층",
+        "units": 2,
+        "priceWon": 508000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 106동 2호 19~20층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "2층",
+        "units": 1,
+        "priceWon": 438000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 2층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "3층",
+        "units": 1,
+        "priceWon": 444000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 3층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "4층",
+        "units": 1,
+        "priceWon": 448000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 4층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "5층",
+        "units": 1,
+        "priceWon": 452000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 5층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "6층",
+        "units": 1,
+        "priceWon": 456000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 6층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "7층",
+        "units": 1,
+        "priceWon": 460000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 7층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "8층",
+        "units": 1,
+        "priceWon": 464000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 8층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "9층",
+        "units": 1,
+        "priceWon": 468000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 9층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "10층",
+        "units": 1,
+        "priceWon": 472000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 10층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "11층",
+        "units": 1,
+        "priceWon": 474000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 11층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "12층",
+        "units": 1,
+        "priceWon": 476000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 12층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "13층",
+        "units": 1,
+        "priceWon": 478000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 13층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "14층",
+        "units": 1,
+        "priceWon": 480000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 14층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "15층",
+        "units": 1,
+        "priceWon": 482000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 15층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "16층",
+        "units": 1,
+        "priceWon": 484000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 16층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "17층",
+        "units": 1,
+        "priceWon": 486000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 17층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "18층",
+        "units": 1,
+        "priceWon": 488000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 18층 공급금액 표"
+        }
+      },
+      {
+        "type": "84C",
+        "group": "107동 1호",
+        "floor": "19층",
+        "units": 1,
+        "priceWon": 490000000,
+        "source": {
+          "pages": [
+            15
+          ],
+          "note": "84C 107동 1호 19층 공급금액 표"
+        }
+      }
+    ],
+    "publishedMetrics": null,
+    "evidence": {
+      "identity": {
+        "pages": [
+          1,
+          6
+        ],
+        "note": "공고명·최초 공고일·승인번호·주택관리번호 2026000540"
+      },
+      "location": {
+        "pages": [
+          6
+        ],
+        "note": "공급위치"
+      },
+      "building": {
+        "pages": [
+          6
+        ],
+        "note": "499세대, 특별 268세대·일반 231세대, 2030년 1월 입주 예정"
+      },
+      "unitMix": {
+        "pages": [
+          6
+        ],
+        "note": "타입별 공급·전용면적 및 공급 세대수"
+      },
+      "floorPrices": {
+        "pages": [
+          7,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "note": "동·라인·층별 공급금액 및 대지비·건축비·계약금·중도금·잔금 대조"
+      },
+      "loan": {
+        "pages": [
+          7,
+          50,
+          51
+        ],
+        "note": "중도금 60% 6회, 지정 금융기관 무이자 적용 조건"
+      },
+      "downPayment": {
+        "pages": [
+          7
+        ],
+        "note": "계약금 5%, 1차 1,000만원·계약 후 30일 이내 잔여액"
+      },
+      "remainder": {
+        "pages": [
+          7
+        ],
+        "note": "입주지정일 35%"
+      },
+      "balcony": {
+        "pages": [
+          53
+        ],
+        "note": "타입별 별도 확장 공급금액 및 10%·90% 대조"
+      },
+      "options": {
+        "pages": [
+          55,
+          56,
+          57,
+          58,
+          59
+        ],
+        "note": "타입별 유상옵션 VAT 포함. 계약 시 10%·입주지정일 90%."
+      },
+      "parties": {
+        "pages": [
+          74
+        ],
+        "note": "시행수탁자·시행위탁사·시공사 상호"
+      },
+      "guarantee": {
+        "pages": [
+          72
+        ],
+        "note": "주택도시보증공사 163,826,000,000원"
+      },
+      "restrictions": {
+        "pages": [
+          1
+        ],
+        "note": "비규제, 민간택지, 상한제 미적용, 전매·재당첨 제한 및 거주의무 없음"
+      },
+      "schedule": {
+        "pages": [
+          1
+        ],
+        "note": "청약 및 계약 일정"
+      }
+    }
+  }
+}
